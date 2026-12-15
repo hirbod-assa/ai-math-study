@@ -1,0 +1,21 @@
+<PROOF>/LEAN2/opus/rm_submod2/RS2Sign.lean:26:5: warning: Variable name `hm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/rm_submod2/RS2Sign.lean:27:71: warning: Variable name `hs1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/rm_submod2/RS2Sign.lean:70:69: warning: Variable name `hs2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RmSubmod2.Dd_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmod2.Mm_diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmod2.Mm_disjoint_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]

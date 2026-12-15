@@ -1,0 +1,110 @@
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:143:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:595:33: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:619:28: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:735:22: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:940:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:940:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:949:35: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:950:31: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:951:29: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1115:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1115:6: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1118:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1118:44: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1136:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1136:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1145:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1146:4: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1156:4: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1156:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1267:64: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1274:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1278:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1318:53: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1357:52: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_11_Smoothing.lean:1358:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'LPB1.V_eq_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.V_ofCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.ramp_kWRA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.hc_WRA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.smoothing_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.smoothing' depends on axioms: [propext, Classical.choice, Quot.sound]

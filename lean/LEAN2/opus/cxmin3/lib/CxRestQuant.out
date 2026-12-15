@@ -1,0 +1,3 @@
+'CxRest.W1_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxRest.coupling_W1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxRest.W1_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]

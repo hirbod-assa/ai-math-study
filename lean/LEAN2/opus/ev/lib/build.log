@@ -1,0 +1,97 @@
+== chain rdu:ev Sat Dec 12 07:11:59 AM GMT 2026
+EvDefs exit=0 t=3s
+EvNull exit=1 t=4s
+== chain rdu:ev Sat Dec 12 07:13:03 AM GMT 2026
+EvNullThm exit=1 t=1s
+== chain rdu:ev Sat Dec 12 07:15:24 AM GMT 2026
+EvNull exit=1 t=4s
+== chain rdu:ev Sat Dec 12 07:15:50 AM GMT 2026
+EvNull exit=1 t=4s
+== chain rdu:ev Sat Dec 12 07:15:58 AM GMT 2026
+EvNull exit=1 t=4s
+== chain rdu:ev Sat Dec 12 07:16:10 AM GMT 2026
+EvNull exit=0 t=4s
+EvBits exit=1 t=4s
+== chain rdu:ev Sat Dec 12 07:16:30 AM GMT 2026
+EvBits exit=0 t=4s
+== chain rdu:ev Sat Dec 12 07:16:36 AM GMT 2026
+EvNullThm exit=1 t=2s
+== chain rdu:ev Sat Dec 12 07:18:18 AM GMT 2026
+EvNullData exit=0 t=8s
+EvNullThm exit=1 t=23s
+== chain rdu:ev Sat Dec 12 07:20:42 AM GMT 2026
+EvNullThm exit=0 t=36s
+== chain rdu:ev Sat Dec 12 07:21:32 AM GMT 2026
+EvChoq exit=1 t=7s
+== chain rdu:ev Sat Dec 12 07:22:17 AM GMT 2026
+EvChoq exit=1 t=6s
+== chain rdu:ev Sat Dec 12 07:22:36 AM GMT 2026
+EvChoq exit=1 t=34s
+== chain rdu:ev Sat Dec 12 07:23:26 AM GMT 2026
+EvChoq exit=0 t=5s
+== chain rdu:ev Sat Dec 12 07:23:44 AM GMT 2026
+EvCapData3 exit=0 t=35s
+EvCap3 exit=1 t=42s
+== chain rdu:ev Sat Dec 12 07:25:20 AM GMT 2026
+EvChoq exit=0 t=36s
+EvCapData3 exit=0 t=8s
+EvCap3 exit=0 t=57s
+== chain rdu:ev Sat Dec 12 07:27:11 AM GMT 2026
+EvCapData4 exit=0 t=11s
+EvCap4c exit=0 t=60s
+== chain rdu:ev Sat Dec 12 07:28:37 AM GMT 2026
+== chain rdu:ev Sat Dec 12 07:28:37 AM GMT 2026
+EvCap4a exit=143 t=62s
+== chain rdu:ev Sat Dec 12 07:30:05 AM GMT 2026
+EvCapCount exit=1 t=5s
+== chain rdu:ev Sat Dec 12 07:30:31 AM GMT 2026
+EvCap4b exit=143 t=161s
+EvCapCount exit=0 t=96s
+== chain rdu:ev Sat Dec 12 07:33:53 AM GMT 2026
+EvChoq exit=0 t=7s
+EvCapData3 exit=0 t=6s
+EvCap3 exit=0 t=38s
+EvCapData4 exit=0 t=7s
+EvCap4Tmin0 exit=0 t=52s
+== chain rdu:ev Sat Dec 12 07:36:01 AM GMT 2026
+== chain rdu:ev Sat Dec 12 07:36:01 AM GMT 2026
+EvCap4Tmin1 exit=0 t=60s
+EvCap4Tmin2 exit=0 t=33s
+EvCap4Tmax1 exit=0 t=97s
+EvCap4Tmax0 exit=0 t=36s
+EvCap4Tmax2 exit=0 t=46s
+EvCapCount exit=0 t=6s
+EvCap4c exit=0 t=47s
+EvCapEnum exit=1 t=33s
+== chain rdu:ev Sat Dec 12 07:39:34 AM GMT 2026
+EvCapEnum exit=1 t=36s
+== chain rdu:ev Sat Dec 12 07:40:31 AM GMT 2026
+EvCapEnum exit=0 t=46s
+== chain rdu:ev Sat Dec 12 07:41:19 AM GMT 2026
+EvSanity exit=0 t=9s
+EvCap4 exit=0 t=9s
+rdu_ev_full exit=0 t=3s
+== CLEAN REBUILD Sat Dec 12 07:41:44 AM GMT 2026
+== chain rdu:ev Sat Dec 12 07:41:44 AM GMT 2026
+EvDefs exit=0 t=4s
+EvNull exit=0 t=4s
+EvNullData exit=0 t=8s
+EvNullThm exit=0 t=22s
+EvBits exit=0 t=4s
+EvChoq exit=0 t=5s
+EvSanity exit=0 t=4s
+EvCapData3 exit=0 t=6s
+EvCap3 exit=0 t=33s
+EvCapData4 exit=0 t=8s
+EvCap4Tmin0 exit=0 t=45s
+EvCap4Tmin1 exit=0 t=39s
+EvCap4Tmin2 exit=0 t=33s
+EvCap4Tmax0 exit=0 t=31s
+EvCap4Tmax1 exit=0 t=38s
+EvCap4Tmax2 exit=0 t=49s
+EvCap4c exit=0 t=49s
+EvCap4 exit=0 t=17s
+EvCapCount exit=0 t=4s
+EvCapEnum exit=0 t=42s
+rdu_ev_full exit=0 t=8s
+EvHaikuGrid exit=0 t=66s

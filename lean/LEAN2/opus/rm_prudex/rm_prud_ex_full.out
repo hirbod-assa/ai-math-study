@@ -1,0 +1,161 @@
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:19:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+'EqAtomless.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqAtomless.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqAtomless.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:225:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+'AtomlessFinite.exists_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtomlessFinite.integral_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtomlessFinite.measureReal_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:331:78: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:320:8: warning: Unused tactic linter: `simp only [Matrix.head_cons]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RmPrudEx.rho_pc_not_consistent_c_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.iii_empty_subdifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.rhoM_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:440:6: warning: Unused tactic linter: `nlinarith [mul_nonneg (show 0 ≤ t - 29 / 10 by linarith)
+    (show 0 ≤ 31 / 10 - t by linarith)]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:440:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RmPrudEx.es_finite_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:557:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuous_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:526:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:526:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RmPrudEx.expectile_finite_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:675:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.int_lin2`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:779:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.rho2_lawinv`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:810:59: warning: Variable name `ha0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:810:80: warning: Variable name `hb0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RmPrudP2.rho2_S_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:918:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.bu`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1046:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1052:21: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'RmPrudP2.rhoMin_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP2.rhoMin_empty_subdifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPrudDeg.p_one_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1189:0: warning: automatically included section variable(s) unused in theorem `RmPrudP.Np_nonneg`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1199:0: warning: automatically included section variable(s) unused in theorem `RmPrudP.Np_smul`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1405:5: warning: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1466:0: warning: automatically included section variable(s) unused in theorem `RmPrudP.rhoP_lawinv`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1618:43: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1618:47: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1631:8: warning: Unused tactic linter: `simp only at a1 a2` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1640:8: warning: Unused tactic linter: `simp only at a1 a2` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1618:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1683:8: warning: Unused tactic linter: `simp only at a1 a2` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1692:8: warning: Unused tactic linter: `simp only at a1 a2` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/rm_prudex/rm_prud_ex_full.lean:1717:0: warning: automatically included section variable(s) unused in theorem `RmPrudP.rho2_eq_rhoP`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RmPrudP.rhoP_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.rhoP_S_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.rhoP_not_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.stoploss_p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.rho2_eq_rhoP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.rm_prud_ex_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP.rm_prud_ex_iii' depends on axioms: [propext, Classical.choice, Quot.sound]

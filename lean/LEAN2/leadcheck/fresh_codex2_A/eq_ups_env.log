@@ -1,0 +1,3 @@
+'EqUpsEnv.envelope_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEnv.transfer_envelope_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEnv.interior_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

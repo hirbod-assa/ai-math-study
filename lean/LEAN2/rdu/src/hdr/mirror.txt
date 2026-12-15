@@ -1,0 +1,15 @@
+/-
+rdu wave 2.  CLAIM rdu:mirror (Lemma, first-order gap and reflection).
+(i) If u = id + eps g and h(S_i) = S_i - eps c(S_i) at the levels of X, then
+gap_h(X) = eps F_{g,c}(X) - eps^2 sum_{i>=2} c(S_i)(g(x_i)-g(x_{i-1})), with
+F_{g,c}(X) = E g(X) - g(E X) - sum_{i>=2} c(S_i)(x_i - x_{i-1}).  (ii) With ĝ(x)=g(1-x), ĉ(s)=c(1-s):
+F_{ĝ,ĉ}(1-X) = F_{g,c}(X).
+Main theorems: `LPB1.mirror_i`, `LPB1.mirror_ii`.
+Definitions against the document: a lottery is given by a weakly ordered vector (x_0<=...<=x_{n-1}, masses
+p_i>=0, total 1: `IsVec n x p`, `ofVec`), with levels S_i = sum_{j>=i} p_j = `sig p n i` (0-indexed, so the
+document's i>=2 is `i ∈ Ico 1 n`).  The gap is the genuine `gap` of the lottery `ofVec n x p H` (equal
+values are merged, zero masses dropped).  `Fgc n x p g c` is F_{g,c}.  `refx`, `refp` are the vector of
+1-X (x'_i = 1 - x_{n-1-i}, p'_i = p_{n-1-i}).  The sign of c is not used; h is any function with
+h 0 = 0, h 1 = 1 satisfying the level condition.
+Differences from the document: values may coincide (weakly ordered vector); otherwise none.
+-/

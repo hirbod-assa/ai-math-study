@@ -1,0 +1,16 @@
+<PROOF>/LEAN2/opus/pool2/PoolProb.lean:44:12: warning: `MeasureTheory.NoAtoms` has been deprecated: Use `MeasureTheory.NullSingletonClass` instead
+
+Hint: Replace the deprecated name:
+  N̵o̵A̵t̵o̵m̵s̵N̲u̲l̲l̲S̲i̲n̲g̲l̲e̲t̲o̲n̲C̲l̲a̲s̲s̲
+<PROOF>/LEAN2/opus/pool2/PoolProb.lean:101:0: warning: automatically included section variable(s) unused in theorem `RMPoolProb.pool_one`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RMPoolProb.spe_implies_cstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.spe_to_spm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.spm_to_p3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.p3_to_p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.four_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.necessity_cstar' depends on axioms: [propext, Classical.choice, Quot.sound]

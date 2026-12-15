@@ -1,0 +1,52 @@
+<PROOF>/LEAN2/ri2/ri_Hr.lean:52:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/ri2/ri_Hr.lean:123:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/ri2/ri_Hr.lean:357:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/ri2/ri_Hr.lean:357:40: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/ri2/ri_Hr.lean:357:44: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/ri2/ri_Hr.lean:467:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ri2/ri_Hr.lean:481:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ri2/ri_Hr.lean:512:7: warning: Variable name `μ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _μ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ri2/ri_Hr.lean:512:9: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ri2/ri_Hr.lean:512:11: warning: Variable name `π` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _π
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RiHr.Hr_prop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiHr.Hr_weights_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiHr.F_Hr' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+<PROOF>/LEAN2/opus/spec2/Final.lean:82:6: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [integral_const, smul_eq_mul, mul_one, probReal_univ] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec2/Final.lean:178:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̲diff_eq_empty
+'RMC.rm_spec_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_one' depends on axioms: [propext, Classical.choice, Quot.sound]

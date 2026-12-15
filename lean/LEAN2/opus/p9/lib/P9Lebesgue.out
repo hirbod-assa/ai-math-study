@@ -1,0 +1,4 @@
+<PROOF>/LEAN2/opus/p9/P9Lebesgue.lean:50:23: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  Set.s̲diff_subset

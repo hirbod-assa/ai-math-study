@@ -1,0 +1,22 @@
+<PROOF>/LEAN2/cxweak/dep_cxmin_weak.lean:152:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/cxweak/dep_cxmin_weak.lean:188:28: warning: Variable name `η` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _η
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DepCxminWeak.dep_cxmin_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Fw_no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Fw_no_stoploss_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Fw_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Feta_no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Feta_no_stoploss_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.Feta_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepCxminWeak.weak_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]

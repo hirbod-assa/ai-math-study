@@ -1,0 +1,3 @@
+'EqUpsTwo.complementary_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.finite_layer_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.weighted_maximiser' depends on axioms: [propext, Classical.choice, Quot.sound]

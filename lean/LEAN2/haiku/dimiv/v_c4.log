@@ -1,0 +1,38 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:327:45: error: Application type mismatch: The argument
+  convex_ge_dot ptQ ?m.287
+has type
+  Convex ℝ {p | ?m.287 ≤ p ⬝ᵥ ptQ}
+but is expected to have type
+  Convex ℝ {p | ptQ ⬝ᵥ g0 ≤ ptQ ⬝ᵥ p}
+in the application
+  convexHull_min (fun g hg => hmin g hg) (convex_ge_dot ptQ ?m.287)
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:334:71: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.343 = ?m.343
+but is expected to have type
+  (fun p => p ⬝ᵥ ptQ) g0 = ptQ ⬝ᵥ g0
+in the application
+  ⟨hg0C, rfl⟩
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:365:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:372:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'AmbIV.dim_v_triangle' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.dim_v_not_fin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.grad_of_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.grad_of_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.I_eq_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.q_mem_Gset' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

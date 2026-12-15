@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/opus/B56/B56NPlayer.lean:60:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/B56/B56NPlayer.lean:60:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/B56/B56NPlayer.lean:108:0: warning: automatically included section variable(s) unused in theorem `InsB56.premX_nrm`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InsB56.costN_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.MFE_eps_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.epsN_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

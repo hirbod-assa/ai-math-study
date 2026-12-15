@@ -1,0 +1,2 @@
+'EqUpsTwoOpus.eq_ups_two_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwoOpus.eq_ups_two_HRDU' depends on axioms: [propext, Classical.choice, Quot.sound]

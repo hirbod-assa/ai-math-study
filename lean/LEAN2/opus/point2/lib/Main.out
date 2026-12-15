@@ -1,0 +1,27 @@
+<PROOF>/LEAN2/opus/point2/Main.lean:30:52: warning: This simp argument is unused:
+  Measure.restrict_apply_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [μ₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/point2/Main.lean:48:10: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/point2/Main.lean:54:50: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/point2/Main.lean:141:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_eq_empty
+<PROOF>/LEAN2/opus/point2/Main.lean:218:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

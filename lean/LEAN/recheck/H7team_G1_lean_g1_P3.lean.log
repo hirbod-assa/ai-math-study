@@ -1,0 +1,1 @@
+'H1Refute.strong_form_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

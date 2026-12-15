@@ -1,0 +1,5 @@
+'LPF.Mirror.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Mirror.part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Mirror.part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Mirror.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Mirror.exponential_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

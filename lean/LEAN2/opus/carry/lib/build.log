@@ -1,0 +1,46 @@
+== chain rdu:carry Sat Dec 12 06:54:00 AM GMT 2026
+RduFiniteAdd exit=0 t=4s
+rdu_thmB exit=0 t=6s
+rdu_carry exit=0 t=7s
+== chain rdu:carry Sat Dec 12 06:58:20 AM GMT 2026
+CarryBase exit=1 t=4s
+== chain rdu:carry Sat Dec 12 06:58:39 AM GMT 2026
+CarryBase exit=0 t=5s
+== chain rdu:carry Sat Dec 12 07:02:25 AM GMT 2026
+CarryD exit=1 t=5s
+== chain rdu:carry Sat Dec 12 07:02:34 AM GMT 2026
+CarryD exit=1 t=5s
+== chain rdu:carry Sat Dec 12 07:02:45 AM GMT 2026
+CarryD exit=1 t=13s
+== chain rdu:carry Sat Dec 12 07:03:06 AM GMT 2026
+CarryD exit=1 t=18s
+== chain rdu:carry Sat Dec 12 07:03:35 AM GMT 2026
+CarryD exit=1 t=18s
+== chain rdu:carry Sat Dec 12 07:03:58 AM GMT 2026
+CarryD exit=0 t=13s
+== chain rdu:carry Sat Dec 12 07:09:24 AM GMT 2026
+CarryB1 exit=1 t=66s
+== chain rdu:carry Sat Dec 12 07:10:37 AM GMT 2026
+CarryB1 exit=0 t=4s
+== chain rdu:carry Sat Dec 12 07:12:17 AM GMT 2026
+CarryB2 exit=0 t=6s
+== chain rdu:carry Sat Dec 12 07:14:44 AM GMT 2026
+CarryB exit=1 t=6s
+== chain rdu:carry Sat Dec 12 07:15:05 AM GMT 2026
+CarryB exit=0 t=4s
+== chain rdu:carry Sat Dec 12 07:16:10 AM GMT 2026
+CarryB exit=1 t=4s
+== chain rdu:carry Sat Dec 12 07:16:19 AM GMT 2026
+CarryB exit=0 t=4s
+== chain rdu:carry Sat Dec 12 07:17:06 AM GMT 2026
+rdu_carry_full exit=0 t=3s
+== chain rdu:carry Sat Dec 12 07:17:29 AM GMT 2026
+RduFiniteAdd exit=0 t=3s
+rdu_thmB exit=0 t=6s
+rdu_carry exit=0 t=7s
+CarryBase exit=0 t=4s
+CarryD exit=0 t=15s
+CarryB1 exit=0 t=4s
+CarryB2 exit=0 t=7s
+CarryB exit=0 t=4s
+rdu_carry_full exit=0 t=4s

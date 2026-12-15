@@ -1,0 +1,2 @@
+'EqUpsHalf.majorisation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.half_layer_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]

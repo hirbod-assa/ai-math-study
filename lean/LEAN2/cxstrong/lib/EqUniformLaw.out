@@ -1,0 +1,4 @@
+'EqUniformLaw.quantile_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUniformLaw.quantile_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUniformLaw.realise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUniformLaw.atomless_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

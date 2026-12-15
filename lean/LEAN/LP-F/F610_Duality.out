@@ -1,0 +1,126 @@
+<PROOF>/LEAN/LP-F/F610_Duality.lean:70:4: warning: The namespace `FB` is duplicated in the declaration `LPF.FB.FB`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:98:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.pr_compl`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:101:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.mem_F`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:150:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.sum_swap`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:176:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.cov_nonneg`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:180:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.cov_smul`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:224:34: warning: `stdSimplex` has been deprecated: Use `Convexity.StdSimplex` instead
+
+Note: The updated constant has a different type:
+  (R : Type u) → [LE R] → [AddCommMonoid R] → [One R] → Type v → Type (max u v)
+instead of
+  (𝕜 : Type u_2) → (ι : Type u_1) → [Semiring 𝕜] → [PartialOrder 𝕜] → [Fintype ι] → Set (ι → 𝕜)
+<PROOF>/LEAN/LP-F/F610_Duality.lean:225:19: warning: `isCompact_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.compactSpace` instead
+
+Note: The updated constant has a different type:
+  ∀ (R : Type u_1) (M : Type u_2) [inst : Ring R] [inst_1 : TopologicalSpace R] [IsTopologicalRing R]
+    [inst_3 : PartialOrder R] [inst_4 : IsStrictOrderedRing R] [CompactIccSpace R] [OrderClosedTopology R] [Finite M],
+    CompactSpace (Convexity.StdSimplex R M)
+instead of
+  ∀ (𝕜 : Type u_1) (ι : Type u_2) [inst : Fintype ι] [inst_1 : TopologicalSpace 𝕜] [inst_2 : Semiring 𝕜]
+    [inst_3 : PartialOrder 𝕜] [OrderClosedTopology 𝕜] [ContinuousAdd 𝕜] [CompactIccSpace 𝕜] [IsOrderedAddMonoid 𝕜],
+    IsCompact (stdSimplex 𝕜 ι)
+<PROOF>/LEAN/LP-F/F610_Duality.lean:223:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.simplex_compact`:
+  [DecidableEq S]
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:227:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.simplex_convex`:
+  [DecidableEq S]
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:296:12: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:355:0: warning: automatically included section variable(s) unused in theorem `LPF.FB.sup'_sub_const`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F610_Duality.lean:372:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:375:61: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:376:59: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:376:78: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:380:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:383:61: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:384:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:384:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:432:22: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:433:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-F/F610_Duality.lean:444:22: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+'LPF.FB.FB_iff_bal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.bal_iff_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.FB_iff_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.FB_iff_farkas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.hom_to_FB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.FB_to_bal' depends on axioms: [propext, Classical.choice, Quot.sound]

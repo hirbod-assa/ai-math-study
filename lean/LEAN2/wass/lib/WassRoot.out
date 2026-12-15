@@ -1,0 +1,29 @@
+<PROOF>/LEAN2/wass/src/WassRoot.lean:66:43: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/wass/src/WassRoot.lean:83:18: warning: This simp argument is unused:
+  max_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_left, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/wass/src/WassRoot.lean:83:32: warning: This simp argument is unused:
+  max_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [max_eq_right, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/wass/src/WassRoot.lean:202:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'WassRoot.Qr_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassRoot.Qr_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassRoot.Gbar_Qr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassRoot.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassRoot.Qr_surj' depends on axioms: [propext, Classical.choice, Quot.sound]

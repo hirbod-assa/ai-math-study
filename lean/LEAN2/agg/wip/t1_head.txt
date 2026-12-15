@@ -1,0 +1,25 @@
+/-
+Subject agg, Lean wave 2: agg:thm:T1 and agg:prop:PI.
+agg:thm:T1  Common strict ranking u_i(x_1)>...>u_i(x_m), condition (R), weighting functions
+  continuous on [0,1] and C^1 on (0,1) with positive derivative, u0 arbitrary.
+  (a) PI and WP on all lotteries iff u0 = sum a_i u_i + b with a>=0, a<>0, and w_i=w0 whenever
+      a_i>0; then V0 = sum a_i V_i + b and a is unique.          AggT1.T1a, AggT1.T1_unique
+  (b) SP iff moreover all a_i>0, so all w_i=w0.                   AggT1.T1b
+agg:prop:PI  (i) u0 strictly decreasing along x_1..x_m: PI iff V0 = sum beta_i V_i + b, w_i=w0
+  whenever beta_i<>0.  (ii) u0 strictly increasing: PI iff u0 = -sum beta_i u_i + b, w_i = dual w0
+  whenever beta_i<>0.                                              AggT1.PI_i, AggT1.PI_ii
+Definitions against the document:
+ * X = Fin (K+1), K = m-1; index 0 is x_1. A common strict ranking: every u_i `StrictAnti`.
+ * `AggRDU.V` is the rank-dependent value on all lotteries of X (see AggRDU.V_gaps).
+ * `Reg w a`: w(0)=0, w(1)=1, w continuous on [0,1], derivative a on (0,1), a continuous and
+   positive on (0,1). Monotonicity of w follows and is not assumed.
+ * `gap`, `CondR`: the gap vectors d_k and condition (R) as stated (span of {d_j : j<>k} = R^n).
+ * PI, WP, SP written out in each theorem.
+Differences:
+ * K >= 1 (m >= 2) is assumed. For m=1 condition (R) is vacuous and T1 (a) is false (T1a_false_m1);
+   the document's remark "(R) implies m>=n+2" presupposes m>=2.
+ * T1b assumes n >= 1 (the document's setting).
+Proof route: that of the supplement, with two simplifications: Lemma grad uses the open mapping
+theorem for (F, V0) instead of the implicit function theorem; Step 2 goes from P to max(P,P') one
+coordinate at a time instead of using connectedness.
+-/

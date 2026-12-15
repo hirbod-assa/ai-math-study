@@ -1,0 +1,4 @@
+<PROOF>/LEAN2/opus/nec/NecReal.lean:204:11: warning: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict

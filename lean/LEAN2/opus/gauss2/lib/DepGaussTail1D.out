@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/opus/gauss2/DepGaussTail1D.lean:107:33: warning: Variable name `hγ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/gauss2/DepGaussTail1D.lean:167:30: warning: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DepGauss.kfun_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.MPhi_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.upper1D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.logPhi_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.subst1D' depends on axioms: [propext, Classical.choice, Quot.sound]

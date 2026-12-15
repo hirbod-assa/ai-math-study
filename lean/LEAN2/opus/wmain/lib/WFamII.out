@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/wmain/WFamII.lean:91:8: warning: Unused tactic linter: `simp only at e` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/wmain/WFamII.lean:113:6: warning: Unused tactic linter: `simp only at e3` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/wmain/WFamII.lean:147:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/opus/wmain/WFamII.lean:147:52: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,20 @@
+<PROOF>/LEAN2/haiku/mid/DepMidFull.lean:214:19: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/mid/DepMidFull.lean:306:39: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DepMid.lawTail_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.weightedProb48_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.weightedProb48_lt_tail48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.stairDensity_noninc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.exact_at_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.splice_regular_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMid.splice_index_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0

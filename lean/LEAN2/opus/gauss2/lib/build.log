@@ -1,0 +1,13 @@
+== build Sat Dec 12 11:48:51 AM GMT 2026
+DepGaussPhi exit=0 t=14s
+DepGaussCore exit=0 t=8s
+DepGaussPartI exit=0 t=8s
+DepGaussN2 exit=0 t=6s
+dep_gauss_thm_parts exit=0 t=4s
+DepGaussLaw2 exit=0 t=5s
+DepGaussTail1D exit=0 t=6s
+DepGaussBeta exit=0 t=5s
+DepGaussTail exit=0 t=11s
+DepGaussCertificate exit=0 t=5s
+DepGauss2Parts exit=0 t=5s
+total 77s (wall clock, includes waiting for a shared slot)

@@ -1,0 +1,14 @@
+<PROOF>/LEAN2/opus/rm_submod/Converse.lean:27:0: warning: automatically included section variable(s) unused in theorem `RmSubmod.intL1`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_submod/Converse.lean:39:0: warning: automatically included section variable(s) unused in theorem `RmSubmod.pair_neg`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RmSubmod.gradients_eq_of_max_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmod.rm_submod_converse' depends on axioms: [propext, Classical.choice, Quot.sound]

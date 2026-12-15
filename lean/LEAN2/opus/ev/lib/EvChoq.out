@@ -1,0 +1,83 @@
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:358:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:359:26: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:363:21: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:363:30: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:364:28: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:364:37: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:368:25: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:369:32: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:469:19: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [masksLT]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:548:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:562:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:572:60: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:573:61: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:580:40: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:581:41: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:597:52: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [masksLT, ha, hb, Nat.or_lt_two_pow ha hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/ev/EvChoq.lean:621:27: warning: This simp argument is unused:
+  Nat.two_pow_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [masksLT, ha, hb, lt_of_le_of_lt Nat.and_le_left ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

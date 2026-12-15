@@ -1,0 +1,4 @@
+'dep_mix_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_tail_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

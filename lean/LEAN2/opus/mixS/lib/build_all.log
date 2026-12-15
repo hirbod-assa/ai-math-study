@@ -1,0 +1,26 @@
+=== build_all Sat Dec 12 07:26:30 AM GMT 2026
+EqAtomless (src <PROOF>/LEAN2/wave5/B) exit=0 t=5s
+EqUniformLaw (src <PROOF>/LEAN2/wave5/B) exit=0 t=5s
+AtomlessUniform (src <PROOF>/LEAN2/wave5/B) exit=0 t=7s
+dep_mix_weak (src <PROOF>/LEAN2/wave5/B) exit=0 t=8s
+MixWeakA (src <PROOF>/LEAN2/mixweak) exit=0 t=10s
+MixSys (src <PROOF>/LEAN2/mixweak) exit=0 t=7s
+MixSAbsorber (src <PROOF>/LEAN2/opus/mixS) exit=0 t=15s
+N2Density (src <PROOF>/LEAN2/opus/mixS) exit=0 t=6s
+MixSQuant (src <PROOF>/LEAN2/opus/mixS) exit=0 t=15s
+MixSConf (src <PROOF>/LEAN2/opus/mixS) exit=0 t=6s
+MixSWeights (src <PROOF>/LEAN2/opus/mixS) exit=0 t=8s
+MixSSample (src <PROOF>/LEAN2/opus/mixS) exit=0 t=11s
+MixSCount (src <PROOF>/LEAN2/opus/mixS) exit=0 t=4s
+MixSCoreP (src <PROOF>/LEAN2/opus/mixS) exit=0 t=6s
+MixSCore (src <PROOF>/LEAN2/opus/mixS) exit=0 t=5s
+MixSCore2 (src <PROOF>/LEAN2/opus/mixS) exit=0 t=5s
+MixSMainA (src <PROOF>/LEAN2/opus/mixS) exit=0 t=4s
+MixSMainB (src <PROOF>/LEAN2/opus/mixS) exit=0 t=6s
+MixSMainC (src <PROOF>/LEAN2/opus/mixS) exit=0 t=7s
+MixSMainD (src <PROOF>/LEAN2/opus/mixS) exit=0 t=8s
+MixSThresh (src <PROOF>/LEAN2/opus/mixS) exit=0 t=15s
+MixSN1 (src <PROOF>/LEAN2/opus/mixS) exit=0 t=7s
+MixSN2a (src <PROOF>/LEAN2/opus/mixS) exit=0 t=26s
+MixSN2b (src <PROOF>/LEAN2/opus/mixS) exit=0 t=10s
+MixSFull (src <PROOF>/LEAN2/opus/mixS) exit=0 t=7s

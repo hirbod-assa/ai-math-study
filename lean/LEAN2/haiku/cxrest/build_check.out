@@ -1,0 +1,8 @@
+EqAtomless (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+EqUniformLaw (src <PROOF>/LEAN2/wave5/B) exit=0 t=4s
+AtomlessUniform (src <PROOF>/LEAN2/wave5/B) exit=0 t=4s
+W1Comonotone (src <PROOF>/LEAN2/wave5/B) exit=0 t=4s
+CdfTransform (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+CxRestQuant (src <PROOF>/LEAN2/haiku/cxrest) exit=0 t=3s
+CxRestGlue (src <PROOF>/LEAN2/haiku/cxrest) exit=0 t=3s
+CxRestGap (src <PROOF>/LEAN2/haiku/cxrest) exit=0 t=5s

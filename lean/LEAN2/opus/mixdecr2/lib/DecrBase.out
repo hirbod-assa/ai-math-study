@@ -1,0 +1,16 @@
+<PROOF>/LEAN2/mixdecr/DecrBase.lean:143:21: warning: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/mixdecr/DecrBase.lean:185:14: warning: Variable name `hG` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hG
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'MixDecr.cdf_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Q_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Q_contOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Q_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]

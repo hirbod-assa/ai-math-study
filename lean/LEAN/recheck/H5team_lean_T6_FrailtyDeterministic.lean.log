@@ -1,0 +1,8 @@
+'J05Frailty.det_step_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.support_line_of_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.det_step_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.perspective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.event_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.frailty_event_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.concave_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Frailty.concave_step_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

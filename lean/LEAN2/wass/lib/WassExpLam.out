@@ -1,0 +1,4 @@
+'WassExpLam.qexpl_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassExpLam.qexpl_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassExpLam.Gexpl_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassExpLam.hence_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]

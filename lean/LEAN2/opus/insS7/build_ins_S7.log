@@ -1,0 +1,20 @@
+<PROOF>/LEAN2/opus/insS7/ins_S7.lean:182:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'InsS7.threefold_no_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Gap.band_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Gap.gap_not_nocover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Gap.not_threefold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Gap.maxK_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Gap.gap_no_nocover_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Flat.count_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Flat.maxK_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.Z_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.band_of_not_threefold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7.separation_nocover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7T0.exists_fat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7T0.Par.Δ_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7T1.Tp1_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7T1.exists_tangent1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS7Final.ins_thm_S_final' depends on axioms: [propext, Classical.choice, Quot.sound]

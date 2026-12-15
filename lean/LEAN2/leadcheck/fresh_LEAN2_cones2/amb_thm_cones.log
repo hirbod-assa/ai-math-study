@@ -1,0 +1,1 @@
+'AmbCones.cones_i' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'CxMin3.fam_20_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_20_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_20_7' depends on axioms: [propext, Classical.choice, Quot.sound]

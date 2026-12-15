@@ -1,0 +1,16 @@
+<PROOF>/LEAN2/codex2/A/eq_rdu_tk_brackets.lean:46:43: warning: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_tk_brackets.lean:97:42: warning: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EqRduTkBrackets.G_PL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduTkBrackets.G_PU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduTkBrackets.psi_BL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduTkBrackets.psi_BU' depends on axioms: [propext, Classical.choice, Quot.sound]

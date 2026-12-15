@@ -1,0 +1,30 @@
+<PROOF>/H12team/lean/B2_X1_cav3c_dual.lean:37:20: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/H12team/lean/B2_X1_cav3c_dual.lean:37:33: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/H12team/lean/B2_X1_cav3c_dual.lean:40:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/H12team/lean/B2_X1_cav3c_dual.lean:44:20: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K1B2.D1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B2.D2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B2.dual_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B2.D4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B2.D5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B2.alpha_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

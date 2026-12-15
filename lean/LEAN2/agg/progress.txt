@@ -1,0 +1,24 @@
+# label | verdict | file | theorems | note
+# Estimates (10 Dec): easy: ex:noR ex:mn1 ex:PIspan prop:T2sharp ex:binary prop:mirror thm:5c ex:nonsuff
+# medium: ex:D ex:RS prop:min (derive mean-difference formula) prop:kink ex:D3 prop:selfconj prop:hetero
+# hard: thm:T1 prop:PI thm:T2 cor:T2c ; blocked: none ; open (not claims): open1-4
+agg:ex:noR | FULL | agg-small-instances.lean | AggSmall.NoR.noR | RDU value defined in Lean and proved equal to the document formula (AggRDU.V_ordered, V_gaps)
+agg:ex:mn1 | FULL | agg-small-instances.lean | AggSmall.Mn1.mn1 | both signs c0=+-1/5
+agg:ex:PIspan | FULL | agg-small-instances.lean | AggSmall.PIspan.PIspan | includes spanning, failure of (R), exact WP pair
+agg:prop:T2sharp | FULL | agg-small-instances.lean | AggSmall.T2sharp.part_i, part_ii_pareto, part_ii_not_mixture, part_ii_PI_fails | any n in (i)
+agg:ex:binary | FULL | agg-small-instances.lean | AggSmall.Binary.binary |
+agg:prop:mirror | FULL-stronger | agg-small-instances.lean | AggSmall.Mirror.mirror | w arbitrary function (no monotonicity used)
+agg:prop:T3b | FULL | agg-quadratic.lean | AggQuad.meandiff, AggQuad.T3b | upgrade: mean-difference formula now derived from the RDU definition
+agg:ex:D | FULL | agg-quadratic.lean | AggQuad.exD | strict rankings included; no Gini hypothesis
+agg:ex:RS | FULL | agg-quadratic.lean | AggQuad.RS_i, AggQuad.RS_ii | (ii) via the supplement's Cramer formulas (verified)
+agg:prop:min | FULL | agg-quadratic.lean | AggQuad.prop_min | both witnesses (RDU and EU society)
+agg:ex:nonsuff | FULL | agg-ceu-instances.lean | AggCEU.N1.nonsuff_i, N2.nonsuff_ii_convex, N3.nonsuff_ii_nonconvex | chain condition, capacity, supermodularity and m=3,n=2 instance now included
+agg:ex:D3 | FULL | agg-ceu-instances.lean | AggCEU.D3.exD3 | all 36 certificates of the supplement verified
+agg:prop:hetero | FULL | agg-prop-hetero.lean | AggHetero.hetero, hetero_sharp_conditional | proposition as stated under (RMA),(5); sharper statement CONDITIONAL on the published implication CTPD->(5)
+agg:prop:selfconj | FULL | agg-exante.lean | AggExAnte.selfconj_nec, selfconj_suff, instance_uniform, instance_seven | n>=2; instance weights are step functions with the supplement's values
+agg:thm:5c | FULL | agg-exante.lean | LPC.ExAnte.degenerate_iff, nondecreasing_counterexample, AggExAnte.min_counterexample | F=min example now covered (one instance)
+agg:prop:kink | FULL | agg-prop-kink.lean | AggKink.kink_i, kink_ii | includes (R), C^1 and derivative zero only at 1/2
+agg:thm:T1 | FULL | agg-thm-T1.lean | AggT1.T1a, T1b, T1_unique, T1a_false_m1 | assumes m>=2; (a) is FALSE at m=1 where (R) is vacuous (T1a_false_m1)
+agg:prop:PI | FULL | agg-thm-T1.lean | AggT1.PI_i, PI_ii | assumes m>=2
+agg:thm:T2 | FULL | agg-thm-T2.lean | AggT2.T2_a, T2_b | all finitely supported lotteries; continuity of u0 not used; (b) assumes n>=1
+agg:cor:T2c | FULL | agg-thm-T2.lean | AggT2.T2c_a, T2c_b | confirms the unrefereed endpoint step (continuity of u0 not needed); (b) assumes n>=1

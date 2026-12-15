@@ -1,0 +1,10 @@
+<PROOF>/LEAN2/mixweak/MixSys.lean:287:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'MixSys.sys_intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSys.sys_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSys.floor_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSys.floor_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSys.sys_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSys.sys_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

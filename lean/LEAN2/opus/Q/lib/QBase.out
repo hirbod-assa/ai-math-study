@@ -1,0 +1,20 @@
+<PROOF>/LEAN2/opus/Q/QBase.lean:116:15: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  Set.mem_s̲diff
+<PROOF>/LEAN2/opus/Q/QBase.lean:117:18: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/Q/QBase.lean:216:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'EqUpsQFull.choq_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.lamopt_of_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

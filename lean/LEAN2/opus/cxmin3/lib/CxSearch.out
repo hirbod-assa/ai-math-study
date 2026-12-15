@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/cxmin3/CxSearch.lean:26:61: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/cxmin3/CxSearch.lean:51:32: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'CxMin3.cxmin_iii_no_small_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_smallest_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_smallest_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_failure_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

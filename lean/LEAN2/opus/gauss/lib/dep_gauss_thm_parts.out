@@ -1,0 +1,7 @@
+'DepGauss.dep_gauss_thm_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.partI_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_part_i_rv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_n2_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.pareto_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.mills' depends on axioms: [propext, Classical.choice, Quot.sound]

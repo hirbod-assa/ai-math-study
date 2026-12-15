@@ -1,0 +1,4 @@
+'LPB1.red_snap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.red_domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.red_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.red_max' depends on axioms: [propext, Classical.choice, Quot.sound]

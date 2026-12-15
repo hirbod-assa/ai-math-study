@@ -1,0 +1,24 @@
+<PROOF>/LEAN2/opus/insS7/ins_S7_C.lean:82:8: warning: `MeasureTheory.measure_diff_null` has been deprecated: Use `MeasureTheory.measure_sdiff_null` instead
+
+Hint: Replace the deprecated name:
+  measure_s̲diff_null
+<PROOF>/LEAN2/opus/insS7/ins_S7_C.lean:140:15: warning: This simp argument is unused:
+  mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_imp] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/insS7/ins_S7_C.lean:158:47: warning: Variable name `hle` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hle
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/insS7/ins_S7_C.lean:171:15: warning: This simp argument is unused:
+  mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_imp] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,114 @@
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:155:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:172:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:206:71: warning: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [intervalIntegral.integral_const, smul_eq_mul, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:253:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:270:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:292:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:360:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:374:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:385:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:444:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:574:39: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:646:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  volume {u | u ∈ Ioo 0 1 ∧ ?x < 2 ^ ?k * (1 + u)}
+in the target expression
+  ENNReal.ofReal (pk k) • volume (Prod.mk k ⁻¹' (fun p => 2 ^ p.1 * (1 + p.2)) ⁻¹' Ioi x ∩ Ioo 0 1) =
+    ENNReal.ofReal (pk k) * ENNReal.ofReal (uTail k x)
+
+case e_f
+x : ℝ
+k : ℕ
+⊢ ENNReal.ofReal (pk k) • volume (Prod.mk k ⁻¹' (fun p => 2 ^ p.1 * (1 + p.2)) ⁻¹' Ioi x ∩ Ioo 0 1) =
+    ENNReal.ofReal (pk k) * ENNReal.ofReal (uTail k x)
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:648:10: error(lean.unknownIdentifier): Unknown identifier `measurable_prod_mk_left`
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:664:13: error: Application type mismatch: The argument
+  Disjoint on fun k => Ico (2 ^ k) (2 ^ (k + 1))
+has type
+  Prop
+but is expected to have type
+  ?m.2 → ?m.2 → Prop
+in the application
+  Pairwise (Disjoint on fun k => Ico (2 ^ k) (2 ^ (k + 1)))
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:696:47: error: Application type mismatch: The argument
+  LT.lt.le hy3
+has type
+  y ≤ 2 ^ (k + 1)
+but is expected to have type
+  y < 2 ^ (k + 1)
+in the application
+  ⟨?m.301, LT.lt.le hy3⟩
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:696:22: error: Application type mismatch: The argument
+  lt_of_lt_of_le ?m.296 (LT.lt.le hy1)
+has type
+  ?m.293 < y
+but is expected to have type
+  2 ^ k ≤ y
+in the application
+  And.intro (lt_of_lt_of_le ?m.296 (LT.lt.le hy1))
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:706:67: error: linarith failed to find a contradiction
+k : ℕ
+x : ℝ
+hpos : 0 < 2 ^ k
+h : 2 ^ k ≤ x
+h2 : 2 ^ (k + 1) ≤ x
+y : ℝ
+hy1 : y ∈ Ioi x
+left✝ : 2 ^ k ≤ y
+hy3 : y < 2 ^ (k + 1)
+a✝ : y + 0 ≤ y
+⊢ False
+failed
+<PROOF>/LEAN2/haiku/mid/DepMidTail.lean:727:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Ioi x ∩ Ici 1
+in the target expression
+  ∫⁻ (a : ℝ) in Ici 1 ∩ Ioi x, ENNReal.ofReal (stairDensity a) =
+    ∑' (k : ℕ), ENNReal.ofReal (1 / 2 * (1 / 4) ^ k) * volume (Ioi x ∩ Ico (2 ^ k) (2 ^ (k + 1)))
+
+x : ℝ
+hU : Ioi x ∩ Ici 1 = ⋃ k, Ioi x ∩ Ico (2 ^ k) (2 ^ (k + 1))
+⊢ ∫⁻ (a : ℝ) in Ici 1 ∩ Ioi x, ENNReal.ofReal (stairDensity a) =
+    ∑' (k : ℕ), ENNReal.ofReal (1 / 2 * (1 / 4) ^ k) * volume (Ioi x ∩ Ico (2 ^ k) (2 ^ (k + 1)))

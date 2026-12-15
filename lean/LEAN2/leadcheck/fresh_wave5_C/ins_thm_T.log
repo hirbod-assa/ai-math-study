@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/wave5/C/ins_thm_T.lean:425:20: warning: This simp argument is unused:
+  Set.indicator_of_mem (show t ∈ Ioc F.s0 F.a from h)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fam.g, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/wave5/C/ins_thm_T.lean:427:20: warning: This simp argument is unused:
+  Set.indicator_of_notMem this
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fam.g, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'InsB.T_ii_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.budget_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.threshold_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

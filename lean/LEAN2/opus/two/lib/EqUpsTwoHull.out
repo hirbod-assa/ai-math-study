@@ -1,0 +1,5 @@
+'EqUpsTwoOpus.mean_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwoOpus.mean_mem_convexHull2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwoOpus.sep_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwoOpus.lowerSet2_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwoOpus.sep_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

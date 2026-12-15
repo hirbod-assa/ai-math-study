@@ -1,0 +1,3 @@
+'H1Refute.strong_form_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Refute.binary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H1Refute.V_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

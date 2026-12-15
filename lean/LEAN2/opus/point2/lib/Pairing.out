@@ -1,0 +1,45 @@
+<PROOF>/LEAN2/opus/point2/Pairing.lean:52:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/point2/Pairing.lean:59:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/point2/Pairing.lean:79:6: warning: `MeasureTheory.measure_diff` has been deprecated: Use `MeasureTheory.measure_sdiff` instead
+
+Hint: Replace the deprecated name:
+  measure_s̲diff
+<PROOF>/LEAN2/opus/point2/Pairing.lean:92:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/opus/point2/Pairing.lean:160:24: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset
+<PROOF>/LEAN2/opus/point2/Pairing.lean:162:24: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset
+<PROOF>/LEAN2/opus/point2/Pairing.lean:342:32: warning: `Set.union_diff_cancel` has been deprecated: Use `Set.union_sdiff_cancel` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵u̵n̵i̵o̵n̵_̵d̵i̵f̵f̵_̵c̵a̵n̵c̵e̵l̵u̲n̲i̲o̲n̲_̲s̲d̲i̲f̲f̲_̲c̲a̲n̲c̲e̲l̲
+<PROOF>/LEAN2/opus/point2/Pairing.lean:343:32: warning: `Set.union_diff_cancel` has been deprecated: Use `Set.union_sdiff_cancel` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵u̵n̵i̵o̵n̵_̵d̵i̵f̵f̵_̵c̵a̵n̵c̵e̵l̵u̲n̲i̲o̲n̲_̲s̲d̲i̲f̲f̲_̲c̲a̲n̲c̲e̲l̲
+<PROOF>/LEAN2/opus/point2/Pairing.lean:373:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_eq_empty

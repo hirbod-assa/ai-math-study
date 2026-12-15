@@ -1,0 +1,45 @@
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:137:60: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:147:31: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:309:68: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:325:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:327:28: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:333:63: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:345:48: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:347:15: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:440:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN/LP-C/Gini_3_12_3_16.lean:440:37: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LPC.Gini.utilitarian_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.EU_identity_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.four_needs_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.instanceD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.minimality_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.exampleR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Gini.line_metric' depends on axioms: [propext, Classical.choice, Quot.sound]

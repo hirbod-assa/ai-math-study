@@ -1,0 +1,113 @@
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:543:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [yr, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:614:18: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:704:36: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:704:49: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:730:21: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hik, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:730:26: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:730:31: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:745:42: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:746:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:747:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:754:19: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1021:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1345:17: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1345:39: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1508:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1508:41: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1364:48: warning: Variable name `hμ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B2/T225_pairwise_state.lean:1706:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'LPB2.T225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T225_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T225_n3_beh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.foc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.tangent_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

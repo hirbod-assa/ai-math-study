@@ -1,0 +1,2 @@
+'dep_bernoulli_floor_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_deficit_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]

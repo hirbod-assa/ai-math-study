@@ -1,0 +1,6 @@
+'InsS.K_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.slope_on_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.step5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.thm_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.cor_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.T_i' depends on axioms: [propext, Classical.choice, Quot.sound]

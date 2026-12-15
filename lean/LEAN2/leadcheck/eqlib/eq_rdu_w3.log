@@ -1,0 +1,44 @@
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:71:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:87:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:102:19: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:117:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:146:57: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:146:61: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_rdu_w3.lean:146:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'EqRduW3.w_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.w_cavex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.beta_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.gamma_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.beta_criterion_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduW3.gamma_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

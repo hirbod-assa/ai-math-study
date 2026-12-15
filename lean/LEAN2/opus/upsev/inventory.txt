@@ -1,0 +1,50 @@
+eq:ups:ev — evidence inventory
+
+The Lean modules prove mathematical bounds for the models. The archive documents
+which computations ran and their reported results. The local rational snapshot is
+gen/instances.json. Run python3 -IB gen/inventory.py to verify it without the
+archive, or add --archive to compare the snapshot against the archived inputs.
+The rational mixed-bound check takes the maximum of a separable piecewise-linear
+objective on the simplex. Each product of consecutive breakpoint intervals cuts
+out a polytope on which the objective is affine. At a vertex at most one
+coordinate is away from an interval endpoint. The script enumerates those
+vertices for the jackpot objective and for each mixed objective.
+
+P2 payoff-grid model, n=3, X=1, N=12, 91 nonnegative directions:
+  H12team/P2/p2_o1_scan.py and p2_o1_scan.out.txt record the scan.
+  cavex2, cavex3, kink3, hrdu2: Lean gives Vgrid=h at all 91 directions,
+  with the stronger conclusion for every nonnegative direction and N>=1.
+  smallbeta: 84 directions close by the exact rational mixed bound, 7 remain
+  open by that check. The rational checks are external to Lean.
+  wT: Lean gives Vgrid=9/20, h=1/3 at (1/3,1/3,1/3), gap 7/60.
+  wS is an additional comparison in the P2 output.
+
+R2 equal-probability cells with continuous payoffs, n=3, X=1:
+  H12team/R2/r2_j3_random_s1_K6_m6.out.txt lists 25 weightings and
+  r2_j3_random_s2_K12_m6.out.txt lists 14. The seed regeneration matches
+  their rational slopes. The document and R2 report describe 37.
+  The named instances covered by Lean include cav3c, hrdu2, cavex2, cavex3
+  and kink3. The bound is against the continuous jackpot support h even for
+  cell counts that cannot realize a maximizing jackpot.
+  r2_j3_wT_m6.out.txt records a separate six-cell positive-control run.
+
+X2 below gamma=1/3:
+  H12team/X2/a4_nohrdu_s31.out.txt records an n=3 upper-bound screen.
+  The 47 positive-gamma weightings have 79 directions each. Exact rational
+  mixed bounds close 3580 of 3713 pairs. The remaining 133 exceed h in this
+  bound. a6_s31_0.out.txt reports targeted primal searches, and
+  a13_symsplit_s31.out.txt reports further equal-weight checks.
+  a11_n4_s1.out.txt records 40 weightings with gamma in [1/4,1/3) and 50
+  directions each. Exact rational mixed bounds close 1847 of 2000 pairs.
+  The remaining 153 exceed h in this bound. The archive reports local
+  continuous-cell search results for unresolved cases.
+  These counts refer to the mixed bound alone. Its hypothesis is proved
+  sufficient in Lean; the per-direction rational checks are external.
+
+Searches through n=6 and over w:
+  H12team/R4/r4_search_hi_n3_m8.out.txt and the corresponding n=4,5,6
+  m6 outputs record searches over random w and directions. The n=6 run
+  reports 195 instances. The n=3,4,5 runs report 379, 333, 246 instances
+  respectively. All four report zero exact violations among returned candidates.
+  The Lean formalization does not certify the historical solver runs,
+  coverage of the local searches, or their stopping tolerances.

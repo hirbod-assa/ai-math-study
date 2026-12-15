@@ -1,0 +1,19 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:138:4: error: No goals to be solved
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:145:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?u ⬝ᵥ (?v - ?w)
+in the target expression
+  grad I x ⬝ᵥ ![-1, 0, 0] - grad I x ⬝ᵥ x = rv ⬝ᵥ ![-1, 0, 0] - rv ⬝ᵥ x
+
+I : (Fin 3 → ℝ) → ℝ
+hR : ∀ (φ : Fin 3 → ℝ), rv ⬝ᵥ φ ≤ qv ⬝ᵥ φ → rv ⬝ᵥ φ ≤ sv ⬝ᵥ φ → I φ = rv ⬝ᵥ φ
+x : Fin 3 → ℝ
+hd : DifferentiableAt ℝ I x
+hx1 : rv ⬝ᵥ x ≤ qv ⬝ᵥ x
+hx2 : rv ⬝ᵥ x ≤ sv ⬝ᵥ x
+key : ∀ (φ : Fin 3 → ℝ), rv ⬝ᵥ φ ≤ qv ⬝ᵥ φ → rv ⬝ᵥ φ ≤ sv ⬝ᵥ φ → grad I x ⬝ᵥ (φ - x) = rv ⬝ᵥ (φ - x)
+h0 : grad I x ⬝ᵥ x = rv ⬝ᵥ x
+m1 : grad I x ⬝ᵥ ![-1, 0, 0] - grad I x ⬝ᵥ x = rv ⬝ᵥ ![-1, 0, 0] - rv ⬝ᵥ x
+m2 : grad I x ⬝ᵥ ![0, -1, 0] - grad I x ⬝ᵥ x = rv ⬝ᵥ ![0, -1, 0] - rv ⬝ᵥ x
+m3 : grad I x ⬝ᵥ ![0, 0, 1] - grad I x ⬝ᵥ x = rv ⬝ᵥ ![0, 0, 1] - rv ⬝ᵥ x
+⊢ grad I x = rv
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:180:4: error: No goals to be solved

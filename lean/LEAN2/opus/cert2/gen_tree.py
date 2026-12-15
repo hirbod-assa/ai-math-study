@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""Parallel generator of the completeness decision tree for the n=6 (or 7) candidate list.
+usage: python3 gen_tree.py n depth nproc [CH] [FL]
+Uses the Builder of fanbuild.py (= opus/rays/gen_rays.py) unchanged for every node; the top `depth`
+levels of the tree are expanded in the main process, the subtrees below in worker processes.
+Writes FanTree{n}_{k}.lean (chunks, each `good{n}_c` proved by FanO.check_sound + decide +kernel)
+and FanRays{n}.lean (root: good{n}_root, rays{n}_complete, rays{n}_exact).
+A ray found that is not in the recorded list raises (= the list would be incomplete)."""
+import sys, os, json, pickle, time
+from multiprocessing import Pool
+import fanbuild as G
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+n = int(sys.argv[1]); D = int(sys.argv[2]); NP = int(sys.argv[3])
+CH = int(sys.argv[4]) if len(sys.argv) > 4 else 400
+FL = int(sys.argv[5]) if len(sys.argv) > 5 else 20000
+SCR = os.path.join(HERE, 'scratch%d' % n); os.makedirs(SCR, exist_ok=True)
+X1 = '<PROOF>/H11team/X1/t5_rays_m%d.json' % n
+listed = [list(x) + list(y) for x, y in json.load(open(X1))]
+
+
+class TopB(G.Builder):
+    def build(s, T1, N1, U):
+        if len(T1) + len(N1) == D:
+            s.tasks.append((T1, N1, U)); return ('task', len(s.tasks) - 1)
+        return super().build(T1, N1, U)
+
+
+def cut_tree(t, T1, N1, chunks):
+    """returns proof-structure; chunks gets (T1,N1,tree) of <=CH leaves"""
+    if G.nleaves(t) <= CH or t[0] != 'split':
+        chunks.append((T1, N1, t)); return ('chunk', len(chunks) - 1)
+    f = t[1]
+    return ('node', f, T1, N1, cut_tree(t[2], [f] + T1, N1, chunks), cut_tree(t[3], T1, [f] + N1, chunks))
+
+
+def work(i_task):
+    i, (T1, N1, U) = i_task
+    fn = os.path.join(SCR, 't%d.pkl' % i)
+    if os.path.exists(fn):
+        return i, pickle.load(open(fn, 'rb'))
+    B = G.Builder(n, listed)
+    t0 = time.time()
+    tree = G.Builder.build(B, T1, N1, U)
+    chunks = []
+    top = cut_tree(tree, T1, N1, chunks)
+    res = (top, [(a, b, G.tree_str(t), G.nleaves(t)) for a, b, t in chunks], dict(B.stats), time.time() - t0)
+    pickle.dump(res, open(fn + '.tmp', 'wb')); os.rename(fn + '.tmp', fn)
+    return i, res
+
+
+if __name__ == '__main__':
+    B = TopB(n, listed); B.tasks = []
+    topt = B.build([], [], list(range(len(B.F))))
+    print('top: %d tasks, top stats %s' % (len(B.tasks), B.stats), flush=True)
+    results = {}
+    t0 = time.time()
+    with Pool(NP) as P:
+        for i, res in P.imap_unordered(work, list(enumerate(B.tasks)), chunksize=1):
+            results[i] = res
+            print('task %d done (%d/%d) stats %s %.0fs elapsed %.0fs' % (i, len(results), len(B.tasks), res[2], res[3], time.time() - t0), flush=True)
+    # assemble: global chunk list
+    gchunks = []   # (T1,N1,str,nl)
+    def rebase(top, off):
+        if top[0] == 'chunk': return ('chunk', top[1] + off)
+        return ('node', top[1], top[2], top[3], rebase(top[4], off), rebase(top[5], off))
+    task_top = {}
+    for i in range(len(B.tasks)):
+        top, ch, st, _ = results[i]
+        task_top[i] = rebase(top, len(gchunks)); gchunks.extend(ch)
+    # top-level leaves (above depth D) as chunks too
+    def cutTop(t, T1, N1):
+        if t[0] == 'task': return task_top[t[1]]
+        if t[0] == 'split':
+            f = t[1]
+            return ('node', f, T1, N1, cutTop(t[2], [f] + T1, N1), cutTop(t[3], T1, [f] + N1))
+        gchunks.append((T1, N1, G.tree_str(t), 1)); return ('chunk', len(gchunks) - 1)
+    root = cutTop(topt, [], [])
+    tot = sum(c[3] for c in gchunks)
+    print('chunks', len(gchunks), 'leaves', tot, flush=True)
+    files, cur, cnt = [], [], 0
+    for k, c in enumerate(gchunks):
+        if cur and cnt + c[3] > FL: files.append(cur); cur, cnt = [], 0
+        cur.append(k); cnt += c[3]
+    if cur: files.append(cur)
+    L = G.L
+    for fi, ks in enumerate(files):
+        o = ['import FanData%d\n' % n, 'set_option linter.all false\nset_option maxRecDepth 100000\n\nnamespace FanO\n']
+        for k in ks:
+            T1, N1, s, nl = gchunks[k]
+            o.append('def tr%d_%d : Tree := %s\n' % (n, k, s))
+            o.append('theorem good%d_%d : Good %d listed%d %s %s :=\n  check_sound %d H%d KF%d listed%d [] H%d_eq KF%d_eq (by simp) tr%d_%d %s %s (by decide +kernel)\n'
+                     % (n, k, n, n, L(T1), L(N1), n, n, n, n, n, n, n, k, L(T1), L(N1)))
+        o.append('\nend FanO\n')
+        open(os.path.join(HERE, 'FanTree%d_%d.lean' % (n, fi)), 'w').write('\n'.join(o))
+    def proof(nd):
+        if nd[0] == 'chunk': return 'good%d_%d' % (n, nd[1])
+        _, f, T1, N1, z, nz = nd
+        return '(good_split listed%d %d %s %s %s %s)' % (n, f, L(T1), L(N1), proof(z), proof(nz))
+    o = ['import FanTree%d_%d' % (n, fi) for fi in range(len(files))]
+    o.append('import FanDistinct%d\nimport FanMain\n' % n)
+    o.append('/-! Completeness of the recorded candidate list for n = %d (generated by gen_tree.py). -/\n' % n)
+    o.append('set_option linter.all false\nset_option maxRecDepth 100000\n\nnamespace FanO\n')
+    o.append('theorem good%d_root : Good %d listed%d [] [] :=\n  %s\n' % (n, n, n, proof(root)))
+    o.append('''/-- **completeness** : every extreme ray of every cell (n = {n}) is a positive multiple of a listed vector -/
+theorem rays{n}_complete : ∀ p : Pt {n}, FanRay p → ∃ g ∈ listed{n}, ∃ c : ℝ, 0 < c ∧ p = c • ofZ {n} g := by
+  intro p hp
+  exact good{n}_root p (fanRay_kerLine hp) (by simp) (by simp)
+
+/-- the extreme rays of the fan for n = {n}: exactly the {cnt} listed rays -/
+theorem rays{n}_exact :
+    (∀ p : Pt {n}, FanRay p → ∃ g ∈ listed{n}, ∃ c : ℝ, 0 < c ∧ p = c • ofZ {n} g) ∧
+    (∀ g ∈ listed{n}, FanRay (ofZ {n} g)) ∧
+    listed{n}.Pairwise (fun g h => ¬ ∃ c : ℝ, 0 < c ∧ ofZ {n} g = c • ofZ {n} h) ∧
+    listed{n}.length = {cnt} :=
+  ⟨rays{n}_complete, fun g hg => (certs{n}_rays g hg).1, rays{n}_distinct, rays{n}_count⟩
+
+end FanO
+
+#print axioms FanO.rays{n}_exact
+'''.format(n=n, cnt=len(listed)))
+    open(os.path.join(HERE, 'FanRays%d.lean' % n), 'w').write('\n'.join(o))
+    json.dump({'n': n, 'leaves': tot, 'chunks': len(gchunks), 'files': len(files)}, open(os.path.join(HERE, 'gen_tree_%d.json' % n), 'w'))
+    print('files', len(files))

@@ -1,0 +1,29 @@
+<PROOF>/LEAN2/haiku/half/eq_ups_half2.lean:198:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/haiku/half/eq_ups_half2.lean:261:8: warning: automatically included section variable(s) unused in theorem `_private._stdin.0.EqUpsHalf.rho_integral`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/half/eq_ups_half2.lean:554:80: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EqUpsHalf.alloc_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.jensen_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.psi_majorisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.alloc_le_psiHat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.psiHat_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.half_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.sup_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.V_eq_L_of_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

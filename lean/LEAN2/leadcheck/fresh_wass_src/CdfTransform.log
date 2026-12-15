@@ -1,0 +1,38 @@
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:38:27: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:46:27: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:64:18: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:87:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:113:50: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:116:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:117:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/leanwork/PROOF/LEAN2/wave5/B/CdfTransform.lean:143:4: warning: Unused tactic linter: `change k (V' ω) ≤ x ↔ k (V ω) ≤ x` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'CdfTransform.pit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CdfTransform.quantile_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CdfTransform.exists_uniform_everywhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CdfTransform.comonotone_W1_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

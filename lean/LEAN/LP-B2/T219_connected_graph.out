@@ -1,0 +1,141 @@
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:531:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [yr, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:602:18: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:692:36: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:692:49: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:718:21: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hik, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:718:26: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:718:31: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:733:42: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:734:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:735:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:742:19: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1009:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1333:17: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1333:39: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1496:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1496:41: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1352:48: warning: Variable name `hμ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:1694:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:2103:13: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:2220:18: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [g, add_zero, zero_smul, one_mul] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:2227:30: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T219_connected_graph.lean:2329:4: warning: This simp argument is unused:
+  ← Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [entC, hx.2, Real.log_one, mul_zero, sub_zero, add_mul, Finset.sum_add_distrib]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LPB2.T219_beh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T219_path_beh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.invariant_of_shannon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T219_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T219_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.ratioForm_of_shannon' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

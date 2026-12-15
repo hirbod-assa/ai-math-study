@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/pool2/PoolSuff.lean:204:21: warning: Variable name `hK0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/pool2/PoolSuff.lean:245:0: warning: automatically included section variable(s) unused in theorem `RMPoolSuff.pool_eq_fin`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

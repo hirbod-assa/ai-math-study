@@ -1,0 +1,25 @@
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:58:26: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:67:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:80:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:80:62: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  mem_s̲diff
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:83:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_eq_empty
+<PROOF>/LEAN2/wave5/B/W1Comonotone.lean:85:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_eq_empty
+'W1Comonotone.comonotone_W1' depends on axioms: [propext, Classical.choice, Quot.sound]

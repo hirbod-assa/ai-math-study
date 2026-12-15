@@ -1,0 +1,26 @@
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:38:8: warning: `Set.image_compl_eq_range_diff_image` has been deprecated: Use `Set.image_compl_eq_range_sdiff_image` instead
+
+Hint: Replace the deprecated name:
+  Set.image_compl_eq_range_s̲diff_image
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:48:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:115:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:115:82: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:115:86: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:120:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:120:82: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/p9/P9Ex.lean:120:86: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

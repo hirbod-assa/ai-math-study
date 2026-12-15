@@ -1,0 +1,49 @@
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:72:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:72:40: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:103:0: warning: automatically included section variable(s) unused in theorem `RduCarryB.tcl_Tmin`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:104:0: warning: automatically included section variable(s) unused in theorem `RduCarryB.tcl_Tmax`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:105:0: warning: automatically included section variable(s) unused in theorem `RduCarryB.tcl_union`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:146:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:195:24: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:199:24: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:249:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/haiku/carry/carry_b.lean:249:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RduCarryB.carry_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryB.carry_b_Tmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryB.carry_b_Tmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryB.carry_b_union' depends on axioms: [propext, Classical.choice, Quot.sound]

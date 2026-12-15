@@ -1,0 +1,8 @@
+'LPF.FB.Larger.item_i_FB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_i_SFB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_ii_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_ii_subspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_ii_nonaffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_iv_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Larger.item_iv_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/ins/inspropB12.lean:78:0: warning: automatically included section variable(s) unused in theorem `InsB12.frac_le_one`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/inspropB12.lean:199:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'InsB12.partA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB12.partB' depends on axioms: [propext, Classical.choice, Quot.sound]

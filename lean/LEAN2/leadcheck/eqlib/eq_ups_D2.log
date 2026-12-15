@@ -1,0 +1,28 @@
+<PROOF>/LEAN2/eq/eq_ups_D2.lean:118:55: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_D2.lean:118:59: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_D2.lean:118:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/eq/eq_ups_D2.lean:150:18: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_ups_D2.lean:155:18: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'EqUpsD2.two_agent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD2.utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD2.pareto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD2.no_jackpot_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD2.not_jackpot' depends on axioms: [propext, Classical.choice, Quot.sound]

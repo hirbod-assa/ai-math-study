@@ -1,0 +1,8 @@
+<PROOF>/LEAN2/codex2/C/ins_prop_A3.lean:48:0: warning: automatically included section variable(s) unused in theorem `InsA3.wvec_dot`:
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InsA3.J_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA3.A3_suff' depends on axioms: [propext, Classical.choice, Quot.sound]

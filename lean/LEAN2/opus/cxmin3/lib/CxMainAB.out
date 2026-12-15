@@ -1,0 +1,4 @@
+'CxMin3.cxmin_iii_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_b12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_b11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.cxmin_iii_b13' depends on axioms: [propext, Classical.choice, Quot.sound]

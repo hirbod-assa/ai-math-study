@@ -1,0 +1,41 @@
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:43:0: warning: automatically included section variable(s) unused in theorem `DepStrongII.unif_between`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:112:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:126:29: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:210:0: warning: automatically included section variable(s) unused in theorem `DepStrongII.integrable_of_law`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:253:4: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:254:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong_ii.lean:421:23: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'DepStrongII.law_gD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongII.sum_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongII.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongII.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongII.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongII.no_cx_minimum_F' depends on axioms: [propext, Classical.choice, Quot.sound]

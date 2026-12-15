@@ -1,0 +1,14 @@
+/-
+rdu wave 2.  CLAIM rdu:whalf (Proposition, a half-line with a non-convex utility).
+Let u be the PL utility through (0,0),(1,1),(7,13),(8,17) (= u of rdu:wcex2(a)), 0<eps<=1/4, u_eps = u on [0,8]
+and u_eps(x) = 17+eps(x-8) for x>=8.  Then u_eps is a utility on [0,inf), not convex, phi_{u_eps} computed on
+[0,inf) equals phi_u computed on [0,8], hence the strong form fails for u_eps on [0,inf).
+Main theorem: `LPB1.whalf` (conjunction: strictly increasing, continuous, equal to `u2` on [0,8], slope eps beyond 8,
+not convex, phi on (0,1) equal, strong form fails).
+Definitions against the document: `u2 = max3 2 1 4 15` is u of wcex2(a) (knots 0,1,7,8, values 0,1,13,17);
+`uE ε t = u2 (min t 8) + ε max(t-8,0)` (continuous; equals u2 on [0,8] and 17+ε(t-8) beyond 8);
+`phi I u` as in rduwcex.lean (the equality is stated for p in (0,1); at 0 and 1 both are 0 and 1 by definition);
+`StrongForm` as there.  The failure of the strong form uses the weighting h2 and lottery X2 of wcex2(a)
+(rduwcex2.lean content is included).
+Differences from the document: none.
+-/

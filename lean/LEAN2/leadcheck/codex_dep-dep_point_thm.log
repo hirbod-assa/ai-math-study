@@ -1,0 +1,1 @@
+'dep_point_antisymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]

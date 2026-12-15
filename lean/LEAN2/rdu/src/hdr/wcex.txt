@@ -1,0 +1,15 @@
+/-
+rdu wave 2.  CLAIM rdu:wcex (Theorem, failure of the strong form for a convex utility on [0,6]),
+full statement including the two values of phi_u as infima.
+Main theorem: `LPB1.wcex1`.
+Definitions against the document (APPROACH/claims/rdu.tex, "Definitions" of rdu:sub0):
+  * `Lottery`, `V`, `gap`, `WRA a b`, `kWRA k a b`, `IsUtility`, `IsWeighting`: shared definitions
+    of LP-B1 (V_h(X) = sum_x [h(P(X>=x)) - h(P(X>x))] u(x)).
+  * `Rr u y x p` = R(y,x,p).  `phi I u p` = phi_u(p): 0 for p <= 0, 1 for p >= 1, else the infimum
+    `sInf` of R(y,x,p) over y < x in I (the set is non-empty and bounded below by 0).
+  * `StrongForm I u`: for every weighting h, (u,h) WRA on I iff h <= phi_u on [0,1].
+  * `max3 s2 c2 s3 c3 t = max(t, s2 t - c2, s3 t - c3)`; `step3 a b A B` = 0 on (-inf,a), A on
+    [a,b), B on [b,1), 1 on [1,inf).  `u1`, `h1`, `X1` are the u, h, X of the statement
+    (`X1 = ofVec ...` is the law of the vector of values with the stated probabilities).
+Differences from the document: none.
+-/

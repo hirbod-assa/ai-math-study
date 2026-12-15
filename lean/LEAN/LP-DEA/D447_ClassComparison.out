@@ -1,0 +1,8 @@
+'LPDEA.D447.part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_iii_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_iii_fin3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_iv_const_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_iv_const_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D447.part_iv_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

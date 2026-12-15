@@ -1,0 +1,34 @@
+Absolute paths were rewritten in all text files (<root>, <project>, <PROOF>, <lake-project>, <home>, <scratch>); the account name was replaced by "user".
+Names of source authors were removed from comments in the files below; for .lean files the check "code unchanged once comments and
+strings are removed" passed for every changed file.
+
+LEAN/leadcheck.sh: personal string or citation of a source author replaced in a comment/log
+LEAN2/LOG.md: personal string or citation of a source author replaced in a comment/log
+LEAN2/brouwer/eq_eu_T2a_brouwer.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex/dep/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex/rm/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex2/A/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex2/B/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex2/C/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex3/A/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex3/B/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/codex3/C/run.log: personal string or citation of a source author replaced in a comment/log
+LEAN2/dsspec/build.out: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/ev/EvDefs.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/CMDiscrete.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/CMJoint.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/CMLattice.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/DecrFull.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/E1Proof.lean: personal string or citation of a source author replaced in a comment/log
+LEAN2/opus/mixdecr2/progress.txt: personal string or citation of a source author replaced in a comment/log
+LEAN2/t2a/EqEuT2aBrouwer.lean: personal string or citation of a source author replaced in a comment/log
+
+Changed .lean files:
+LEAN2/brouwer/eq_eu_T2a_brouwer.lean
+LEAN2/opus/ev/EvDefs.lean
+LEAN2/opus/mixdecr2/CMDiscrete.lean
+LEAN2/opus/mixdecr2/CMJoint.lean
+LEAN2/opus/mixdecr2/CMLattice.lean
+LEAN2/opus/mixdecr2/DecrFull.lean
+LEAN2/opus/mixdecr2/E1Proof.lean
+LEAN2/t2a/EqEuT2aBrouwer.lean

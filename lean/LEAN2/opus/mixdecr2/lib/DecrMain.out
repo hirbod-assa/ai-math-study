@@ -1,0 +1,8 @@
+'MixDecr.hypE1_of_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_ii_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_ii_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_ii_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_iii_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.part_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.dep_mix_decr' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,76 @@
+<PROOF>/H8team/L1/template.lean:22:9: error: unexpected token '@'; expected identifier
+<PROOF>/H8team/L1/template.lean:105:8: error: unexpected token '/--'; expected term
+<PROOF>/H8team/L1/template.lean:109:8: error: unexpected token '/--'; expected term
+<PROOF>/H8team/L1/template.lean:113:8: error: unexpected token '/--'; expected term
+<PROOF>/H8team/L1/template.lean:122:67: error: unsolved goals
+⊢ List.Pairwise (fun x1 x2 => x1 < x2) (List.map Prod.fst (sorry ()))
+<PROOF>/H8team/L1/template.lean:123:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:125:49: error: unsolved goals
+⊢ ∀ s ∈ slopes (sorry ()), 0 < s
+<PROOF>/H8team/L1/template.lean:126:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:129:45: error: unexpected token ')'; expected term
+<PROOF>/H8team/L1/template.lean:133:49: error: unexpected token ')'; expected term
+<PROOF>/H8team/L1/template.lean:136:68: error: unsolved goals
+⊢ List.Pairwise (fun x1 x2 => x1 < x2) (List.map Prod.fst (sorry ()))
+<PROOF>/H8team/L1/template.lean:137:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:139:58: error: unsolved goals
+⊢ ∀ (a b : ℚ), (a, b) ∈ sorry () → 0 < a ∧ a ≤ 1
+<PROOF>/H8team/L1/template.lean:140:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:142:45: error: unsolved goals
+⊢ ∀ (a b : ℚ), (a, b) ∈ sorry () → 0 < b
+<PROOF>/H8team/L1/template.lean:143:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:145:53: error: unsolved goals
+⊢ (List.map Prod.snd (sorry ())).sum = 1
+<PROOF>/H8team/L1/template.lean:146:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:148:28: error: unsolved goals
+⊢ (List.map Prod.snd (List.filter (fun a => decide (a.1 ≤ 0)) (sorry ()))).sum = 0
+<PROOF>/H8team/L1/template.lean:149:25: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:151:27: error: unsolved goals
+⊢ (List.map Prod.snd (List.filter (fun a => decide (a.1 ≤ 1)) (sorry ()))).sum = 1
+<PROOF>/H8team/L1/template.lean:152:25: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:154:43: error: unsolved goals
+case refine_1
+⊢ List.Pairwise (fun x1 x2 => x1 < x2) (List.map Prod.fst (sorry ()))
+
+case refine_2
+⊢ ∀ (a b : ℚ), (a, b) ∈ sorry () → 0 < b
+
+case refine_3
+⊢ (List.map Prod.snd (sorry ())).sum = 1
+<PROOF>/H8team/L1/template.lean:155:36: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:157:40: error: unexpected token ':='; expected term
+<PROOF>/H8team/L1/template.lean:160:57: error: unsolved goals
+⊢ ∀ (a b : ℚ), (a, b) ∈ sorry () → 0 ≤ a ∧ a ≤ 1
+<PROOF>/H8team/L1/template.lean:161:12: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:163:36: error: unexpected token ':='; expected term
+<PROOF>/H8team/L1/template.lean:166:43: error: unexpected token ':='; expected term
+<PROOF>/H8team/L1/template.lean:169:37: error: unexpected token ':='; expected term
+<PROOF>/H8team/L1/template.lean:173:42: error: unexpected token ':='; expected term
+<PROOF>/H8team/L1/template.lean:177:43: error: unsolved goals
+⊢ 0 < sorry ()
+<PROOF>/H8team/L1/template.lean:182:45: error: unsolved goals
+⊢ ¬sorry () = []
+<PROOF>/H8team/L1/template.lean:182:54: warning: declaration uses `sorry`
+<PROOF>/H8team/L1/template.lean:189:48: error: unexpected token '∧'; expected term
+<PROOF>/H8team/L1/template.lean:196:0: error: Invalid `end`: There is no current scope to end
+
+Note: Scopes are introduced using `namespace` and `section`
+<PROOF>/H8team/L1/template.lean:196:4: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:198:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:198:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:199:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:199:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:200:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:200:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:201:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:201:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:202:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:202:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:203:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:203:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:204:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:204:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:205:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:205:14: error: unexpected token '@'; expected command
+<PROOF>/H8team/L1/template.lean:206:7: error(lean.unknownIdentifier): Unknown constant `axioms`
+<PROOF>/H8team/L1/template.lean:206:14: error: unexpected token '@'; expected command

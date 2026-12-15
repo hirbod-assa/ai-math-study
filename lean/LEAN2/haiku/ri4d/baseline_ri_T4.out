@@ -1,0 +1,6 @@
+'DeferredRI.Closedness.rootGenerator_exists_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.quadratic_no_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.quadraticGenerator_strictConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.rootExample_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.rootGenerator_strictConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.rootGenerator_not_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

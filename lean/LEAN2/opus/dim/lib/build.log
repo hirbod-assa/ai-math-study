@@ -1,0 +1,9 @@
+== chain amb:thm:dim Sat Dec 12 07:04:54 AM GMT 2026
+amb_thm_band exit=0 t=11s
+amb_thm_dim2 exit=0 t=10s
+amb_thm_dim_iv_tri exit=0 t=8s
+amb_dim_poly exit=0 t=6s
+amb_dim_geom3 exit=0 t=7s
+amb_dim_v exit=0 t=5s
+amb_thm_dim_full exit=0 t=5s
+amb_dim_witness exit=0 t=5s

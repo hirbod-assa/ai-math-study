@@ -1,0 +1,63 @@
+<PROOF>/LEAN2/dep/dep_point_lp.lean:68:43: warning: `MeasureTheory.measure_inter_add_diff` has been deprecated: Use `MeasureTheory.measure_inter_add_sdiff` instead
+
+Hint: Replace the deprecated name:
+  measure_inter_add_s̲diff
+<PROOF>/LEAN2/dep/dep_point_lp.lean:69:43: warning: `MeasureTheory.measure_inter_add_diff` has been deprecated: Use `MeasureTheory.measure_inter_add_sdiff` instead
+
+Hint: Replace the deprecated name:
+  measure_inter_add_s̲diff
+<PROOF>/LEAN2/dep/dep_point_lp.lean:89:67: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/dep/dep_point_lp.lean:96:47: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/dep/dep_point_lp.lean:126:44: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  s̲diff_subset
+<PROOF>/LEAN2/dep/dep_point_lp.lean:128:14: warning: `MeasureTheory.le_measure_diff` has been deprecated: Use `MeasureTheory.le_measure_sdiff` instead
+
+Hint: Replace the deprecated name:
+  le_measure_s̲diff
+<PROOF>/LEAN2/dep/dep_point_lp.lean:217:0: warning: automatically included section variable(s) unused in theorem `DepPointLp.integrableOn_dens`:
+  hα
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hα in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/dep/dep_point_lp.lean:246:0: warning: automatically included section variable(s) unused in theorem `DepPointLp.integrable_dirac_fun`:
+  hα
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hα in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/dep/dep_point_lp.lean:282:34: warning: Variable name `hp0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/dep/dep_point_lp.lean:289:0: warning: automatically included section variable(s) unused in theorem `DepPointLp.muF_Iio`:
+  hα
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hα in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/dep/dep_point_lp.lean:349:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/dep/dep_point_lp.lean:360:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'DepPointLp.lp_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPointLp.moment_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time=2s

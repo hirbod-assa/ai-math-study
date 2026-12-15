@@ -1,0 +1,2 @@
+'EqUpsO1.supporting_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsO1.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]

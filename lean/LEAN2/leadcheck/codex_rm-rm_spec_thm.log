@@ -1,0 +1,3 @@
+'RMSpec.backtest_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.no_open_horizontal_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.mean_backtest_zero_reports' depends on axioms: [propext, Classical.choice, Quot.sound]

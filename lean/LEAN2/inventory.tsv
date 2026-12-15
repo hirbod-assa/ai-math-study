@@ -1,0 +1,226 @@
+subject	label	kind	status	lean	title
+rm	rm:prud:main	theorem	model-refereed	PARTIAL	
+rm	rm:prud:reform	theorem	model-refereed	not attempted	
+rm	rm:prud:ex	proposition	model-refereed	PARTIAL	
+rm	rm:prud:deg	theorem	model-refereed	not attempted	degree $n$
+rm	rm:prud:reach	theorem	model-refereed	not attempted	reachability
+rm	rm:pelve:thm	theorem	model-refereed	not attempted	
+rm	rm:wass:thm	theorem	model-refereed	not attempted	
+rm	rm:spec:thm	theorem	model-refereed	not attempted	
+rm	rm:pool:thm	theorem	model-refereed	not attempted	
+rm	rm:pool:cex	proposition	model-refereed	not attempted	
+rm	rm:submod:thm	theorem	model-refereed	not attempted	
+dep	dep:mix:weak	theorem	model-refereed	PARTIAL	
+dep	dep:mix:decr	theorem	model-refereed	PARTIAL	non-increasing density
+dep	dep:mix:S	theorem	model-refereed	PARTIAL	
+dep	dep:mix:lim	proposition	model-refereed	PARTIAL	limits of the statements
+dep	dep:cxmin:weak	theorem	model-refereed	not attempted	
+dep	dep:cxmin:strong	theorem	model-refereed	not attempted	
+dep	dep:cxmin:rest	proposition	model-refereed	not attempted	
+dep	dep:spread:thm	theorem	model-refereed	not attempted	
+dep	dep:par1:thm	theorem	model-refereed	not attempted	
+dep	dep:gauss:thm	theorem	model-refereed	PARTIAL	
+dep	dep:cross:thm	theorem	model-refereed	not attempted	
+dep	dep:mid:thm	theorem	claimed, unrefereed	not attempted	
+dep	dep:point:thm	theorem	model-refereed	not attempted	
+dep	dep:point:lp	proposition	model-refereed	not attempted	
+rdu	rdu:wcex	theorem	model-refereed	PARTIAL	failure of the strong form for a convex utility on a compact interval
+rdu	rdu:wcex2	proposition	model-refereed	PARTIAL	two further exact instances
+rdu	rdu:wthree	theorem	model-refereed	not attempted	three outcomes suffice for convex utilities
+rdu	rdu:wPL	theorem	model-refereed	not attempted	piecewise-linear utilities
+rdu	rdu:wlattice	theorem	model-refereed	not attempted	lattice dichotomy
+rdu	rdu:wpieces	theorem	model-refereed	not attempted	binary bound of two- and three-piece utilities
+rdu	rdu:wunb	theorem	model-refereed	not attempted	convex utilities on unbounded intervals
+rdu	rdu:wR	corollary	model-refereed	not attempted	convex utilities on $\R$
+rdu	rdu:wcompact	theorem	model-refereed	not attempted	convex utilities on a compact interval
+rdu	rdu:wfam	theorem	model-refereed	not attempted	two families of counterexamples for convex three-piece utilities
+rdu	rdu:wcts	proposition	model-refereed	not attempted	continuous strictly increasing weightings
+rdu	rdu:whalf	proposition	model-refereed	not attempted	a half-line with a non-convex utility
+rdu	rdu:wjumps	proposition	model-refereed	not attempted	number of jumps
+rdu	rdu:winst	theorem	model-refereed	PARTIAL	explicit pairs for $k\le7$
+rdu	rdu:wmain	theorem	model-refereed	not attempted	no universal number of outcomes
+rdu	rdu:wopen	proposition	open	not attempted	open
+rdu	rdu:S8	theorem	model-refereed	PARTIAL	$\kappa(S)\ge8$
+rdu	rdu:S9	proposition	claimed, unrefereed	not attempted	$\kappa(S)\ge9$
+rdu	rdu:RS9	theorem	model-refereed	PARTIAL	$\kappa(RS)\ge9$
+rdu	rdu:red	lemma	claimed, unrefereed	not attempted	finite reduction
+rdu	rdu:mirror	lemma	claimed, unrefereed	not attempted	first-order gap and reflection
+rdu	rdu:inf	theorem	claimed, unrefereed	not attempted	$\kappa(S)=\infty$, conditional
+rdu	rdu:A	theorem	model-refereed	FULL, stronger	at most one free value in convex regions
+rdu	rdu:merge	lemma	model-refereed	FULL	merging and splitting
+rdu	rdu:B	theorem	model-refereed	FULL	three outcomes under one-sided star shape
+rdu	rdu:cut	lemma	model-refereed	FULL, stronger	cut
+rdu	rdu:smooth	theorem	model-refereed	PARTIAL	smoothing
+rdu	rdu:smoothS	corollary	conditional	not attempted	
+rdu	rdu:open1	proposition	open	not attempted	open
+rdu	rdu:classes	proposition	model-refereed	FULL	class comparison
+rdu	rdu:lemA	lemma	model-refereed	FULL	Cauchy's equation on one half of the class
+rdu	rdu:thmB	theorem	model-refereed	PARTIAL	additivity results with maxmin relatedness
+rdu	rdu:carry	theorem	model-refereed	not attempted	affinity, independence, bookmaking and convexity results with maxmin relatedness
+rdu	rdu:p9	proposition	claimed, unrefereed	not attempted	carry-over of two further items
+rdu	rdu:ev	example	claimed, unrefereed	not attempted	exact checks for the maxmin-relatedness classes
+rdu	rdu:open2	proposition	open	not attempted	open: infinite state spaces
+amb	amb:thm:allpart	theorem	model-refereed	FULL	all partitions with at least three cells
+amb	amb:thm:single	theorem	model-refereed	FULL	single-cell sums over three-cell partitions
+amb	amb:thm:threecell	theorem	model-refereed	FULL	three-cell partitions only
+amb	amb:ex:t	example	model-refereed	not attempted	$n=4$ with $t\ne0$
+amb	amb:prop:adm	proposition	model-refereed	FULL	admissible parameters
+amb	amb:prop:source	proposition	model-refereed	not attempted	equal-probability designs do not see the middle of the source function
+amb	amb:prop:empty	proposition	model-refereed	not attempted	the atomless characterisation is empty on a finite state space
+amb	amb:rem:null	remark	model-refereed	SPECIALISED	null cells
+amb	amb:ex:null	example	claimed, unrefereed	not attempted	null cell, $n=5$
+amb	amb:thm:dual	theorem	model-refereed	FULL	duality
+amb	amb:prop:integer	proposition	model-refereed	PARTIAL	integer weights do not suffice; exact instance with $n=4$
+amb	amb:prop:arith1	proposition	Lean-checked	FULL	arithmetic of the certificate
+amb	amb:ex:three	example	claimed, unrefereed	not attempted	fractions already for $n=3$ when the weights are on $F$
+amb	amb:prop:lsa	proposition	model-refereed	not attempted	the benchmark does not imply lower subadditivity
+amb	amb:prop:larger	proposition	model-refereed	not attempted	the fourfold class is larger than the affine class
+amb	amb:prop:flat	proposition	model-refereed	FULL	robust version: flatness
+amb	amb:thm:band	theorem	model-refereed	not attempted	the band
+amb	amb:thm:three	theorem	model-refereed	PARTIAL	three states, strictly convex bet capacity
+amb	amb:prop:arith2	proposition	Lean-checked	FULL	arithmetic of the example
+amb	amb:thm:dim	theorem	model-refereed	not attempted	low-dimensional sets of priors, and a converse that fails
+amb	amb:thm:cones	theorem	model-refereed	not attempted	attitudes constant on cones
+amb	amb:prop:neo	proposition	model-refereed	not attempted	neo-additive capacities: the attitude on bets ignores likelihood
+amb	amb:thm:index	theorem	model-refereed	FULL	range of the three-event insensitivity index
+amb	amb:prop:arith3	proposition	Lean-checked	FULL	arithmetic of the value $-\frac12$
+amb	amb:rem:sentence	remark	model-refereed	PARTIAL	a published sentence on $\alpha$-maxmin
+amb	amb:thm:clarke	theorem	model-refereed	not attempted	the revealed set of priors of $\alpha$-maxmin
+amb	amb:thm:interval	theorem	model-refereed	not attempted	observational equivalence: the exact interval
+amb	amb:thm:summand	theorem	model-refereed	not attempted	the summand threshold for polytopes
+amb	amb:rem:polygon	remark	claimed, unrefereed	not attempted	an equivalent polygon formula
+amb	amb:lem:mirror	lemma	model-refereed	FULL, stronger	mirror identity
+amb	amb:ex:mirror	example	model-refereed	not attempted	the identity fails in prospect theory and in the smooth model
+amb	amb:lem:acv	lemma	model-refereed	FULL, stronger	pseudo-convex games are AC superadditive
+amb	amb:thm:nec	theorem	model-refereed	PARTIAL	necessary conditions, with the exact non-degeneracy
+amb	amb:cor:cons	corollary	model-refereed	FULL	consequences
+amb	amb:thm:suff	theorem	model-refereed	PARTIAL	sufficiency
+amb	amb:prop:rays	proposition	model-refereed	not attempted	ray enumeration
+amb	amb:prop:cert	proposition	claimed, unrefereed	not attempted	exact dual certificates, independent of the proof
+amb	amb:cor:lambda	corollary	model-refereed	PARTIAL	sharp loss-aversion threshold
+amb	amb:ex:nonconc	example	model-refereed	not attempted	$\lambda=\Lambda^*$ without concavity
+amb	amb:ex:trig	example	claimed, unrefereed	not attempted	the triggered part of (iii) alone is not sufficient
+amb	amb:prop:open	proposition	open	not attempted	open questions left by the results above
+ri	ri:T1a	theorem	model-refereed	SPECIALISED	one invariant pair
+ri	ri:T1b	theorem	model-refereed	SPECIALISED	transitivity; entropy on classes
+ri	ri:two	proposition	model-refereed	not attempted	two-state classes are free
+ri	ri:T1c	theorem	model-refereed	not attempted	block structure
+ri	ri:uniq	proposition	claimed, unrefereed	FULL	uniqueness
+ri	ri:T1d	corollary	model-refereed	SPECIALISED	connected invariance graph
+ri	ri:ns	theorem	claimed, unrefereed	not attempted	nested Shannon from cell invariance
+ri	ri:T2	theorem	model-refereed	PARTIAL	bounded menus cannot identify a UPS cost
+ri	ri:conv	proposition	model-refereed	not attempted	converse
+ri	ri:T3a	theorem	model-refereed	FULL, stronger	state-by-state logit rule
+ri	ri:Hr	proposition	claimed, unrefereed	not attempted	the weights must be $P(a)$
+ri	ri:T3b	theorem	model-refereed	FULL, stronger	pairwise-state property
+ri	ri:T3bex	remark	claimed, unrefereed	not attempted	an $n=4$ failure
+ri	ri:T4	theorem	model-refereed	PARTIAL	the closedness conjecture
+ri	ri:cdl	proposition	claimed, unrefereed	not attempted	
+agg	agg:thm:T1	theorem	model-refereed	not attempted	rank-dependent utilitarian aggregation under a common ranking
+agg	agg:ex:mn1	proposition	model-refereed	not attempted	$m=n+1$ does not suffice
+agg	agg:ex:noR	proposition	model-refereed	not attempted	(R) cannot be dropped
+agg	agg:prop:kink	proposition	model-refereed	not attempted	positive derivative is needed
+agg	agg:prop:PI	proposition	model-refereed	not attempted	PI alone, monotone society
+agg	agg:ex:PIspan	proposition	model-refereed	not attempted	PI alone: (R) cannot be weakened to spanning
+agg	agg:open1	proposition	open	not attempted	open: PI alone, non-monotone society; (R) versus spanning under PI and WP
+agg	agg:thm:T2	theorem	model-refereed	not attempted	dual aggregation theorem
+agg	agg:cor:T2c	corollary	claimed, unrefereed	not attempted	common nonlinear utility; arbitrary $u_0$
+agg	agg:prop:T2sharp	proposition	claimed, unrefereed	not attempted	the hypotheses are needed
+agg	agg:open2	proposition	open	not attempted	open: finite outcome sets
+agg	agg:prop:T3b	proposition	model-refereed	FULL	the utilitarian identity
+agg	agg:ex:D	proposition	Lean-checked	PARTIAL	an EU society aggregating four non-EU individuals
+agg	agg:ex:RS	proposition	model-refereed	PARTIAL	possibility at $n=2$, $|X|=3$
+agg	agg:prop:mirror	proposition	claimed, unrefereed	not attempted	dual-mirror mechanism
+agg	agg:prop:min	proposition	model-refereed	SPECIALISED	minimality in both readings
+agg	agg:ex:binary	proposition	claimed, unrefereed	not attempted	the outcome continuum is needed on allocation domains
+agg	agg:open3	proposition	open	not attempted	open: strong Pareto with heterogeneous rankings
+agg	agg:thm:E	theorem	model-refereed	FULL, stronger	exact finite criterion for full Pareto
+agg	agg:cor:CP	corollary	model-refereed	FULL, stronger	comonotonic Pareto $=$ chain condition
+agg	agg:thm:rigid	theorem	model-refereed	FULL	rigidity when $n\le m-1$
+agg	agg:thm:N2	theorem	model-refereed	FULL, stronger	two individuals, any $m$
+agg	agg:cor:m2n2	corollary	model-refereed	FULL, stronger	classification for $m=n=2$
+agg	agg:ex:nonsuff	proposition	Lean-checked	PARTIAL	chain condition is not sufficient
+agg	agg:ex:D3	proposition	model-refereed	not attempted	full Pareto without a global mixture
+agg	agg:prop:hetero	proposition	conditional	not attempted	heterogeneous tastes
+agg	agg:open4	proposition	open	not attempted	open
+agg	agg:lem:A	lemma	model-refereed	FULL	functional-equation lemma
+agg	agg:thm:5a	theorem	model-refereed	FULL	comonotonic allocations
+agg	agg:thm:5b	theorem	model-refereed	FULL	anticomonotonic pairs
+agg	agg:prop:selfconj	proposition	model-refereed	not attempted	two-valued allocations force only self-conjugacy
+agg	agg:thm:5c	proposition	model-refereed	PARTIAL	degenerate cases
+eq	eq:seek:cex	theorem	model-refereed	not attempted	no equilibrium
+eq	eq:seek:w	theorem	model-refereed	not attempted	finitely many outcomes
+eq	eq:eu:T2a	theorem	model-refereed	not attempted	existence, no ties
+eq	eq:eu:T2b	theorem	model-refereed	not attempted	existence with ties and atoms
+eq	eq:eu:S4	proposition	model-refereed	not attempted	a gap in the standard equilibrium construction is closed, including $\lambda_i=0$
+eq	eq:eu:ev	example	claimed, unrefereed	not attempted	computational evidence for existence
+eq	eq:eu:open	proposition	open	not attempted	open: utilities vanishing near zero
+eq	eq:rdu:price	theorem	model-refereed	not attempted	the equilibrium price is $\Prob$
+eq	eq:rdu:sing	proposition	model-refereed	not attempted	prices that are not absolutely continuous
+eq	eq:rdu:lemS	lemma	model-refereed	FULL	structure of cavex weighting functions
+eq	eq:rdu:gamma	theorem	model-refereed	not attempted	general existence criterion
+eq	eq:rdu:cor	corollary	model-refereed	not attempted	complete answer for cavex weighting functions
+eq	eq:rdu:beta	remark	claimed, unrefereed	not attempted	the source forces $\beta_w=\gamma$
+eq	eq:rdu:tk	proposition	model-refereed	PARTIAL	shape of the one-parameter inverse-S weighting function with parameter $0.71$
+eq	eq:rdu:cortk	corollary	model-refereed	not attempted	the source's own parameters
+eq	eq:rdu:w3	example	model-refereed	PARTIAL	the contact region matters: a cavex H-RDU weighting function with an equilibrium beyond $x\beta$
+eq	eq:rdu:beta0	example	model-refereed	not attempted	$\beta>0$ is needed
+eq	eq:rdu:uniq	corollary	model-refereed	not attempted	price uniqueness in the source's proposition, and a counterexample without (W0)
+eq	eq:rdu:open	proposition	open	not attempted	open: random wealth, heterogeneous weighting, $x>x_0$
+eq	eq:ups:stack	theorem	model-refereed	not attempted	stacking: two arbitrary agents and any number of concave agents
+eq	eq:ups:transfer	lemma	model-refereed	FULL	transfer
+eq	eq:ups:Jn	theorem	model-refereed	not attempted	J$_n$ for every $\lambda$ when $\gamma\ge\frac13$
+eq	eq:ups:hull	theorem	model-refereed	not attempted	every jackpot-hull point is attainable, every continuous cavex $w$
+eq	eq:ups:O1	theorem	model-refereed	not attempted	convexity and $\lambda$-optimality for constant wealth, $\gamma\ge\frac13$
+eq	eq:ups:red	corollary	conditional	not attempted	reduction to the jackpot conjecture
+eq	eq:ups:centre	theorem	model-refereed	not attempted	centre bound
+eq	eq:ups:aw	corollary	model-refereed	not attempted	allocation-wise criterion
+eq	eq:ups:dom	corollary	model-refereed	not attempted	dominant weight
+eq	eq:ups:L	theorem	model-refereed	not attempted	one dominant agent, weights $(L,1,\dots,1)$
+eq	eq:ups:half	proposition	model-refereed	not attempted	majorisation bound and half-layer reduction
+eq	eq:ups:RA2	proposition	model-refereed	not attempted	bound for two agents sharing a random total
+eq	eq:ups:two	theorem	model-refereed	not attempted	two agents with constant wealth
+eq	eq:ups:Q	theorem	model-refereed	not attempted	concave, convex and strictly concave weighting
+eq	eq:ups:env	proposition	model-refereed	not attempted	envelope frontier
+eq	eq:ups:slice	proposition	model-refereed	not attempted	slice
+eq	eq:ups:B1	example	model-refereed	not attempted	$K$ not convex, three distortion agents, constant wealth
+eq	eq:ups:B2	example	model-refereed	not attempted	$K$ not convex, two agents, two-valued wealth
+eq	eq:ups:R3	example	model-refereed	PARTIAL	a Pareto optimum that is not $\lambda$-optimal
+eq	eq:ups:wT	example	model-refereed	not attempted	jackpot conjecture fails for a non-cavex weighting function
+eq	eq:ups:C1	example	model-refereed	PARTIAL	literal $\equps$ not convex under H-RDU
+eq	eq:ups:D2	example	model-refereed	not attempted	Pareto optimum that is not a jackpot, two agents
+eq	eq:ups:D8	example	model-refereed	PARTIAL	the source's own weighting function: a Pareto optimum that is not a jackpot, eight agents
+eq	eq:ups:cav3c	example	model-refereed	PARTIAL	a three-agent Pareto optimum that is not a jackpot allocation
+eq	eq:ups:mix	remark	claimed, unrefereed	not attempted	two-point mixtures of jackpots
+eq	eq:ups:ev	example	claimed, unrefereed	not attempted	computational evidence for the jackpot conjecture
+eq	eq:ups:open1	proposition	open	not attempted	open: the jackpot conjecture for $n\ge4$ with $\gamma<\frac13$
+eq	eq:ups:open2	proposition	open	not attempted	open: random wealth
+eq	eq:ups:open3	proposition	open	not attempted	open: the literal set for constant wealth, $n\ge3$
+eq	eq:layer:main	theorem	model-refereed	not attempted	
+eq	eq:layer:cex	proposition	model-refereed	PARTIAL	counterexamples
+eq	eq:layer:nec	theorem	model-refereed	not attempted	corrected necessity
+ins	ins:thm:no	theorem	model-refereed	not attempted	no deductible or threefold contract without (R)(ii)
+ins	ins:prop:B	proposition	model-refereed	not attempted	an explicit family of partial-coinsurance optima
+ins	ins:ex:AB	example	model-refereed	not attempted	the standard numerical example of the literature
+ins	ins:thm:S	theorem	model-refereed	not attempted	structure without (R)
+ins	ins:cor:W	corollary	model-refereed	not attempted	a sufficient condition for a deductible or threefold contract
+ins	ins:thm:T	theorem	model-refereed	not attempted	sharp threshold under exponential utility
+ins	ins:thm:K	theorem	model-refereed	not attempted	any number of coinsurance bands
+ins	ins:prop:D	proposition	model-refereed	not attempted	coinsurance that ends before $a$
+ins	ins:open:1	proposition	open	not attempted	open: exact conditions
+ins	ins:thm:A1	theorem	model-refereed	not attempted	when is the problem linear in the MIF
+ins	ins:thm:A2	theorem	model-refereed	not attempted	sign rule under affinity, with necessity
+ins	ins:prop:A3	proposition	claimed, unrefereed	not attempted	gradient rule without affinity
+ins	ins:ex:A6	example	model-refereed	not attempted	a non-bang-bang optimum: deductible with coinsurance
+ins	ins:prop:B12	proposition	claimed, unrefereed	not attempted	trivial equilibria
+ins	ins:thm:B3	theorem	model-refereed	not attempted	two policyholders, two-point loss
+ins	ins:prop:B7	proposition	model-refereed	FULL, stronger	no over-insurance for comonotone losses
+ins	ins:prop:B56	proposition	claimed, unrefereed	not attempted	large pools
+ins	ins:ev:B	example	claimed, unrefereed	not attempted	computational evidence for two players with several loss levels
+ins	ins:open:2	proposition	open	not attempted	open: general existence and shape
+ins	ins:prop:C1	proposition	model-refereed	FULL	who serves which layer
+ins	ins:thm:C2	theorem	model-refereed	not attempted	identical reinsurers
+ins	ins:thm:C3	theorem	model-refereed	FULL	identical bases, different risks: limit pricing
+ins	ins:thm:C4	theorem	model-refereed	not attempted	no pure SPNE with different pricing bases
+ins	ins:prop:C5	proposition	claimed, unrefereed	not attempted	non-existence with all shapes concave
+ins	ins:open:3	proposition	open	not attempted	open: further questions

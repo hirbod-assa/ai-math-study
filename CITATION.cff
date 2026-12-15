@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the paper; this archive is its supplementary material."
+title: "Industrialising mathematical research with AI agents: a case study in mathematical decision theory (paper, supplements and Lean 4 record)"
+type: dataset
+version: "1.0.1"
+doi: 10.5281/zenodo.25184665
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - family-names: Assa
+    given-names: Hirbod
+    affiliation: "School of Mathematics and Statistics, University College Dublin"
+keywords: [Lean 4, Mathlib, formal verification, AI agents, AI for mathematics]

@@ -1,0 +1,26 @@
+/-
+CREDIT result: Part B, Theorem 2.7 (pB:A), partB.tex l.63-67.
+Statement in words: let a = d_0 < ... < d_{r+1} = b with u convex or concave on each [d_l, d_{l+1}], and O the
+  union of the open regions on which u is convex.  For any weighting h and lottery X there is Y with
+  E Y = E X, gap_h(Y) ≥ gap_h(X), no more values than X, and at most one value in O.  Consequently (u,h) is
+  WRA iff gap_h ≤ 0 on the lotteries with at most one value in O whose mean, if they have such a value, is
+  not interior to a concave region.
+Lean statement: `LPB1.thmA_a` (first sentence; also: Y in I, values of Y outside O are values of X or
+  breakpoints, as in note (a)), `LPB1.thmA_b` (note part (b), used for the consequence),
+  `LPB1.thmA_WRA_iff` (the "consequently").  Core lemmas for an arbitrary family of convex regions:
+  `LPB1.coreA`, `LPB1.coreB`, `LPB1.pair_move`.  FULL.
+  Breakpoints: `d : Fin (r+2) → ℝ`, `StrictMono d`, `d 0 = a`, `d (Fin.last _) = b`; region l is
+  [d l.castSucc, d l.succ]; shape hypothesis `∀ l, ConvexOn ∨ ConcaveOn` (stated as in CREDIT; it is not
+  needed by the proof); `Oconv d u` = ⋃ over l with `ConvexOn ℝ [d_l,d_{l+1}] u` of (d_l, d_{l+1})
+  (exactly CREDIT's O).  "Concave region" = a region on which `ConcaveOn` holds (an affine region is both).
+  u is an arbitrary function (CREDIT: utility); h needs only `IsWeighting` (rank weights ≥ 0).
+@COMMON@
+Proof route: note H8-note.tex Theorem thm:A, l.349-377.  Part (a): the note uses a vertex argument on the
+  polytope of positions with fixed masses; the Lean proof replaces it by an equivalent elementary iteration:
+  two values z1 < z2 in O are moved along z1 + p2 t, z2 - p1 t (mean fixed); the gap change
+  t ↦ π1 u(z1+p2 t) + π2 u(z2-p1 t) is convex, so one end of the feasible t-interval is at least as good; at
+  either end a value hits a region end point or merges with a neighbour, so the number of values in O drops
+  (strong induction).  Part (b): as in the note (convexity of Π u(t) - u(M0 + μ(t-z)) on the interval where
+  the mean stays in the concave region).  The "consequently" as in the note, l.376.
+Not covered: nothing.
+-/

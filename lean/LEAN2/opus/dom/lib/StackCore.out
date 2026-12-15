@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/dom/StackCore.lean:100:17: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROOF>/LEAN2/opus/dom/StackCore.lean:140:32: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'StackCore.stack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackCore.covN_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]

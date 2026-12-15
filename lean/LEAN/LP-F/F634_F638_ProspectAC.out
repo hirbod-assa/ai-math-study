@@ -1,0 +1,226 @@
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:68:0: warning: automatically included section variable(s) unused in theorem `LPF.upper_anti`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:222:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:223:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:225:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:229:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:231:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:236:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:237:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:240:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:247:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:250:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:256:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:256:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:282:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:282:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:282:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:414:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:420:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:422:55: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:424:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:409:45: warning: Variable name `hcb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:409:59: warning: Variable name `had` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _had
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:431:50: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:433:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:583:0: warning: automatically included section variable(s) unused in theorem `LPF.choquet_relabel`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:614:25: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [choquet, h1, hW0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:654:0: warning: automatically included section variable(s) unused in theorem `LPF.IsCapacity.nonneg`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:657:0: warning: automatically included section variable(s) unused in theorem `LPF.IsCapacity.le_one`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:682:0: warning: automatically included section variable(s) unused in theorem `LPF.ind_nonneg`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:684:0: warning: automatically included section variable(s) unused in theorem `LPF.ind_union`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:734:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:734:36: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:800:0: warning: automatically included section variable(s) unused in theorem `LPF.ac_ind`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:816:0: warning: automatically included section variable(s) unused in theorem `LPF.ac_const`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:820:0: warning: automatically included section variable(s) unused in theorem `LPF.acc_half`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:899:70: warning: This simp argument is unused:
+  not_not
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_sdiff, mem_univ, true_and, mem_union, not_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:1028:0: warning: automatically included section variable(s) unused in theorem `LPF.choquet_bounds`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:1139:0: warning: automatically included section variable(s) unused in theorem `LPF.ac_smul`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:1184:0: warning: automatically included section variable(s) unused in theorem `LPF.additive_of_disjoint`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:1216:24: warning: This simp argument is unused:
+  Set.indicator_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ht.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-F/F634_F638_ProspectAC.lean:1219:24: warning: This simp argument is unused:
+  Set.indicator_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [not_lt.mpr ht.1.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LPF.cor634_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_CEU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_2_printed_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_3_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_3_SEU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor634_3_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.nec_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.nec_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.nec_iii_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.nec_iii_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.one_le_lamStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.lamStar_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.lamStar_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.cor638_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.PT_eq_choquet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.pseudoConvex_AC_superadditive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+<PROOF>/LEAN2/opus/spec3/Final.lean:85:6: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [integral_const, smul_eq_mul, mul_one, probReal_univ] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Final.lean:181:10: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̲diff_eq_empty
+'RMC.rm_spec_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_not_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.lower_bound_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.backtestable_of_kappa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.noInjLowerDim' depends on axioms: [propext, Classical.choice, Quot.sound]

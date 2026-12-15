@@ -1,0 +1,4 @@
+'LPDEA.D448.lemmaA_Tmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D448.lemmaA_Tmin_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D448.lemmaA_Tmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.D448.lemmaA_Tmax_additive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+<PROOF>/LEAN2/opus/two/EqUpsTwoBase.lean:338:26: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+<PROOF>/LEAN2/opus/two/EqUpsTwoBase.lean:392:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/two/EqUpsTwoBase.lean:436:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/two/EqUpsTwoBase.lean:449:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'EqUpsTwo.cum_succ_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.finite_realization_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.finset_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.reverse_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.finite_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.layer_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.layer_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.layer_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.complementary_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.finite_layer_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsTwo.weighted_maximiser' depends on axioms: [propext, Classical.choice, Quot.sound]

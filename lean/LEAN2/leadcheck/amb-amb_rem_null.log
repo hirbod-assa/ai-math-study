@@ -1,0 +1,7 @@
+'LPF.Idx.Rem.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.Rem.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.Rem.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.Rem.equiv_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.Rem.equiv_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.null_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.null_n3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

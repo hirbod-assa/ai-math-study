@@ -1,0 +1,54 @@
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:78:0: warning: automatically included section variable(s) unused in theorem `LPF.Flat.pr_decomp`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:103:0: warning: automatically included section variable(s) unused in theorem `LPF.Flat.sum_ind_sub`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:128:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:128:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:129:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:131:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:132:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:137:0: warning: automatically included section variable(s) unused in theorem `LPF.Flat.sum_unif`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:151:0: warning: automatically included section variable(s) unused in theorem `LPF.Flat.unif_nonneg`:
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F616_Flatness.lean:205:53: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'LPF.Flat.item_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Flat.item_i_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Flat.item_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Flat.item_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Flat.example_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Flat.example_forced' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+Core exit=0 errors=0 sorryAx=0
+Plq exit=0 errors=0 sorryAx=0
+Family exit=0 errors=0 sorryAx=0
+Mix exit=0 errors=0 sorryAx=0
+MixVar exit=0 errors=0 sorryAx=0
+Rho exit=0 errors=0 sorryAx=0
+NoInj exit=0 errors=0 sorryAx=0
+Skeleton exit=0 errors=0 sorryAx=0
+Upper exit=0 errors=0 sorryAx=0
+LowerBound exit=0 errors=0 sorryAx=0
+Final exit=0 errors=0 sorryAx=0
+--- forbidden constructs (grep, comments included):
+--- axioms of the main theorems:
+'RMC.noInjLowerDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.noInj_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.not_backtestable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.not_convexCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.lower_bound_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_count_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rm_spec_not_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.lower_bound_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.backtestable_of_kappa_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.noInjLowerDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+DONE

@@ -1,0 +1,65 @@
+type checking took 8.37s
+type checking took 17s
+type checking took 26.3s
+type checking took 34.6s
+type checking took 40.7s
+type checking took 47.5s
+type checking took 54.6s
+type checking took 61.7s
+type checking took 67.9s
+type checking took 75.6s
+type checking took 85.2s
+type checking took 92.3s
+type checking took 98.9s
+type checking took 105s
+type checking took 113s
+type checking took 120s
+type checking took 127s
+type checking took 137s
+type checking took 148s
+type checking took 161s
+type checking took 172s
+type checking took 181s
+type checking took 188s
+type checking took 195s
+type checking took 202s
+type checking took 207s
+type checking took 215s
+type checking took 222s
+type checking took 228s
+type checking took 239s
+type checking took 248s
+type checking took 255s
+type checking took 261s
+type checking took 267s
+type checking took 269s
+type checking took 270s
+type checking took 270s
+type checking took 270s
+type checking took 277s
+'FanRays3.listed_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 277s
+'FanRays3.complete_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanRays3.subsets_count' does not depend on any axioms
+'FanRays3.count_listed' does not depend on any axioms
+'FanRays3.listed_nodup' does not depend on any axioms
+cumulative profiling times:
+	attribute application 0.633ms
+	compilation (IR) 3.86ms
+	compilation (LCNF base) 46.1ms
+	compilation (LCNF impure) 17.9ms
+	compilation (LCNF mono) 29.5ms
+	elaboration 278s
+	fix level params 0.555ms
+	instantiate metavars 1.98ms
+	let-to-have transformation 1.83ms
+	linting 53.4ms
+	module linting 0.00137ms
+	parsing 37.1ms
+	process pre-definitions 30ms
+	share common exprs 4.68ms
+	tactic execution 60.7ms
+	type checking 6.06e+03s
+	typeclass inference 605ms
+309.63 s
+exit 0

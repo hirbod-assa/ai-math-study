@@ -1,0 +1,21 @@
+<PROOF>/LEAN2/mixweak/MixWeakB.lean:93:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/mixweak/MixWeakB.lean:130:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'MixEng.law_Xc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixEng.Delta_le_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.bdd_of_Kinf_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.part_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.dep_mix_weak' depends on axioms: [propext, Classical.choice, Quot.sound]

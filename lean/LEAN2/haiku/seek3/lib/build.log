@@ -1,0 +1,2 @@
+eq_seek_reduce (src <PROOF>/LEAN2/haiku/seekR) exit=0 t=24s
+eq_seek2 (src <PROOF>/LEAN2/haiku/seek2) exit=0 t=84s

@@ -1,0 +1,22 @@
+/-
+Subject agg, Lean wave 2: the quadratic family w_c(t) = t + c t(1-t) on a finite outcome set.
+Claims:
+ * agg:prop:T3b  V0 = sum a_i V_i + b on all lotteries iff u0 = sum a_i u_i + b and
+                 sum a_i c_i |du_i| = c0 |du0| on all pairs.                       AggQuad.T3b
+ * agg:ex:D      X={0..4}, the four utilities and c of the claim, EU society sum u_i: strict
+                 rankings not all equal, affine independence, V0 = sum V_i, SP.    AggQuad.exD
+ * agg:ex:RS     (i) V0=V1+V2 with an RDU society; (ii) SP with an EU society although the identity
+                 is impossible.                                        AggQuad.RS_i, AggQuad.RS_ii
+ * agg:prop:min  minimality in both readings.                                      AggQuad.prop_min
+Definitions against the document:
+ * `AggRDU.V u w p` is the rank-dependent value of the lottery p (see the lemmas V_ordered, V_gaps:
+   it is the document's formula). `AggQuad.wc c` is w_c.
+ * `AggQuad.meandiff` DERIVES the mean-difference formula from that definition; the LP-C theorems
+   (Part 1, copied unchanged) that took it as the hypothesis `GiniRep` are applied to the
+   rank-dependent values themselves, so no hypothesis remains.
+ * `AffIndepU u`: [u_1;...;u_n;1] linearly independent. `NotAllRankingsEqual`: some i, j, x, y with
+   u_i x <= u_i y but not u_j x <= u_j y. `SP`: PI and strong dominance, over all lotteries.
+ * A strict ranking is `Function.Injective (u i)`.
+Differences: none in substance. In RS(ii) the identity is refuted for all real a, b (no sign
+restriction). prop_min states each clause of the claim as a separate conjunct.
+-/

@@ -1,0 +1,3 @@
+'EqRduCortkFull.cortk_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCortkFull.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCortkFull.eq_rdu_cortk_full' depends on axioms: [propext, Classical.choice, Quot.sound]

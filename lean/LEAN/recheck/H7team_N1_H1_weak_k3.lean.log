@@ -1,0 +1,4 @@
+'wra_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'four_point_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'h_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'u_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

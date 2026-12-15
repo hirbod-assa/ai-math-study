@@ -1,0 +1,28 @@
+<PROOF>/LEAN/LP-B1/LPB1_Defs.lean:131:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Defs.lean:583:33: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Defs.lean:607:28: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Defs.lean:723:22: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+'LPB1.V_eq_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.V_ofCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.Lottery.V_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.V_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.V_mono_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.gap_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

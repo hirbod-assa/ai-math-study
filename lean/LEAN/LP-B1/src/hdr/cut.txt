@@ -1,0 +1,15 @@
+/-
+CREDIT result: Part B, Lemma 2.10 (pB:cut), partB.tex l.81-85.
+Statement in words: for every utility u, weighting h, lottery X and point c:
+  V_h(X) = V_h(X ∧ c) + V_h(X ∨ c) - u(c).  (Also the note's second identity:
+  gap_h(X) = gap_h(X∧c) + gap_h(X∨c) + [u(m1)+u(m2)-u(c)-u(m1+m2-c)], E X = m1 + m2 - c.)
+Lean statement: `LPB1.cut_lemma` (the CREDIT identity), `LPB1.cut_lemma_gap` (note's gap identity).
+  FULL.  Hypotheses used: only h 0 = 0 and h 1 = 1; u is an arbitrary function and c an arbitrary real
+  (CREDIT: u utility, h weighting, c ∈ I -- these are special cases).
+@COMMON@
+  * X ∧ c := `X.map (fun x => min x c)`, X ∨ c := `X.map (fun x => max x c)` (laws of min(X,c), max(X,c)).
+Proof route: note H8-note.tex Lemma lem:cut, l.448-462 (layer form on the two halves).  The Lean proof
+  uses the transport lemma `V_map` (V of a monotone image) and u(min(x,c)) + u(max(x,c)) = u(x) + u(c),
+  together with Σ rank weights = h(1) - h(0) = 1; it is equivalent to the note's computation.
+Not covered: nothing.
+-/

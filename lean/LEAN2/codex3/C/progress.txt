@@ -1,0 +1,2 @@
+ins:thm:no | REFUTED | ins_thm_no.lean | InsNo.no_nonnegative_power_extension | Part (b) has an impossible nonnegative codomain: u(1)=-1/7. This makes the literal assumptions vacuous. Part (a) and the example with renormalised utility remain unchecked.
+ins:prop:B56 | PARTIAL | ins_prop_B56.lean | InsB56.B56a, InsB56.B56a_eps_equilibrium, InsB56.B56a_epsilon_tendsto_zero | Part (a) now includes convergence of the error for a modulus continuous at zero with value zero. Pointwise bounds and independence suffice for the estimate. Part (b) remains.

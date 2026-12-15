@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/opus/cxmin3/CxAttain.lean:69:0: warning: automatically included section variable(s) unused in theorem `CxAttain.truncBCF_apply`:
+  [MeasurableSpace X]
+  [OpensMeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [OpensMeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CxAttain.tight_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.marg_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.marg_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.lsc_lintegral_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.sl_lsc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.stopMin_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.cxMin_iff_attains_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.cxmin_attain' depends on axioms: [propext, Classical.choice, Quot.sound]

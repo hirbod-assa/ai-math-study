@@ -1,0 +1,4 @@
+'EqRduCor.identity_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCor.concave_weighting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCor.constant_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCor.jackpot_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]

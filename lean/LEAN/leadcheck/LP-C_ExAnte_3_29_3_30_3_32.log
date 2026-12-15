@@ -1,0 +1,58 @@
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:662:44: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:810:16: warning: This simp argument is unused:
+  Function.update_of_ne h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:913:32: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:914:21: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w, hij, hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1277:24: warning: Unused tactic linter: `beta_reduce` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1350:24: warning: Unused tactic linter: `beta_reduce` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1688:46: warning: This simp argument is unused:
+  Function.update_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, hω, h1, h2, hij, hij.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1688:73: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1688:69: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-C/ExAnte_3_29_3_30_3_32.lean:1688:73: warning: Unused tactic linter: `simp_all` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'LPC.ExAnte.comonotonic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.nec_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.twoVal2_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.one_agent_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.anticomonotonic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.anti_nec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.anti_suff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.degenerate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.nondecreasing_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.lemmaB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.ExAnte.LA.lemmaA' depends on axioms: [propext, Classical.choice, Quot.sound]

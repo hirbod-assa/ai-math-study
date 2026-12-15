@@ -1,0 +1,8 @@
+<PROOF>/LEAN2/opus/gauss2/DepGaussPartI.lean:59:60: warning: `ContinuousLinearMap.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵m̲u̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲_̲c̲o̲m̲p̲
+'DepGauss.dep_gauss_part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_part_i_rv' depends on axioms: [propext, Classical.choice, Quot.sound]

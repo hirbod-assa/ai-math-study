@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/eq/eq_rdu_cortk.lean:88:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_rdu_cortk.lean:75:45: warning: Variable name `hb0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EqRduCortk.not_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduCortk.cortk' depends on axioms: [propext, Classical.choice, Quot.sound]

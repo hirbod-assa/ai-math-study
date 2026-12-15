@@ -1,0 +1,1 @@
+'AmbFull.amb_thm_dim_full' depends on axioms: [propext, Classical.choice, Quot.sound]

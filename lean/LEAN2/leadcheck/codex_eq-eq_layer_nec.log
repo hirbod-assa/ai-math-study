@@ -1,0 +1,30 @@
+<PROOF>/LEAN2/codex/eq/eq_layer_nec.lean:66:73: error: unexpected token ','; expected '_' or identifier
+<PROOF>/LEAN2/codex/eq/eq_layer_nec.lean:47:59: error: unsolved goals
+case refine_1
+he : h = fun s => min s (1 / 4) + 3 / 2 * max (s - 1 / 2) 0
+hs₁ : EqOn h (fun s => min s (1 / 4)) (Icc 0 (1 / 2))
+hs₂ : EqOn h (fun s => 3 / 2 * s - 1 / 2) (Icc (1 / 2) 1)
+⊢ Monotone h
+
+case refine_2
+he : h = fun s => min s (1 / 4) + 3 / 2 * max (s - 1 / 2) 0
+hs₁ : EqOn h (fun s => min s (1 / 4)) (Icc 0 (1 / 2))
+hs₂ : EqOn h (fun s => 3 / 2 * s - 1 / 2) (Icc (1 / 2) 1)
+⊢ ConcaveOn ℝ (Icc 0 (1 / 2)) h
+
+case refine_3
+he : h = fun s => min s (1 / 4) + 3 / 2 * max (s - 1 / 2) 0
+hs₁ : EqOn h (fun s => min s (1 / 4)) (Icc 0 (1 / 2))
+hs₂ : EqOn h (fun s => 3 / 2 * s - 1 / 2) (Icc (1 / 2) 1)
+⊢ ConvexOn ℝ (Icc (1 / 2) 1) h
+
+case refine_4
+he : h = fun s => min s (1 / 4) + 3 / 2 * max (s - 1 / 2) 0
+hs₁ : EqOn h (fun s => min s (1 / 4)) (Icc 0 (1 / 2))
+hs₂ : EqOn h (fun s => 3 / 2 * s - 1 / 2) (Icc (1 / 2) 1)
+⊢ (∀ τ ∈ Ioc (1 / 2) 1, ¬ConcaveOn ℝ (Icc 0 τ) h) ∧
+    ¬ConvexOn ℝ (Icc 0 1) h ∧ ¬∃ k c, ∀ s ∈ Icc 0 (1 / 2), h s = k * s + c
+'EqLayerNec.inverse_s_shape' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EqLayerNec.lower_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerNec.layer_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerNec.interleaving_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

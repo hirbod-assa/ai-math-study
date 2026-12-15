@@ -1,0 +1,6 @@
+# Lean wave 3 brief (10 Dec 2026): finish what wave 2 left. Owner: "complete".
+Paths relative to <project>/ unless absolute. Read PROOF/LEAN2/BRIEF.md first: all its rules apply (valid check, faithfulness docstring, leanrun.sh only with 7 GB cap, one Lean run at a time, narrow imports in new files, no .md, no document edits, no internet, never pkill -f).
+
+Your subject folder PROOF/LEAN2/<key>/ already holds earlier files and progress.txt. Your job: take every claim whose line in progress.txt is PARTIAL, SPECIALISED, CONDITIONAL or NOT-DONE (and listed below), and raise it as far as you can: first finish what is only partly proved, then build the missing infrastructure (the progress notes and PROOF/LEAN2/<key>/REPORT.md say what is missing), then upgrade the verdict. Add new lines to progress.txt (do not delete old ones; newest line per label wins). Never declare an axiom; a published theorem may only appear as an explicit hypothesis (CONDITIONAL).
+Order: cheapest upgrades first. Estimate each claim easy/medium/hard first. Stop and report if one claim takes more than about an hour without progress.
+Final message: per claim: label, old verdict -> new verdict, file, theorems, differences from the document; findings (false statements, missing hypotheses) first; what is left and why.

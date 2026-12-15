@@ -1,0 +1,40 @@
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:115:28: warning: Variable name `ha0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:188:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:260:9: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:449:6: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:514:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/haiku/insT0/ins_thm_T0.lean:516:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'InsB.T_ii_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.EP.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.EP.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.EP.not_threefold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.EP.int_Gs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.Cset_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.P0_of_sInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.T0_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.budget_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB.budget0_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

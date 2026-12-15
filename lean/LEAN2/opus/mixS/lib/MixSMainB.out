@@ -1,0 +1,24 @@
+<PROOF>/LEAN2/opus/mixS/MixSMainB.lean:107:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.m_le_n`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainB.lean:183:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.case2`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainB.lean:186:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.τ0_gt`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainB.lean:209:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.c_sum`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

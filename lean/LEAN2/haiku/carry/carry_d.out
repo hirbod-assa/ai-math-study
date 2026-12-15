@@ -1,0 +1,7 @@
+'RduCarryD.carry_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.concave_convexP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.tconvex_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.lift_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.carry_d_Tmin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.carry_d_Tmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduCarryD.carry_d_union' depends on axioms: [propext, Classical.choice, Quot.sound]

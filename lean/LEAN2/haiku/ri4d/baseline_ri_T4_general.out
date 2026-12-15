@@ -1,0 +1,5 @@
+'DeferredRI.Closedness.General.closed_hull_contact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.General.boundary_menu_no_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Closedness.General.failed_hull_contact_no_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

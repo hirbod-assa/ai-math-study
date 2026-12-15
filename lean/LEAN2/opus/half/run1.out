@@ -1,0 +1,74 @@
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:203:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:266:8: warning: automatically included section variable(s) unused in theorem `_private._stdin.0.EqUpsHalf.rho_integral`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:559:80: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:622:78: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:683:19: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuous_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:684:82: error: unsolved goals
+n : ℕ
+w : ℝ → ℝ
+hcont : ContinuousOn w (Icc 0 1)
+l : Fin n → ℝ
+r : ℝ
+hr : r ∈ Icc 0 ↑n
+K : Set (Fin n → ℝ) := {p | (∀ (i : Fin n), p i ∈ Icc 0 1) ∧ ∑ i, p i = r}
+hKdef : K = {p | (∀ (i : Fin n), p i ∈ Icc 0 1) ∧ ∑ i, p i = r}
+h1 : IsCompact (univ.pi fun x => Icc 0 1)
+h2 : IsClosed {p | ∑ i, p i = r}
+p : Fin n → ℝ
+⊢ ∑ i, p i = r → ((∀ (i : Fin n), 0 ≤ p i ∧ p i ≤ 1) ↔ (fun i => 0) ≤ p ∧ p ≤ fun i => 1)
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:699:10: warning: `continuousOn_finset_sum` has been deprecated: Use `continuousOn_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/half/eq_ups_half_full.lean:686:19: warning: This simp argument is unused:
+  Set.mem_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hKdef]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EqUpsHalf.alloc_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.jensen_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.psi_majorisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.alloc_le_psiHat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.psiHat_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.half_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.sup_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.V_eq_L_of_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.three_agent_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.three_agent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.sharp_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.psi2_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.half_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.wT_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.Psi_attained' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EqUpsHalf.half_layer_alloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.eq_ups_half_full' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'AmbPoly.Cset_minC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbPoly.exposed_of_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbPoly.strict_uniq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbPoly.Setup.iv_setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbPoly.surj2' depends on axioms: [propext, Classical.choice, Quot.sound]

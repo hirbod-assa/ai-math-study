@@ -1,0 +1,13 @@
+/-
+rdu wave 2.  CLAIM rdu:wR (Corollary, convex utilities on R), PARTIAL: the lower bound only.
+The corollary: for a convex utility u on I=R with one-sided derivatives, sigma_ = inf_t u'_+(t) >= 0 and
+sigmabar = sup_t u'_-(t) in (0,infty], phi_u(p) = sigma_ p/(sigma_ p + sigmabar (1-p)) for p in (0,1) (read as 0 if
+sigma_=0 or sigmabar=infty), a convex function of p.
+Lean content (`LPB1.wR_lower`): for a strictly increasing u on R whose set of chord slopes has infimum sigma_ > 0 and
+a finite supremum sigmabar, chi_{sigmabar/sigma_}(p) = sigma_ p/(sigma_ p + sigmabar (1-p)) <= phi_u(p) for p in (0,1)
+(convexity of u is not needed for this half).
+Definitions: `chordSlopes u = {(u t - u s)/(t - s) | s < t}`.  For a convex u the infimum (supremum) of the chord slopes equals
+inf u'_+ (sup u'_-), but this identification is NOT formalised: the Lean statement is in terms of chord slopes.
+Not formalised: the reverse inequality phi_u <= chi (the window T -> infinity argument), the degenerate cases
+(sigma_ = 0 or sigmabar = infinity), the identification with one-sided derivatives, convexity of phi_u.
+-/

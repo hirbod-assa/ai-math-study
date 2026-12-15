@@ -1,0 +1,5 @@
+'EqEuT2aFull.EURS_Hu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.ce_of_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.fg_of_ce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.ce_iff_fg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.T2a' depends on axioms: [propext, Classical.choice, Quot.sound]

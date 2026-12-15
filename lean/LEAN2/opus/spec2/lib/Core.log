@@ -1,0 +1,6 @@
+'RMC.hinge_eq_ES' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.hinge_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.hinge_gt_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.mix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.mix_eq_at_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.mix_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

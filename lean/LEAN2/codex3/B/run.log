@@ -1,0 +1,1589 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.176.0
+--------
+workdir: /tmp/leanwork/PROOF/LEAN2/codex3/B
+model: gpt-6.2-sol
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a26400-f09e-7f52-9c98-6f7f6f141f38
+--------
+user
+You are a Lean 4 (Mathlib) formalisation worker raising earlier Lean checks of research claims to full checks. ROOT=/tmp/leanwork.
+Statements: ROOT/APPROACH/claims/<key>.tex (find \label{<label>}); proofs: ROOT/APPROACH/proofs/<key>.tex (follow \seeproof). Earlier Lean work (read, reuse, copy freely; do not edit): ROOT/PROOF/LEAN/ and ROOT/PROOF/LEAN2/<folder>/ (each has progress.txt and often REPORT*.md saying what is missing).
+YOUR LIST is at the end: each line gives the label, its current verdict, the folder and file of the earlier work, and a note on what is missing.
+WORKING FOLDER (write only here): your current directory, ROOT/PROOF/LEAN2/codex3/<group>/. One file per claim named <label with colons replaced by _>.lean (copy the earlier file in and extend it, or start fresh). Unfinished work in wip/.
+COMPILE only with ROOT/PROOF/LEAN2/leanrun-sb.sh <absolute file> (Lean's own 7 GB cap), one run at a time, never in parallel, never kill processes by name. If a file imports a local module (e.g. EqBase, RiT1a, amb_thm_band), copy the module source into your folder and build it with: LEAN_PATH=<your folder>/lib ROOT/PROOF/LEAN2/leanrun-sb.sh --root=<your folder> -o <your folder>/lib/<Module>.olean <your folder>/<Module>.lean, then compile dependents with LEAN_PATH set the same way.
+Prefer narrow Mathlib imports in new files (about 2.4 GB instead of 6.6 GB for `import Mathlib`); split files that reach about 100 KB.
+VALID CHECK: exit 0; no sorry, admit, native_decide, axiom, opaque; `#print axioms` for each main theorem prints only [propext, Classical.choice, Quot.sound]; each file starts with a docstring giving the label, the statement in words, each Lean definition against the document's, and every difference.
+GOAL per claim: raise PARTIAL/SPECIALISED/CONDITIONAL/NOT-DONE to FULL where possible (prove the missing parts, build the missing small infrastructure). If FULL is out of reach, raise it as far as you can and say exactly what remains. Never weaken a statement silently. Never declare an axiom; an external published theorem may only be an explicit hypothesis (CONDITIONAL). If Lean shows a statement false or missing a hypothesis, prove that and mark REFUTED with an exact explanation.
+ORDER: cheapest upgrades first; do not spend more than about 45 minutes on one claim before moving on; come back if time remains.
+PROGRESS: after EACH claim append to progress.txt in your folder: label | FULL/FULL-stronger/SPECIALISED/CONDITIONAL/PARTIAL/NOT-DONE/REFUTED | file | theorem names | note (what is covered, what is not). You may be stopped at any time; this file is how work resumes.
+RULES: no internet; no .md files; do not edit any .tex/.pdf or anything outside your folder.
+FINAL MESSAGE: findings (false statements, missing hypotheses) first; then per claim old -> new verdict, file, theorems, differences; what is left and why.
+
+Earlier Lean work for your claims is also in ROOT/PROOF/LEAN2/codex2/B/ and ROOT/PROOF/LEAN2/wave5/B/ (newest; read their progress.txt). What is left mostly needs missing infrastructure: first build the 2-3 small pieces that unlock most of your claims (check Mathlib first), then use them.
+GROUP = B
+YOUR LIST:
+rm:prud:main | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file rm_prud_main.lean | note: (checked) finite pieces only.
+rm:prud:reform | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file rm_prud_reform.lean | note: (checked) (H) => convexity abstractly (continuous f, supports on a dense set); dominance equivalence unchecked.
+rm:prud:ex | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file rm_prud_ex.lean | note: (checked) (ii) for every ES level and every expectile level in (1/2,1) by finite witnesses; (i) c>1 all p>=1; (iii) empty subdifferential. Unchecked: (i) positive part, (i) negative part for 0<c<=1, 1<p<2 (p=1 is in rm_prud_deg.lean), consistency of the minimum in (iii).
+rm:prud:deg | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file rm_prud_deg.lean | note: (checked) p=1 four-state counterexample for every c>0.
+rm:prud:reach | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file rm_prud_reach.lean | note: (checked) no-shift obstruction for coupled steps on a fixed finite space.
+rm:pelve:thm | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file rm_pelve_thm.lean | note: (checked) examples only; the criterion unchecked.
+rm:wass:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file rm_wass_thm.lean + rm_wass_parts.lean | note: (checked) The 10 Dec wording ("pointwise supremum of quantile functions; in general not in the ball; for Exp(lambda) infinite W1 distance") AGREES with the Lean results: no first-order-largest ball member for Exp(rate), any rate, radius > 0; the envelope has non-integrable CDF difference. The old REFUTED applied to the pre-10-Dec wording only. NEW: Exp(1) defining integral and equation s(w-1+e^{-w
+rm:spec:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file rm_spec_thm.lean | note: (checked) compiles; finite spectral instantiation and exact count unchecked.
+rm:pool:thm | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file rm_pool_thm.lean | note: (checked) finite linear distortions only.
+rm:submod:thm | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file rm_submod_thm.lean | note: (checked) tangency under a splitting hypothesis and concrete crossings; global properties of f_1,f_2 unchecked.
+dep:mix:weak | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_mix_weak.lean | note: (checked) compiles; pointwise/expectation bounds behind Delta_n >= b_n and the two tail-integral bounds; limsup bounds, identification with the stop-loss and (b) unchecked.
+dep:mix:decr | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_mix_decr.lean | note: (checked) compiles; balance identity (tail integrals supplied) and ratio->additive limit; coupling and regular-variation asymptotics unchecked.
+dep:mix:S | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_mix_S.lean | note: (checked) compiles; only the limit deduction from eventual bounds; absorber/coupling unchecked.
+dep:mix:lim | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_mix_lim.lean | note: (checked) part (i) FULL: W_n = floor(np) as IsGreatest on the uniform phase space [0,1) (atomless), upper bound for Bernoulli couplings on ANY probability space; Delta_n does not -> 0 at p=1/2. Part (ii) not done.
+dep:cxmin:weak | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_cxmin_weak.lean | note: (checked) compiles; certificate arithmetic; lifting of couplings and the W1 transport unchecked.
+dep:cxmin:strong | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_cxmin_strong.lean | note: (checked) NEW: part (i) packaged and FULL in the finite expectation model (couplings = monotone linear expectation functionals on the 6^3 atom grid with uniform-marginal moments): no cx-minimum, exact stop-loss minimum m(t) at every level, exact gap 1/8 (lower bound for every coupling, attained by the equal mixture of the two cyclic couplings). Not formalised: realisation of these joint laws on an
+dep:cxmin:rest | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_cxmin_rest.lean | note: (checked) compiles; abstract attainment/Lipschitz/closedness; concrete tightness, transport and (iii) search unchecked.
+dep:spread:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_spread_thm.lean | note: (checked) C(q)<1/q, qC(q)>=0.933, example value -0.006875 given the closed forms; spread inequality and sharpness unchecked.
+dep:par1:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_par1_thm.lean | note: (checked) compiles; chain constants, final integration and liminf unchecked.
+dep:gauss:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_gauss_thm.lean | note: (checked) WORDING FINDING (current text): (iii) reads "a <= 6.87e-9" with no lower bound; at a=0 the sum is V_2 and P(V_2>t)=1/t exactly, so the strict (W) fails (dep_gauss_zero_weight). a=0 has only one positive weight, so it is outside (W)'s own hypothesis: fix the text to "0 < a <= 6.87e-9". Not a mathematical error. Gaussian identities and certificates unchecked.
+dep:cross:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_cross_thm.lean | note: (checked) unique crossing from continuity + unimodality hypotheses on R; Pareto formulas and the gamma->1 asymptotic unchecked.
+dep:mid:thm | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_mid_thm.lean | note: (checked) NEW real-variable steps of the proof (1<=xG<=9/8, G(2x)=G(x)/2, Step 1 formulas >=0, values and densities agree at 384, G_H>=G, Pareto-piece midpoint inequality for t>=384). WORDING FINDING (current text): "regularly varying tail of index 1": G_H(ux)/G_H(x) -> u^{-1}, i.e. index -1 in the signed convention dep.tex itself uses in dep:mix:decr ("index -beta"); correct only as "tail index 1
+dep:point:thm | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/B | file dep_point_thm.lean | note: (checked) only given an S reversing f; construction and ergodic part unchecked.
+dep:point:lp | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/B | file dep_point_lp.lean | note: (checked) sharpness part FULL (any space, any dependence). Wording: the literal per-f "iff" is false (f=0 has g=g'=0 in every L^q); the intended universal reading is clear from the second clause. Existence for q<=p-1 unchecked.
+
+2026-12-11T07:28:33.924323Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://link.mcpmarket.com/.well-known/oauth-protected-resource/owner/toolkits/me/mcp\"" })
+2026-12-11T07:28:33.924526Z  WARN codex_mcp_startup: MCP server unavailable server_name="mcpmarket-me" reason="authentication required; sign in to the MCP server"
+codex
+I’ll read the latest progress logs and claim statements first, then make the smallest upgrades I can verify. I’ll record each result as soon as its Lean check finishes.
+exec
+/bin/bash -lc 'ls -a; cat ../../{codex2,wave5}/B/progress.txt; rg --files /tmp/leanwork -g AGENTS.md' in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 127 in 0ms:
+.
+..
+.agents
+.aws
+.codex
+.git
+prompt.txt
+run.log
+dep:point:lp | NOT-DONE | dep_point_lp.lean | — | Baseline failed verification (exit 1); see wip/dep_point_lp.log.
+rm:pelve:thm | NOT-DONE | rm_pelve_thm.lean | — | Baseline failed verification (exit 1); see wip/rm_pelve_thm.log.
+rm:pool:cex | NOT-DONE | rm_pool_cex.lean | — | Baseline failed verification (exit 1); see wip/rm_pool_cex.log.
+rm:pool:thm | NOT-DONE | rm_pool_thm.lean | — | Baseline failed verification (exit 1); see wip/rm_pool_thm.log.
+rm:prud:deg | NOT-DONE | rm_prud_deg.lean | — | Baseline failed verification (exit 1); see wip/rm_prud_deg.log.
+rm:prud:ex | NOT-DONE | rm_prud_ex.lean | — | Baseline failed verification (exit 1); see wip/rm_prud_ex.log.
+rm:prud:main | NOT-DONE | rm_prud_main.lean | — | Baseline failed verification (exit 1); see wip/rm_prud_main.log.
+rm:prud:reach | NOT-DONE | rm_prud_reach.lean | — | Baseline failed verification (exit 1); see wip/rm_prud_reach.log.
+rm:prud:reform | NOT-DONE | rm_prud_reform.lean | — | Baseline failed verification (exit 1); see wip/rm_prud_reform.log.
+rm:spec:thm | NOT-DONE | rm_spec_thm.lean | — | Baseline failed verification (exit 1); see wip/rm_spec_thm.log.
+rm:submod:thm | NOT-DONE | rm_submod_thm.lean | — | Baseline failed verification (exit 1); see wip/rm_submod_thm.log.
+rm:wass:thm | NOT-DONE | rm_wass_thm.lean | — | Baseline failed verification (exit 1); see wip/rm_wass_thm.log.
+dep:cross:thm | NOT-DONE | dep_cross_thm.lean | — | Baseline failed verification (exit 1); see wip/dep_cross_thm.log.
+dep:cxmin:rest | NOT-DONE | dep_cxmin_rest.lean | — | Baseline failed verification (exit 1); see wip/dep_cxmin_rest.log.
+dep:cxmin:strong | NOT-DONE | dep_cxmin_strong.lean | — | Baseline failed verification (exit 1); see wip/dep_cxmin_strong.log.
+dep:cxmin:weak | NOT-DONE | dep_cxmin_weak.lean | — | Baseline failed verification (exit 1); see wip/dep_cxmin_weak.log.
+dep:gauss:thm | PARTIAL | dep_gauss_thm.lean | dep_gauss_zero_weight, dep_gauss_jensen_event, dep_gauss_variance_lt_one | Zero endpoint would fail but is excluded by (W); Jensen event and variance bounds checked, Gaussian identities and certificates unchecked.
+dep:point:lp | PARTIAL | dep_point_lp.lean | DepPointLp.lp_fail, DepPointLp.moment_ineq | Sharp counterexample and moment bound; universal existence for q≤p−1 unchecked.
+rm:pelve:thm | SPECIALISED | rm_pelve_thm.lean | RMPelve.affine_tail_attains_two, RMPelve.bounded_candidate_diverges, RMPelve.affine_tail_uniform_quantile | Checks the uniform-loss quantile identity for π≡2 and divergence for every bounded positive curve.
+rm:pool:cex | PARTIAL | rm_pool_cex.lean | RmPoolCex.pool_cex, RmPoolCex.g_not_representable, RmPoolCex.g_cstar | Distortion, C*, concavity, submodularity and nonrepresentation; pooling unchecked.
+dep:mid:thm | REFUTED | dep_mid_thm.lean | DepMid.exact_at_48, DepMid.midpoint_step, DepMid.splice_index_at_two, DepMid.splice_regular_variation | Checks signed index −1 of the replacement at every positive dilation and refutes +1; the probability and density derivations remain unchecked.
+rm:pool:thm | SPECIALISED | rm_pool_thm.lean | RMPool.tranche_pool_step, RMPool.four_window_test | Finite linear scenario distortions with exchangeable leave-one-out expectations; also verifies cancellation in the four-window test.
+dep:mix:S | PARTIAL | dep_mix_S.lean | dep_mix_S_squeeze | Limit deduction from eventual bounds; absorber and coupling construction unchecked.
+rm:prud:deg | SPECIALISED | rm_prud_deg.lean | RMPrudDeg.p_one_witness | Verifies the document’s four-state stop-loss counterexample to consistency at p=1 for all c>0.
+dep:mix:decr | PARTIAL | dep_mix_decr.lean | dep_decr_balance, dep_decr_additive_of_ratio | Balance and bounded-stop-loss conversion from multiplicative to additive convergence; coupling and regular-variation proofs unchecked.
+rm:prud:ex | PARTIAL | rm_prud_ex.lean | RmPrudEx.rho_pc_not_consistent_c_gt_one, RmPrudEx.iii_empty_subdifferential, RmPrudEx.rhoM_strict | Finite c>1 and empty subdifferential; consistency, remaining exponents, ES and expectiles unchecked.
+dep:mix:lim | PARTIAL | dep_mix_lim.lean | dep_bernoulli_floor_coupling, dep_bernoulli_deficit_oscillation | Checks the floor construction and nonconvergence of the proposed deficit at p=1/2; coupling marginals, optimality and part (ii) unchecked.
+rm:prud:main | PARTIAL | rm_prud_main.lean | RMPrudMain.finite_profile_step, RMPrudMain.finite_subgradient_sign_and_order | Finite step inequality given a hinge profile; positivity and order of finite equal-weight subgradients.
+rm:prud:reach | SPECIALISED | rm_prud_reach.lean | RMPrudReach.balanced_chain_constant | Balanced no-shift obstruction for coupled steps on a fixed positive-weight finite space, with pointwise equality.
+dep:mix:weak | PARTIAL | dep_mix_weak.lean | dep_mix_pointwise, dep_mix_expectation, dep_mix_supremum | Includes Δₙ≥bₙ for any nonempty family of couplings on a common space with shared mean and stop loss; limsup and boundedness claims unchecked.
+rm:prud:reform | PARTIAL | rm_prud_reform.lean | RMPrudReform.convex_of_dense_supports | Checks the new convexity implication on a normed space with dense supporting points and continuous risk functional.
+rm:spec:thm | PARTIAL | rm_spec_thm.lean | RMSpec.backtest_fibre, RMSpec.no_open_horizontal_image, RMSpec.mean_backtest_zero_reports | Checks the fibre obstruction, the topological contradiction given image openness, and the zero-report mean backtest.
+dep:par1:thm | PARTIAL | dep_par1_thm.lean | dep_par1_step | Exponential step from one-step probability bound; probability derivation, chain and liminf unchecked.
+rm:submod:thm | SPECIALISED | rm_submod_thm.lean | RMSubmod.crossing_tangent, RMSubmod.perturbations_cross | Checks tangency with a splitting hypothesis and the concrete crossings on two states; omits global properties of the perturbations.
+dep:point:thm | SPECIALISED | dep_point_thm.lean | dep_point_antisymmetric | Given a measure-preserving equivalence reversing f, proves (i) with symmetric bounds and half-range; construction and ergodicity unchecked.
+rm:wass:thm | PARTIAL | rm_wass_thm.lean | RMWass.exp_quantile_identity_outside_ball, RMWass.no_largest_cdf_ball, RMWass.no_largest_exp_ball | Nonexistence of greatest ball member and nonintegrability of proposed envelope; current claim allows this, and WUVS parts (a)–(c) remain unchecked.
+dep:spread:thm | PARTIAL | dep_spread_thm.lean | dep_spread_coefficient, dep_spread_example | Coefficient bounds and arithmetic conditional on hinge formulas; spread inequality and sharpness unchecked.
+dep:cross:thm | PARTIAL | dep_cross_thm.lean | dep_cross_ratio | Unique crossing and signs in 1/t from monotonicity and continuity; Pareto formulas and near-index-one asymptotic unchecked.
+dep:cxmin:rest | PARTIAL | dep_cxmin_rest.lean | dep_cxmin_gap_zero, dep_cxmin_gap_lipschitz | Includes 2δ Lipschitz estimate assuming cost transfers and both levels of attainment; compactness, transport and search unchecked.
+dep:cxmin:strong | PARTIAL | dep_cxmin_strong.lean | DepStrong.dual, DepStrong.twoLevelGap, DepStrong.witness_marginals, DepStrong.equal_mixture_regret, DepStrong.stability | Exact two-level checks; radius 1/48 deduction assumes cost transfer; all-level upper bound, transport and explicit law unchecked.
+dep:cxmin:weak | PARTIAL | dep_cxmin_weak.lean | dep_cxmin_certificate, dep_cxmin_smoothing_margin, DepWeakCertificate.primal_values, DepWeakCertificate.primal_marginals, DepWeakCertificate.continuous_dual, DepWeakCertificate.dual_value, DepWeakCertificate.exact_certificate_gap | First primal and dual arithmetic checked, including continuous cube inequality and trapezoid value; lifting and transport unchecked.
+dep:gauss:thm | PARTIAL | dep_gauss_thm.lean | dep_gauss_zero_weight, dep_gauss_jensen_event, dep_gauss_variance_lt_one | Zero endpoint would fail but is excluded by (W); Jensen event and variance bounds checked, Gaussian identities and certificates unchecked.
+dep:mid:thm | REFUTED | dep_mid_thm.lean | DepMid.exact_at_48, DepMid.midpoint_step, DepMid.splice_index_at_two, DepMid.splice_regular_variation | Checks signed index −1 of the replacement at every positive dilation and refutes +1; the probability and density derivations remain unchecked.
+dep:mix:S | PARTIAL | dep_mix_S.lean | dep_mix_S_squeeze | Limit deduction from eventual bounds; absorber and coupling construction unchecked.
+dep:mix:decr | PARTIAL | dep_mix_decr.lean | dep_decr_balance, dep_decr_additive_of_ratio | Balance and bounded-stop-loss conversion from multiplicative to additive convergence; coupling and regular-variation proofs unchecked.
+dep:mix:lim | PARTIAL | dep_mix_lim.lean | dep_bernoulli_floor_coupling, dep_bernoulli_deficit_oscillation | Checks the floor construction and nonconvergence of the proposed deficit at p=1/2; coupling marginals, optimality and part (ii) unchecked.
+dep:point:lp | REFUTED | dep_point_lp.lean | DepPointLp.zero_loss_refutes_pointwise_iff, DepPointLp.lp_fail, DepPointLp.moment_ineq | Literal per-loss iff fails for f=0, p=q=1 on any probability space. Under the supplement's universal-guarantee reading, sharpness is checked and the sufficient-direction kernel is still unchecked.
+dep:mix:weak | PARTIAL | dep_mix_weak.lean | dep_mix_pointwise, dep_mix_expectation, dep_mix_supremum | Includes Δₙ≥bₙ for any nonempty family of couplings on a common space with shared mean and stop loss; limsup and boundedness claims unchecked.
+dep:par1:thm | PARTIAL | dep_par1_thm.lean | dep_par1_step | Exponential step from one-step probability bound; probability derivation, chain and liminf unchecked.
+dep:point:thm | SPECIALISED | dep_point_thm.lean | dep_point_antisymmetric | Given a measure-preserving equivalence reversing f, proves (i) with symmetric bounds and half-range; construction and ergodicity unchecked.
+dep:spread:thm | PARTIAL | dep_spread_thm.lean | dep_spread_coefficient, dep_spread_example | Coefficient bounds and arithmetic conditional on hinge formulas; spread inequality and sharpness unchecked.
+dep:mix:lim | PARTIAL | dep_mix_lim.lean | dep_bernoulli_phase_coupling, dep_bernoulli_coupling_optimal, dep_bernoulli_W, dep_bernoulli_deficit_oscillation | Part (i) proved: uniform-phase Bernoulli marginals and optimal sum lower bound floor(np), with universal upper bound on any probability space. Part (ii) remains.
+dep:par1:thm | PARTIAL | dep_par1_thm.lean | dep_par1_step, dep_par1_sum_bound, dep_par1_iterate | Proves the probability envelope for independent real copies and iteration of the exponential estimate. The numerical chain estimates, final integration and strictly positive liminf remain unchecked.
+rm:prud:ex | PARTIAL | rm_prud_ex.lean | RmPrudEx.es_finite_violation, RmPrudEx.rho_pc_not_consistent_c_gt_one, RmPrudEx.iii_empty_subdifferential, RmPrudEx.rhoM_strict | Added finite stop-loss/ES reversal for every α with exact tail masses. Expectiles, remaining semideviation exponents and the global claims of (iii) remain unchecked.
+rm:pelve:thm | SPECIALISED | rm_pelve_thm.lean | RMPelve.power_tail_constant_curve, RMPelve.affine_tail_attains_two, RMPelve.affine_tail_uniform_quantile, RMPelve.bounded_candidate_diverges | Added power-tail quantile identities for a family of constant π. General criterion and asymptotic examples remain unchecked.
+dep:cxmin:strong | PARTIAL | dep_cxmin_strong.lean | DepStrong.minimumCost_lower, DepStrong.minimumCost_witness_and_regret, DepStrong.twoLevelGap, DepStrong.witness_marginals, DepStrong.stability | Exact stop-loss minimum at all levels and all-level regret ≤1/8 for the equal mixture in the finite expectation model. W₁ transport and explicit perturbed law remain unchecked.
+dep:mix:weak | PARTIAL | dep_mix_weak.lean | dep_mix_pointwise, dep_mix_expectation, dep_mix_supremum, dep_mix_tail_sandwich | Added both tail integral bounds from the proof of (a). Passing to the limsup, identifying the tail integral with the stop-loss and the coupling construction for (b) remain.
+rm:pool:cex | PARTIAL | rm_pool_cex.lean | RmPoolCex.scenarioRisk_eq_integral_max, RmPoolCex.scenarioRisk_le_of_average, RmPoolCex.scenarioRisk_leave_one_out, RmPoolCex.pool_cex | Checked the genuine two-scenario Choquet formula and one-step tranche pooling with equal leave-one-out laws under both scenarios; product-mixture and sequence iteration are in progress.
+rm:pool:cex | FULL-stronger | rm_pool_cex.lean | RmPoolCex.pool_cex, RmPoolCex.g_not_representable, RmPoolCex.scenarioRisk_eq_integral_max, RmPoolCex.ciid_finiteExchangeable, RmPoolCex.scenarioRisk_pooling_ciid | Checks the stated distortion, nonrepresentation, and both pooling properties for scenario-wise conditionally i.i.d. sequences. Strengthened to arbitrary scenario probability measures, with no atomlessness or disjointness needed.
+dep:cxmin:rest | PARTIAL | dep_cxmin_rest.lean | dep_cxmin_gap_zero, dep_cxmin_gap_lipschitz, dep_cxmin_gap_attains_on_compact, dep_cxmin_zero_gap_closed | Both attainments on compact coupling models and the zero-gap topological corollary are checked abstractly. Concrete tightness, continuity, transport, equivalence with convex order and search remain unchecked.
+rm:spec:thm | PARTIAL | rm_spec_thm.lean | RMSpec.backtest_fibre, RMSpec.no_open_horizontal_image, RMSpec.mean_backtest_zero_reports, RMSpec.ratio_backtest, RMSpec.strict_midpoint_of_unique_minimizers | Added general ratio e-statistic proof and strict midpoint comparison for unequal unique minimizers. Finite spectral instantiation, concrete quantile family and exact dimension bound remain unchecked.
+rm:prud:ex | PARTIAL | rm_prud_ex.lean | RmPrudEx.es_finite_violation, RmPrudEx.expectile_finite_violation, RmPrudEx.rho_pc_not_consistent_c_gt_one, RmPrudEx.iii_empty_subdifferential, RmPrudEx.rhoM_strict | Part (ii) checked in the finite stop-loss model for every ES and upper expectile level. Remaining semideviation exponents and the global claims of (iii) remain unchecked.
+# --- wave 4 (Claude helper, 11 Dec): every .lean in this folder recompiled one at a time via leanrun.sh: all 25 exit 0, no sorry/axiom, #print axioms within [propext, Classical.choice, Quot.sound]. The "Baseline failed verification (exit 1)" lines above were misread exit codes. Lines below are (checked).
+dep:mix:weak | PARTIAL | dep_mix_weak.lean | dep_mix_pointwise, dep_mix_expectation, dep_mix_supremum, dep_mix_tail_sandwich | (checked) compiles; pointwise/expectation bounds behind Delta_n >= b_n and the two tail-integral bounds; limsup bounds, identification with the stop-loss and (b) unchecked.
+dep:mix:decr | PARTIAL | dep_mix_decr.lean | dep_decr_balance, dep_decr_additive_of_ratio | (checked) compiles; balance identity (tail integrals supplied) and ratio->additive limit; coupling and regular-variation asymptotics unchecked.
+dep:mix:S | PARTIAL | dep_mix_S.lean | dep_mix_S_squeeze | (checked) compiles; only the limit deduction from eventual bounds; absorber/coupling unchecked.
+dep:mix:lim | PARTIAL | dep_mix_lim.lean | dep_bernoulli_W, dep_bernoulli_coupling_optimal, dep_bernoulli_phase_coupling, dep_bernoulli_deficit_oscillation | (checked) part (i) FULL: W_n = floor(np) as IsGreatest on the uniform phase space [0,1) (atomless), upper bound for Bernoulli couplings on ANY probability space; Delta_n does not -> 0 at p=1/2. Part (ii) not done.
+dep:cxmin:weak | PARTIAL | dep_cxmin_weak.lean | dep_cxmin_certificate, dep_cxmin_smoothing_margin, DepWeakCertificate.* | (checked) compiles; certificate arithmetic; lifting of couplings and the W1 transport unchecked.
+dep:cxmin:strong | PARTIAL | dep_cxmin_strong.lean | DepStrong.no_cx_minimum, DepStrong.exact_gap, DepStrong.minimumCost_lower, DepStrong.twoLevelGap, DepStrong.stability | (checked) NEW: part (i) packaged and FULL in the finite expectation model (couplings = monotone linear expectation functionals on the 6^3 atom grid with uniform-marginal moments): no cx-minimum, exact stop-loss minimum m(t) at every level, exact gap 1/8 (lower bound for every coupling, attained by the equal mixture of the two cyclic couplings). Not formalised: realisation of these joint laws on an atomless space (standard); (ii) only conditional (cost-transfer hypothesis), explicit perturbed law unchecked.
+dep:cxmin:rest | PARTIAL | dep_cxmin_rest.lean | dep_cxmin_gap_zero, dep_cxmin_gap_lipschitz, dep_cxmin_gap_attains_on_compact, dep_cxmin_zero_gap_closed | (checked) compiles; abstract attainment/Lipschitz/closedness; concrete tightness, transport and (iii) search unchecked.
+dep:spread:thm | PARTIAL | dep_spread_thm.lean | dep_spread_coefficient, dep_spread_example | (checked) C(q)<1/q, qC(q)>=0.933, example value -0.006875 given the closed forms; spread inequality and sharpness unchecked.
+dep:par1:thm | PARTIAL | dep_par1_thm.lean | dep_par1_step, dep_par1_sum_bound, dep_par1_iterate | (checked) compiles; chain constants, final integration and liminf unchecked.
+dep:gauss:thm | PARTIAL | dep_gauss_thm.lean | dep_gauss_zero_weight, dep_gauss_jensen_event, dep_gauss_variance_lt_one | (checked) WORDING FINDING (current text): (iii) reads "a <= 6.87e-9" with no lower bound; at a=0 the sum is V_2 and P(V_2>t)=1/t exactly, so the strict (W) fails (dep_gauss_zero_weight). a=0 has only one positive weight, so it is outside (W)'s own hypothesis: fix the text to "0 < a <= 6.87e-9". Not a mathematical error. Gaussian identities and certificates unchecked.
+dep:cross:thm | PARTIAL | dep_cross_thm.lean | dep_cross_ratio | (checked) unique crossing from continuity + unimodality hypotheses on R; Pareto formulas and the gamma->1 asymptotic unchecked.
+dep:mid:thm | PARTIAL | dep_mid_thm.lean | DepMid.exact_at_48, DepMid.deficit_at_48, DepMid.xG_bounds, DepMid.Gcell_double, DepMid.step1_low, DepMid.step1_high, DepMid.splice_join, DepMid.splice_dominates, DepMid.pareto_increment, DepMid.splice_tail_midpoint, DepMid.splice_regular_variation, DepMid.splice_index_at_two | (checked) NEW real-variable steps of the proof (1<=xG<=9/8, G(2x)=G(x)/2, Step 1 formulas >=0, values and densities agree at 384, G_H>=G, Pareto-piece midpoint inequality for t>=384). WORDING FINDING (current text): "regularly varying tail of index 1": G_H(ux)/G_H(x) -> u^{-1}, i.e. index -1 in the signed convention dep.tex itself uses in dep:mix:decr ("index -beta"); correct only as "tail index 1". Not REFUTED. Probabilistic steps (triangle areas, doubling recurrence of laws, event decomposition) unchecked.
+dep:point:thm | SPECIALISED | dep_point_thm.lean | dep_point_antisymmetric | (checked) only given an S reversing f; construction and ergodic part unchecked.
+dep:point:lp | PARTIAL | dep_point_lp.lean | DepPointLp.lp_fail, DepPointLp.moment_ineq, DepPointLp.zero_loss_refutes_pointwise_iff | (checked) sharpness part FULL (any space, any dependence). Wording: the literal per-f "iff" is false (f=0 has g=g'=0 in every L^q); the intended universal reading is clear from the second clause. Existence for q<=p-1 unchecked.
+rm:prud:main | PARTIAL | rm_prud_main.lean | RMPrudMain.finite_profile_step, RMPrudMain.finite_subgradient_sign_and_order | (checked) finite pieces only.
+rm:prud:reform | PARTIAL | rm_prud_reform.lean | RMPrudReform.convex_of_dense_supports | (checked) (H) => convexity abstractly (continuous f, supports on a dense set); dominance equivalence unchecked.
+rm:prud:ex | PARTIAL | rm_prud_ex.lean | RmPrudEx.es_finite_violation, RmPrudEx.expectile_finite_violation, RmPrudEx.rho_pc_not_consistent_c_gt_one, RmPrudEx.iii_empty_subdifferential, RmPrudEx.rhoM_strict | (checked) (ii) for every ES level and every expectile level in (1/2,1) by finite witnesses; (i) c>1 all p>=1; (iii) empty subdifferential. Unchecked: (i) positive part, (i) negative part for 0<c<=1, 1<p<2 (p=1 is in rm_prud_deg.lean), consistency of the minimum in (iii).
+rm:prud:deg | SPECIALISED | rm_prud_deg.lean | RMPrudDeg.p_one_witness | (checked) p=1 four-state counterexample for every c>0.
+rm:prud:reach | SPECIALISED | rm_prud_reach.lean | RMPrudReach.balanced_chain_constant | (checked) no-shift obstruction for coupled steps on a fixed finite space.
+rm:pelve:thm | SPECIALISED | rm_pelve_thm.lean | RMPelve.power_tail_constant_curve, RMPelve.affine_tail_attains_two, RMPelve.affine_tail_uniform_quantile, RMPelve.bounded_candidate_diverges | (checked) examples only; the criterion unchecked.
+rm:wass:thm | PARTIAL | rm_wass_thm.lean + rm_wass_parts.lean | RMWass.no_largest_exp_ball, RMWass.no_largest_cdf_ball, RMWass.exp_quantile_identity_outside_ball, RMWassParts.exp_defining_integral, RMWassParts.exp_defining_equation_w, RMWassParts.exp_r_log_bound, RMWassParts.exists_delta, RMWassParts.wass_a_of_U, RMWassParts.pow_sum_lt_one, RMWassParts.pareto_exponent, RMWassParts.stepA_coeff_small, RMWassParts.stepA_coeff_pos | (checked) The 10 Dec wording ("pointwise supremum of quantile functions; in general not in the ball; for Exp(lambda) infinite W1 distance") AGREES with the Lean results: no first-order-largest ball member for Exp(rate), any rate, radius > 0; the envelope has non-integrable CDF difference. The old REFUTED applied to the pre-10-Dec wording only. NEW: Exp(1) defining integral and equation s(w-1+e^{-w})=eps; r(y)=log y+O(1) with explicit constant; part (a) CONDITIONAL on inequality (U) of Lemma rmP:wass:UL; arithmetic of (b) and of Step A of (c). Unchecked: Lemma UL, sup-of-quantiles = root identification, RV criterion, lognormal, (c) beyond Step A coefficients.
+rm:spec:thm | PARTIAL | rm_spec_thm.lean | RMSpec.backtest_fibre, RMSpec.no_open_horizontal_image, RMSpec.mean_backtest_zero_reports, RMSpec.ratio_backtest, RMSpec.strict_midpoint_of_unique_minimizers | (checked) compiles; finite spectral instantiation and exact count unchecked.
+rm:pool:thm | SPECIALISED | rm_pool_thm.lean | RMPool.tranche_pool_step, RMPool.four_window_test | (checked) finite linear distortions only.
+rm:pool:cex | FULL-stronger | rm_pool_cex.lean | RmPoolCex.pool_cex, RmPoolCex.g_not_representable, RmPoolCex.scenarioRisk_eq_integral_max, RmPoolCex.ciid_finiteExchangeable, RmPoolCex.scenarioRisk_pooling_ciid | (checked) S-distortion, (C*), non-representability, and [S-PE],[S-PM] for every scenario-wise conditionally i.i.d. [0,1]-valued sequence; scenario measures arbitrary probability measures (stronger). Admissibility is encoded via condDistrib (conditional law of each prefix = product of the conditional first marginal).
+rm:submod:thm | SPECIALISED | rm_submod_thm.lean | RMSubmod.crossing_tangent, RMSubmod.perturbations_cross | (checked) tangency under a splitting hypothesis and concrete crossings; global properties of f_1,f_2 unchecked.
+# wave 5, group B (Claude helper, 11 Dec 2026). Newest line per label wins. Lines marked (checked) were compiled by me via leanrun.sh with LEAN_PATH=wave5/B/lib.
+INFRA | AtomlessUniform.lean (lib) | AtomlessUniform.exists_uniform, exists_uniform_Ico, realise_atomless, atomless_iff_uniform | (checked) NEW: every atomless probability space (EqAtomless.Atomless: positive sets have subsets of strictly smaller positive mass) carries U with law Lebesgue on (0,1) (and on [0,1)); hence every law on a standard Borel space is realised on every atomless space. Closes the gap "atomless => uniform exists is not Lean-proved" noted in codex2/A (eq:ups:R3).
+INFRA | AtomlessFinite.lean (lib) | AtomlessFinite.exists_label, integral_label, measureReal_label | (checked) NEW: finitely supported laws realised by a measurable label Z : Omega -> Fin (n+1) with P(Z=m)=q m on any atomless space; E F(Z) = sum F m q m.
+dep:cxmin:strong | PARTIAL ((i) FULL on every atomless space) | dep_cxmin_strong_atomless.lean (+dep_cxmin_strong.lean copied unchanged, AtomlessFinite, EqAtomless) | DepStrongAtomless.coupling_admissible, coupling_lower, witnesses, no_cx_minimum, exact_gap_atomless | (checked) NEW: part (i) with couplings = measurable X_1,X_2,X_3 on an atomless probability space with law D (map = (1/6) sum of Diracs): every coupling has E(S-28)_+ + E(S-30)_+ >= 1 and E(S-t)_+ >= m(t) (any probability space); couplings with values 3/4 and 0 and m(t)-attaining couplings realised on every atomless space; no cx-minimum (convex phi, Bochner integrals); exact gap sup_t regret = 1/8 as min over couplings (attained by the mixture). Part (ii) still CONDITIONAL on the cost transfer (needs the W1/quantile coupling with a given variable).
+/bin/bash: line 1: rg: command not found
+
+exec
+/bin/bash -lc "ls ../../wave5/B; grep -A25 -B3 -E 'label\\{(rm:prud:(deg|reach|reform)|dep:point:lp|dep:mix:weak|rm:pool:thm)\\}' /tmp/leanwork/APPROACH/claims/{rm,dep}.tex; find /tmp/leanwork -name AGENTS.md" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+AtomlessFinite.lean
+AtomlessUniform.lean
+EqAtomless.lean
+EqUniformLaw.lean
+dep_cxmin_strong.lean
+dep_cxmin_strong_atomless.lean
+dep_mix_lim.lean
+dep_mix_lim_atomless.lean
+lib
+list.txt
+progress.txt
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours. Not found in the literature read. The nearest known result is a characterisation by local utilities that requires mixture (G\^ateaux) differentiability of $\rho$ at every law, which fails for $\ES$, $\rmprudesssup$ and maxima.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:prud:main}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex:\begin{theorem}\label{rm:prud:reform}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $\rho:L^\infty\to\R$ be law-invariant, monotone and cash-additive on an atomless space (convexity not assumed). Then (H) holds if and only if $\rho$ is convex and $\le_3$-consistent.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{assembled from model-refereed parts; the step ``(H) implies convexity'' was checked by one model reader only.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours; not found in the literature read.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:prud:reform}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-For $p\in[1,\infty)$ and $c\ge0$ let $\rho_{p,c}(X)=\E X+c\,\|(X-\E X)_+\|_p$. For $\alpha\in(0,1)$, $\ES_\alpha(X)=\frac1{1-\alpha}\int_\alpha^1\VaR_u(X)\,du$, with $\VaR_u$ the (lower) $u$-quantile, and the expectile $e_\alpha(X)$ is the unique $e\in\R$ with $\alpha\E(X-e)_+=(1-\alpha)\E(e-X)_+$.
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\begin{proposition}\label{rm:prud:ex}
+/tmp/leanwork/APPROACH/claims/rm.tex-(i) If $p\ge2$ and $0\le c\le1$, $\rho_{p,c}$ satisfies (S) and is $\le_3$-consistent; if $1\le p<2$ and $c>0$, it is not $\le_3$-consistent.
+/tmp/leanwork/APPROACH/claims/rm.tex-(ii) $\ES_\alpha$, $\alpha\in(0,1)$, and every expectile $e_\alpha$, $\alpha\in(\tfrac12,1)$, are not $\le_3$-consistent.
+/tmp/leanwork/APPROACH/claims/rm.tex-(iii) $\min\{\tfrac12(\E+\rmprudesssup),\,\rho_{2,1}\}$ is law-invariant, monotone, cash-additive and $\le_3$-consistent but has an empty subdifferential at some simple $X$.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{proposition}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{(i), (iii) and the $\ES$ case refereed; the expectile case for general $\alpha$ checked by one model reader; exact violating pairs certified in exact arithmetic.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{PARTIAL}{the exact violating pair for $\ES_{1/2}$ ($X=(0,1,3,4)$, $Y=(\frac12,\frac32,\frac{2997}{1000},\frac{2001}{500})$ on four equally likely states: ordering of means and of the second-order stop-loss functions, and the values $\frac72$ and $\frac{6999}{2000}$) compiles; the rest is not attempted.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours except: (i) for integer $p\ge2$ is known in the literature, and the failure of $\le_3$-consistency of $\ES_\alpha$ follows from the known characterisation of the concave distortion risk measures that are $\le_3$-consistent (they are the mixtures $\lambda\E+(1-\lambda)\rmprudesssup$). Non-integer $p$, the failure for $p<2$, expectiles and (iii): not found in the literature read.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:prud:ex}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex:\begin{theorem}[degree $n$]\label{rm:prud:deg}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $n\ge3$. Under (S), $\rho$ is $\le_n$-consistent if and only if at every simple $X$ some profile $\varphi$ with $\varphi(X)\in\partial\rho(X)$ has non-negative divided differences of all orders $2,\dots,n-1$ on $\rmprudsupp X$. Moreover $\rho_{p,c}$ with $0<c\le1$ is $\le_n$-consistent if and only if $p\ge n-1$.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/rm.tex-\noindent(Orders $0$ and $1$ are automatic: every profile $\varphi$ with $\varphi(X)\in\partial\rho(X)$ is non-negative and non-decreasing under (S); see the supplement. For $n=3$ the statement is Theorem~\ref{rm:prud:main}. The wording ``$(n-2)$-convex'' in the original formulation of the question must be read as ``divided differences of orders $2,\dots,n-1$ are non-negative''.)
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{the ``only if'' half and the ``if'' half were each checked by a referee line by line and, independently, by a reconstruction; both applied the same repair, which uses convexity of $\rho$.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours; not found in the literature read.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:prud:deg}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\smallskip\noindent\emph{Definitions for the next theorem.} Laws have bounded support; $L^{+t}$ is the law of $X+t$, $X\sim L$; $F\le_3G$ as above for laws. For bounded $V,W$ on $\Omega$: $V\sqsubseteq W$ iff $\E[W-V]\ge0$ and $\E[(V-c)_+(W-V)]\ge0$ for every $c\in\R$. A \emph{$\sqsubseteq$-step} $L\to L'$ means $L$ is simple and some $V\sim L$, $W\sim L'$ have $V\sqsubseteq W$. An \emph{increasing-convex-order step} $L\to L'$ means $\int\psi\,dL\le\int\psi\,dL'$ for every convex non-decreasing $\psi$. A \emph{chain} is a finite sequence of such steps in which every law has bounded support (recoupling between steps allowed). A pair is \emph{balanced} if the two laws have equal first and second moments.
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex:\begin{theorem}[reachability]\label{rm:prud:reach}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $F\le_3G$ be simple laws. For every $\delta>0$ there is a chain of $\sqsubseteq$-steps, all of whose laws are simple, from $F$ to $G^{+\delta}$. For a balanced pair with $F\ne G$ the shift cannot be removed: no finite chain of $\sqsubseteq$-steps and increasing-convex-order steps reaches $G$.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{two independent proofs, each checked by its own model referee; the second sentence refereed separately; not Lean-checked.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Partly known. For equal-mean distributions with $n$ equally weighted atoms, third-order dominance holds iff one is reached from the other by finitely many progressive transfers and mean- and variance-preserving three-point moves (along circle arcs), exactly and without shift: this is known in the literature. Ours: steps given by the straight one-coupling relation $\sqsubseteq$, unequal means, arbitrary weights, and the necessity of the shift for $\sqsubseteq$-chains.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:prud:reach}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-%---------------------------------------------------------------------
+/tmp/leanwork/APPROACH/claims/rm.tex-\subsection{Which dual PELVE curves exist}\label{rm:pelve}
+/tmp/leanwork/APPROACH/claims/rm.tex-\emph{Problem.} PELVE compares the confidence levels at which Value-at-Risk and Expected Shortfall give the same number. A question left open in the literature on PELVE asks: for which curves $\pi$ is there a model $X$ whose dual PELVE curve is $\pi$?
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\smallskip\noindent\emph{Definitions.} For a loss $X$ let $f(s)=\VaR_s(X)$ be its quantile at \emph{tail probability} $s\in(0,1]$, and $A(y)=\frac1y\int_0^yf(s)\,ds$ the Expected Shortfall at tail probability $y$. $\mathcal X$ is the class of losses $X$ for which $f$ is continuous, strictly decreasing and integrable. For $X\in\mathcal X$ the \emph{dual PELVE} $\pi_X(y)>1$ is defined by $A(y)=f\big(y/\pi_X(y)\big)$, $y\in(0,1]$. A \emph{candidate curve} is a continuous $\pi:(0,1]\to(1,\infty)$ such that $y\mapsto y/\pi(y)$ is strictly increasing (every $\pi_X$ has both properties).
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\begin{theorem}\label{rm:pelve:thm}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $\pi$ be a candidate curve. There is $X\in\mathcal X$ with $\pi_X=\pi$ on $(0,1]$ if and only if $\int_0^1\frac{dy}{y\,\pi(y)}=\infty$. In particular every bounded candidate curve is attainable, as is one with $\pi(y)\sim a\log(1/y)$ as $y\to0$ for any $a>0$; one growing like $(\log 1/y)^{1+\delta}$ or like $y^{-\delta}$, $\delta>0$, is not.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{one model referee, with independent forward and backward numerical checks.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{a formalisation was considered and not carried out: it needs existence for a delay equation, a Volterra comparison argument and quantile theory.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours: answers the open question within the class $\mathcal X$; laws with atoms or with flat pieces of the quantile function are not covered.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:pelve}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-%---------------------------------------------------------------------
+/tmp/leanwork/APPROACH/claims/rm.tex-\subsection{The critical Wasserstein radius for an exponential benchmark}\label{rm:wass}
+/tmp/leanwork/APPROACH/claims/rm.tex-\emph{Problem.} A robust model replaces a benchmark law by the worst law in a Wasserstein ball around it. For which radii does this worst-case model have the property that diversifying between two independent copies never lowers the probability of exceeding a threshold (weak uniform VaR superadditivity)?
+/tmp/leanwork/APPROACH/claims/rm.tex-
+--
+/tmp/leanwork/APPROACH/claims/rm.tex-In words: an increment in a coordinate that stays strictly inside $(0,1)$ is non-increasing in the base point, the base points being allowed to lie on different faces of the cube in the other coordinates. The vertices of the cube never enter.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{itemize}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex:\begin{theorem}\label{rm:pool:thm}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $g$ be an S-distortion function. The following are equivalent: (i) $\rho_g$ satisfies [S-PE]; (ii) $\rho_g$ satisfies [S-PM]; (iii) $\rho_g(L_1)\ge\rho_g(L^{(n)})$ for all admissible sequences and all $n$; (iv) $\rho_g(L^{(1)})\ge\rho_g(L^{(2)})$ for all admissible sequences; (v) $g$ satisfies (C$^*$).
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{the first three equivalences: two model referees (line by line; independent reconstruction); necessity and sufficiency of (C$^*$): two model referees each; the equivalence of all five forms: one model referee. No human check.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{the statement involves sequences that are conditionally i.i.d.\ under several measures and Choquet-type integrals; not formalised.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours: answers the open question (without continuity, [S-PE] and [S-PM] are equivalent, and (C$^*$) characterises them); not found in the literature read. Known in the literature: sufficiency of the class of componentwise concave and submodular $g$ (also without continuity), and the case $s=1$ of one scenario. The unrestricted version of (C$^*$) (all increments, boundary included) is the known notion of DR-submodularity (``diminishing returns'').}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:pool}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\begin{proposition}\label{rm:pool:cex}
+/tmp/leanwork/APPROACH/claims/rm.tex-For $s=2$, $g(x)=\max(\mathbf 1\{x_1>0\},x_2)$ is an S-distortion function, $\rho_g$ satisfies [S-PE] and [S-PM], and $g$ is not of the form $\tilde g+\varphi\circ\pi$ with $\tilde g$ continuous on $[0,1]^2$ and $\varphi:\{0,\ast,1\}^2\to\R$. So the conjectured characterisation of [S-PE] and [S-PM] by such forms is false.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{proposition}
+/tmp/leanwork/APPROACH/claims/rm.tex-\status{model-refereed}{exact; the [S-PE] part also follows from the known concave--submodular sufficiency result.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\lean{not attempted}{the non-representability is elementary real analysis but was not formalised; the pooling part rests on Theorem~\ref{rm:pool:thm}.}
+/tmp/leanwork/APPROACH/claims/rm.tex-\novelty{Ours (the counterexample).}
+/tmp/leanwork/APPROACH/claims/rm.tex-\seeproof{rmP:pool}
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-%---------------------------------------------------------------------
+/tmp/leanwork/APPROACH/claims/rm.tex-\subsection{Maxima of submodular risk measures}\label{rm:submod}
+/tmp/leanwork/APPROACH/claims/rm.tex-\emph{Problem.} On an atomless probability space, is the maximum of two law-invariant, convex, submodular risk measures submodular only when one of them dominates the other?
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\smallskip\noindent\emph{Definitions.} A \emph{risk measure} here is a functional $f:L^\infty\to\R$ that is monotone ($X\le Y\Rightarrow f(X)\le f(Y)$) and cash-additive ($f(X+m)=f(X)+m$). It is \emph{submodular} if $f(X\vee Y)+f(X\wedge Y)\le f(X)+f(Y)$ for all $X,Y\in L^\infty$, where $\vee,\wedge$ are the pointwise maximum and minimum. $f$ is \emph{Gateaux differentiable} at $Z$ with gradient $q\in L^1$ if $\lim_{t\to0}(f(Z+tH)-f(Z))/t=\E[qH]$ for all $H\in L^\infty$. ``$f_1$ dominates $f_2$'' means $f_1\ge f_2$ on all of $L^\infty$.
+/tmp/leanwork/APPROACH/claims/rm.tex-
+/tmp/leanwork/APPROACH/claims/rm.tex-\begin{theorem}\label{rm:submod:thm}
+/tmp/leanwork/APPROACH/claims/rm.tex-Let $\rho(X)=\log\E e^X$, let $\phi(u)=(1-u^2)^3$ for $|u|\le1$ and $\phi(u)=0$ elsewhere, $\sigma(y)=\phi(2(y+1))$, $S(X)=\E\,\sigma\big(X-\rho(X)\big)$, $\kappa_1(s)=\phi(s/0.2)$, $\kappa_2(s)=\phi\big((s-0.5)/0.2\big)$ and $f_k=\rho+10^{-5}\,\kappa_k(S)$, $k=1,2$. Then $f_1,f_2$ are law-invariant, convex, submodular risk measures, neither dominates the other, and $\max(f_1,f_2)$ is submodular.
+/tmp/leanwork/APPROACH/claims/rm.tex-Conversely, there is the following necessary condition, for any two risk measures $f_1,f_2$: if $\max(f_1,f_2)$ is submodular, then at every point where $f_1=f_2$ and both are Gateaux differentiable the gradients coincide.
+/tmp/leanwork/APPROACH/claims/rm.tex-\end{theorem}
+--
+/tmp/leanwork/APPROACH/claims/dep.tex-the supremum being over all joint laws (all dependence structures) with the given margins on an atomless probability space; the \emph{mixability deficit} is $\Delta_n=n\mu-W_n\ge0$. Put $b_n=n\,\E(X-n\mu)_+$, $K_\infty=\limsup_{x\to\infty}x^2\bar G(x)$ and $K=\sup_{x>0}x^2\bar G(x)$.
+/tmp/leanwork/APPROACH/claims/dep.tex-\emph{Link with $\VaR$ and $\ES$.} If $G$ is the law of $Q(p+(1-p)U)-Q(p)$, where $Q$ is the quantile function of a loss law $F$, $p\in(0,1)$ and $U$ is uniform on $(0,1)$, then $n\ES_p(F)-\sup\VaR_p(X_1+\dots+X_n)\ge\Delta_n$, the supremum being over all $X_i\sim F$; equality holds when $Q$ is continuous on $[p,1)$.
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex:\begin{theorem}\label{dep:mix:weak}
+/tmp/leanwork/APPROACH/claims/dep.tex-(a) For every $G$ with finite mean, $\Delta_n\ge b_n$ for every $n\ge2$, and $K_\infty/(4\mu)\le\limsup_nb_n\le K_\infty/\mu$.
+/tmp/leanwork/APPROACH/claims/dep.tex-(b) For every non-degenerate $G$ with finite mean: $\sup_n\Delta_n<\infty$ if and only if $K_\infty<\infty$.
+/tmp/leanwork/APPROACH/claims/dep.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/dep.tex-\status{model-refereed}{each main step was checked by a model referee or a local model reviewer; deterministic steps are Lean-checked.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\lean{PARTIAL}{the pointwise inequalities behind the lower bound in (a), and a lattice floor chain, compile; the coupling constructions and the limsup bounds are not formalised.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\novelty{Ours. Earlier published bounds on this quantity are of order $o(n^{1/k})$ under moment conditions; the boundary statement (b) was not found in the literature read.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\seeproof{depP:mix}
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex-\begin{theorem}[non-increasing density]\label{dep:mix:decr}
+/tmp/leanwork/APPROACH/claims/dep.tex-Let $G$ have a non-increasing density and essential infimum $0$. (i) If the support is unbounded, $\Delta_n/b_n\to1$. (ii) If $K_\infty<\infty$, then $\Delta_n=b_n+o(1)$, so $\limsup_n\Delta_n\le K_\infty/\mu$, and the constant $1$ in front of $K_\infty/\mu$ cannot be improved. (iii) If $\bar G$ is regularly varying with index $-\beta$, with $\beta>2$, or $\beta=2$ and $K_\infty<\infty$, then $\Delta_n\sim(n\mu)^2\bar G(n\mu)/((\beta-1)\mu)$.
+/tmp/leanwork/APPROACH/claims/dep.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/dep.tex-\status{model-refereed}{line-by-line model referee with independent numerics up to $n=10^7$; the proof uses, on trust, a published existence theorem for couplings with constant sum of laws with non-increasing density (stated at the start of the proof).}
+/tmp/leanwork/APPROACH/claims/dep.tex-\lean{PARTIAL}{the dual pointwise bound and the closed forms for a Lomax tail with index $2$ compile; the rest is not formalised.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\novelty{Ours; not found in the literature read. (iii) corrects the order $(n\mu)^2\bar G(n\mu)$ that was expected, by the factor $1/((\beta-1)\mu)$.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\seeproof{depP:mix}
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex-\begin{theorem}\label{dep:mix:S}
+/tmp/leanwork/APPROACH/claims/dep.tex-Let $G$ have essential infimum $0$, $\mu\in(0,\infty)$ and $K<\infty$, and assume either that the atoms of $G$ are not contained in one arithmetic progression $a+h\mathbb Z$, or that $G$ has a non-zero absolutely continuous part. Then $\Delta_n=b_n+o(1)$.
+/tmp/leanwork/APPROACH/claims/dep.tex-\end{theorem}
+/tmp/leanwork/APPROACH/claims/dep.tex-\status{model-refereed}{the thresholds in the proof are explicit but very large, and no rate of convergence is obtained.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\lean{PARTIAL}{the arithmetic lemmas (a small-combinations group lemma and a rotation lemma) compile; the coupling constructions are not formalised.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\novelty{Ours; not found in the literature read.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\seeproof{depP:mix}
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex-\begin{proposition}[limits of the statements]\label{dep:mix:lim}
+--
+/tmp/leanwork/APPROACH/claims/dep.tex-\novelty{Ours: the sharp range and its ergodic form. Known in the literature: the range enlarged by a factor $1+\varepsilon$, also with ergodic maps.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\seeproof{depP:point}
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex:\begin{proposition}\label{dep:point:lp}
+/tmp/leanwork/APPROACH/claims/dep.tex-Let $p\ge1$. Every mean-zero $f\in L^p$ admits a pair $g\depeqd g'$ with $g-g'\depeqd f$ and $g\in L^q$ if and only if $q\le p-1$; for $q>p-1$ there is $f$, bounded below, for which no such pair exists on any space.
+/tmp/leanwork/APPROACH/claims/dep.tex-\end{proposition}
+/tmp/leanwork/APPROACH/claims/dep.tex-\status{model-refereed}{three model referees for the failure part.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\lean{not attempted}{}
+/tmp/leanwork/APPROACH/claims/dep.tex-\novelty{Partly known in the literature: $g\in L^{p-1}$ and sharpness for ergodic maps, and the in-law version with loss of one moment. Ours: sharpness over arbitrary pairs.}
+/tmp/leanwork/APPROACH/claims/dep.tex-\seeproof{depP:point}
+/tmp/leanwork/APPROACH/claims/dep.tex-
+/tmp/leanwork/APPROACH/claims/dep.tex-%=====================================================================
+/tmp/leanwork/APPROACH/claims/dep.tex-\subsection{Re-derived known results}\label{dep:known}
+/tmp/leanwork/APPROACH/claims/dep.tex-\begin{itemize}
+/tmp/leanwork/APPROACH/claims/dep.tex-\item Gaussian copula, Pareto(1) margins: when all correlations between distinct classes of coordinates (coordinates being merged when perfectly correlated) are non-positive, the weak form of (W) with $\ge$ holds; this follows from a published result on negatively dependent normal vectors, and was re-checked only as far as its hypotheses.
+/tmp/leanwork/APPROACH/claims/dep.tex-\item Decomposition $f=g-g\circ T$ with range enlarged by the factor $1+\varepsilon$ (ergodic $T$ included), and $g\in L^{p-1}$ for $f\in L^p$ with sharpness for ergodic maps: known in the literature.
+/tmp/leanwork/APPROACH/claims/dep.tex-\item Two Pareto risks with tail index $\gamma\le1$: diversification is worse at every level (known).
+/tmp/leanwork/APPROACH/claims/dep.tex-\end{itemize}
+
+exec
+/bin/bash -lc 'tail -8 ../../wave5/B/progress.txt; cat ../../leanrun-sb.sh; head -45 ../../wave5/B/dep_mix_lim_atomless.lean; cat ../../codex2/B/dep_mix_weak.lean' in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+# wave 5, group B (Claude helper, 11 Dec 2026). Newest line per label wins. Lines marked (checked) were compiled by me via leanrun.sh with LEAN_PATH=wave5/B/lib.
+INFRA | AtomlessUniform.lean (lib) | AtomlessUniform.exists_uniform, exists_uniform_Ico, realise_atomless, atomless_iff_uniform | (checked) NEW: every atomless probability space (EqAtomless.Atomless: positive sets have subsets of strictly smaller positive mass) carries U with law Lebesgue on (0,1) (and on [0,1)); hence every law on a standard Borel space is realised on every atomless space. Closes the gap "atomless => uniform exists is not Lean-proved" noted in codex2/A (eq:ups:R3).
+INFRA | AtomlessFinite.lean (lib) | AtomlessFinite.exists_label, integral_label, measureReal_label | (checked) NEW: finitely supported laws realised by a measurable label Z : Omega -> Fin (n+1) with P(Z=m)=q m on any atomless space; E F(Z) = sum F m q m.
+dep:cxmin:strong | PARTIAL ((i) FULL on every atomless space) | dep_cxmin_strong_atomless.lean (+dep_cxmin_strong.lean copied unchanged, AtomlessFinite, EqAtomless) | DepStrongAtomless.coupling_admissible, coupling_lower, witnesses, no_cx_minimum, exact_gap_atomless | (checked) NEW: part (i) with couplings = measurable X_1,X_2,X_3 on an atomless probability space with law D (map = (1/6) sum of Diracs): every coupling has E(S-28)_+ + E(S-30)_+ >= 1 and E(S-t)_+ >= m(t) (any probability space); couplings with values 3/4 and 0 and m(t)-attaining couplings realised on every atomless space; no cx-minimum (convex phi, Bochner integrals); exact gap sup_t regret = 1/8 as min over couplings (attained by the mixture). Part (ii) still CONDITIONAL on the cost transfer (needs the W1/quantile coupling with a given variable).
+#!/bin/bash
+# sandbox-friendly Lean run: Lean's own 7 GB memory limit (-M), one thread, 20 min limit
+cd /tmp/leanproj || exit 2
+exec nice timeout 1200 lake env lean -j 1 -M 7000 "$@"
+/-
+dep:mix:lim, part (i), on every atomless probability space (wave 5, group B, 11 Dec 2026).
+
+Claim (dep.tex): "(i) For G = Bernoulli(p), Delta_n = np - floor(np); ..." with
+W_n = sup{ essinf(X_1+...+X_n) : X_i ~ G } over all joint laws on an atomless probability space and
+Delta_n = n mu - W_n, mu = p.
+
+Lean: `BernoulliMarginal μ p X` (from dep_mix_lim.lean, copied unchanged): X measurable, a.s. in {0,1},
+P(X=1) = p. W_n is the greatest t for which some coupling has X_1+...+X_n >= t a.s. (the supremum of the
+essential infima; each essential infimum is itself an a.s. lower bound). `dep_bernoulli_W_atomless`:
+on EVERY atomless probability space (EqAtomless.Atomless) this greatest value is floor(np), so
+Delta_n = np - floor(np). The coupling is the floor (phase) coupling of dep_mix_lim.lean composed with
+a uniform variable (AtomlessUniform.exists_uniform_Ico); the upper bound holds on any probability space.
+Difference from the document: none for part (i). Part (ii) is not covered.
+-/
+import dep_mix_lim
+import AtomlessUniform
+
+open MeasureTheory Set
+
+theorem dep_bernoulli_W_atomless {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+    [IsProbabilityMeasure μ] (ha : EqAtomless.Atomless μ) (n : ℕ) {p : ℝ}
+    (hp : 0 ≤ p) (hp' : p ≤ 1) :
+    IsGreatest {t : ℝ | ∃ X : ℕ → Ω → ℝ,
+      (∀ i, BernoulliMarginal μ p (X i)) ∧
+      ∀ᵐ ω ∂μ, t ≤ ∑ i ∈ Finset.range n, X i ω}
+      (↑⌊(n : ℝ)*p⌋ : ℝ) := by
+  obtain ⟨W, hW, hmap⟩ := AtomlessUniform.exists_uniform_Ico ha
+  have hmap' : μ.map W = bernoulliPhase := hmap
+  obtain ⟨hm, hl⟩ := dep_bernoulli_phase_coupling n hp hp'
+  refine ⟨⟨fun i ω => bernoulliFloor p i (W ω), fun i => ⟨(hm i).1.comp hW, ?_, ?_⟩, ?_⟩, ?_⟩
+  · apply ae_of_ae_map hW.aemeasurable
+    rw [hmap']; exact (hm i).2.1
+  · have hA : MeasurableSet {u | bernoulliFloor p i u = 1} :=
+      measurableSet_eq_fun (hm i).1 measurable_const
+    have := (hm i).2.2
+    rw [← hmap', measureReal_def, Measure.map_apply hW hA] at this
+    exact this
+  · apply ae_of_ae_map (p := fun u => (↑⌊(n : ℝ) * p⌋ : ℝ) ≤
+      ∑ i ∈ Finset.range n, bernoulliFloor p i u) hW.aemeasurable
+    rw [hmap']; exact hl
+  · rintro t ⟨X, hX, ht⟩
+    exact dep_bernoulli_coupling_optimal μ n X hX ht
+
+theorem dep_bernoulli_deficit_atomless {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+/-
+dep:mix:weak. The mixability deficit bounds the total expected excess at
+n times the marginal mean. The claim also gives limsup bounds and a
+boundedness equivalence.
+
+The almost-sure lower bound c represents any coupling's lower bound on
+the sum. The integral of max (X i - m) 0 is its stop-loss expectation
+at m = n μ. The theorem proves the expectation inequality before
+taking the supremum over couplings and then passes to that supremum
+for a family of couplings on a common probability space. It omits the limsup and
+boundedness claims.
+-/
+import Mathlib
+
+open MeasureTheory Filter
+open scoped BigOperators
+
+theorem dep_mix_pointwise {n : ℕ} (x : Fin n → ℝ) (c m : ℝ)
+    (hx : ∀ i, 0 ≤ x i) (hm : 0 ≤ m) (hcm : c ≤ m) (hc : c ≤ ∑ i, x i) :
+    c + ∑ i, max (x i - m) 0 ≤ ∑ i, x i := by
+  classical
+  by_cases h : ∀ i, x i ≤ m
+  · have he : ∑ i, max (x i - m) 0 = 0 := by
+      exact Finset.sum_eq_zero fun i _ => max_eq_right (sub_nonpos.mpr (h i))
+    simpa [he] using hc
+  · push Not at h
+    obtain ⟨j, hj⟩ := h
+    have he : ∀ i, max (x i - m) 0 ≤ x i :=
+      fun i => max_le (sub_le_self _ hm) (hx i)
+    rw [← Finset.sum_erase_add _ _ (Finset.mem_univ j),
+      ← Finset.sum_erase_add _ _ (Finset.mem_univ j), max_eq_left (sub_nonneg.mpr hj.le)]
+    have hh := Finset.sum_le_sum (s := Finset.univ.erase j) (fun i _ => he i)
+    linarith
+
+theorem dep_mix_expectation {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    [IsProbabilityMeasure P] {n : ℕ} (X : Fin n → Ω → ℝ) (c μ b : ℝ)
+    (hX : ∀ i, Integrable (X i) P)
+    (hB : ∀ i, Integrable (fun ω => max (X i ω - n * μ) 0) P)
+    (hmean : ∀ i, ∫ ω, X i ω ∂P = μ)
+    (hstop : ∀ i, ∫ ω, max (X i ω - n * μ) 0 ∂P = b)
+    (hnonneg : ∀ᵐ ω ∂P, ∀ i, 0 ≤ X i ω)
+    (hc : ∀ᵐ ω ∂P, c ≤ ∑ i, X i ω)
+    (hμ : 0 ≤ μ) (hcm : c ≤ n * μ) :
+    n * b ≤ n * μ - c := by
+  have h := integral_mono_ae (integrable_const c |>.add (integrable_finsetSum _ (fun i _ => hB i)))
+    (integrable_finsetSum _ (fun i _ => hX i))
+    (show (fun ω => c + ∑ i, max (X i ω - n * μ) 0) ≤ᵐ[P] (fun ω => ∑ i, X i ω) from
+      (hnonneg.and hc).mono (fun ω hw => dep_mix_pointwise (fun i => X i ω) c (n * μ) hw.1 (mul_nonneg (Nat.cast_nonneg _) hμ) hcm hw.2))
+  change (∫ ω, c + ∑ i, max (X i ω - n * μ) 0 ∂P) ≤ (∫ ω, ∑ i, X i ω ∂P) at h
+  rw [integral_add (integrable_const c) (integrable_finsetSum _ (fun i _ => hB i)),
+    integral_finsetSum _ (fun i _ => hB i), integral_finsetSum _ (fun i _ => hX i)] at h
+  simp [hmean, hstop] at h
+  linarith
+
+theorem dep_mix_supremum {Ω I : Type*} [MeasurableSpace Ω] [Nonempty I]
+    (P : Measure Ω) [IsProbabilityMeasure P] {n : ℕ} (X : I → Fin n → Ω → ℝ)
+    (μ b : ℝ) (hμ : 0 ≤ μ)
+    (hX : ∀ j i, Integrable (X j i) P)
+    (hB : ∀ j i, Integrable (fun ω => max (X j i ω - n * μ) 0) P)
+    (hmean : ∀ j i, ∫ ω, X j i ω ∂P = μ)
+    (hstop : ∀ j i, ∫ ω, max (X j i ω - n * μ) 0 ∂P = b)
+    (hnonneg : ∀ j, ∀ᵐ ω ∂P, ∀ i, 0 ≤ X j i ω) :
+    n * b ≤ n * μ - sSup {c : ℝ | ∃ j, ∀ᵐ ω ∂P, c ≤ ∑ i, X j i ω} := by
+  have hn : Set.Nonempty {c : ℝ | ∃ j, ∀ᵐ ω ∂P, c ≤ ∑ i, X j i ω} := by
+    obtain ⟨j⟩ := ‹Nonempty I›
+    exact ⟨0, j, (hnonneg j).mono (fun ω h => Finset.sum_nonneg (fun i _ => h i))⟩
+  have hw : sSup {c : ℝ | ∃ j, ∀ᵐ ω ∂P, c ≤ ∑ i, X j i ω} ≤ n * μ - n * b := by
+    apply csSup_le hn
+    rintro c ⟨j, hc⟩
+    have hc' := integral_mono_ae (integrable_const c)
+      (integrable_finsetSum _ (fun i _ => hX j i)) hc
+    rw [integral_finsetSum _ (fun i _ => hX j i)] at hc'
+    have hcm : c ≤ n * μ := by simpa [hmean] using hc'
+    have he := dep_mix_expectation P (X j) c μ b (hX j) (hB j)
+      (hmean j) (hstop j) (hnonneg j) hc hμ hcm
+    linarith
+  linarith
+
+#print axioms dep_mix_pointwise
+#print axioms dep_mix_expectation
+#print axioms dep_mix_supremum
+
+open Set
+
+/-- Stop-loss is the integral of the survival curve over the upper ray.
+This verifies the two elementary integral bounds used in the limsup proof. -/
+theorem dep_mix_tail_sandwich (F : ℝ → ℝ) {y K : ℝ} (hy : 0 < y)
+    (hF : Antitone F) (hn : ∀ x, 0 ≤ F x) (hi : IntegrableOn F (Ioi y))
+    (hK : ∀ x ∈ Ioi y, x^2 * F x ≤ K) :
+    y * F (2*y) ≤ (∫ x in Ioi y, F x) ∧ (∫ x in Ioi y, F x) ≤ K/y := by
+  have hsub : Ioc y (2*y) ⊆ Ioi y := Ioc_subset_Ioi_self
+  constructor
+  · calc
+      _ = ∫ x in Ioc y (2*y), F (2*y) := by
+        rw [setIntegral_const, Real.volume_real_Ioc_of_le (by linarith), smul_eq_mul]
+        ring
+      _ ≤ ∫ x in Ioc y (2*y), F x := by
+        apply setIntegral_mono_on (integrableOn_const (by simp [Real.volume_Ioc]))
+          (hi.mono_set hsub) measurableSet_Ioc
+        exact fun x hx => hF hx.2
+      _ ≤ _ := setIntegral_mono_set hi (ae_of_all _ hn) (Filter.Eventually.of_forall hsub)
+  · let f := fun x : ℝ => K * x ^ (-2 : ℝ)
+    have hf : IntegrableOn f (Ioi y) :=
+      (integrableOn_Ioi_rpow_of_lt (by norm_num : (-2 : ℝ) < -1) hy).const_mul K
+    calc
+      _ ≤ ∫ x in Ioi y, f x := by
+        apply setIntegral_mono_on hi hf measurableSet_Ioi
+        intro x hx
+        have hx0 : 0 < x := hy.trans hx
+        dsimp [f]
+        rw [Real.rpow_neg hx0.le, Real.rpow_two, ← div_eq_mul_inv]
+        exact (le_div_iff₀ (sq_pos_of_pos hx0)).mpr (by simpa [mul_comm] using hK x hx)
+      _ = K/y := by
+        rw [show (fun x => f x) = fun x => K * x ^ (-2 : ℝ) from rfl, integral_const_mul,
+          integral_Ioi_rpow_of_lt (by norm_num : (-2 : ℝ) < -1) hy]
+        norm_num [Real.rpow_neg_one, div_eq_mul_inv]
+
+#print axioms dep_mix_tail_sandwich
+
+exec
+/bin/bash -lc 'mkdir -p lib wip
+cp ../../wave5/B/{EqAtomless,EqUniformLaw,AtomlessUniform,AtomlessFinite,dep_cxmin_strong,dep_mix_lim}.lean .
+cp ../../wave5/B/{dep_cxmin_strong_atomless,dep_mix_lim_atomless}.lean .
+for m in EqAtomless EqUniformLaw AtomlessUniform AtomlessFinite dep_cxmin_strong dep_mix_lim; do
+ LEAN_PATH="$PWD/lib" ../../leanrun-sb.sh --root="$PWD" -o "$PWD/lib/$m.olean" "$PWD/$m.lean" > "wip/$m.log" 2>&1 || exit
+done
+for m in dep_cxmin_strong_atomless dep_mix_lim_atomless; do
+ LEAN_PATH="$PWD/lib" ../../leanrun-sb.sh "$PWD/$m.lean" > "wip/$m.log" 2>&1 || exit
+done' in /tmp/leanwork/PROOF/LEAN2/codex3/B
+exec
+/bin/bash -lc "grep -nE 'integral.*(measure|Ioi)|layercake' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Layercake.lean; grep -A9 'label{dep:mix:lim}' /tmp/leanwork/APPROACH/claims/dep.tex; grep -A120 'label{rmP:prud:reach}' /tmp/leanwork/APPROACH/proofs/rm.tex | head -65; ls wip" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+19:`∫ G ∘ f`, can be written as the integral over the positive real line of the "tail measures" of `f`
+39:  The general layer cake formulas with Lebesgue integrals, written in terms of measures of
+128:  rw [← lintegral_indicator measurableSet_Ioi, lintegral_lintegral_swap]
+240:          lintegral_mono_set Ioc_subset_Ioi_self
+263:  integral). The restricted measure `ν` is sigma-finite, as `μ` gives finite measure to
+373:    rw [I, lintegral_union measurableSet_Ioi J, lintegral_union measurableSet_Ioi J, B1, B2]
+385:the integral over the positive real line of the "tail measures" `μ {ω | f(ω) ≥ t}` of `f`
+469:the integral over the positive real line of the "tail measures" `μ {ω | f(ω) > t}` of `f`
+526:  · have aux := @integral_eq_lintegral_of_nonneg_ae _ _ ((volume : Measure ℝ).restrict (Set.Ioi 0))
+\begin{proposition}[limits of the statements]\label{dep:mix:lim}
+(i) For $G=$ Bernoulli$(p)$, $\Delta_n=np-\lfloor np\rfloor$; so ``$\Delta_n\to0$ iff $x^2\bar G(x)\to0$'' fails for lattice laws. (ii) There is $G$ with a bounded density, essential infimum $0$ and $K_\infty=\infty$ such that $\Delta_n/b_n\to\infty$ along a subsequence.
+\end{proposition}
+\status{model-refereed}{explicit constructions with proofs.}
+\lean{PARTIAL}{the telescoping kernel of the upper bound for Bernoulli laws and the lattice floor chain compile; existence of the couplings and part (ii) are not formalised.}
+\novelty{Ours.}
+\seeproof{depP:mix}
+
+%=====================================================================
+\subsection{Convex-order-smallest sums with identical margins}\label{dep:cxmin}
+\subsubsection{Proof of Theorem~\ref{rm:prud:reach}}\label{rmP:prud:reach}
+
+Throughout, $\pi_Z(c)=\E(Z-c)_+^2$ for a bounded $Z$.
+
+\begin{slemma}[finite test for $\sqsubseteq$]\label{rmP:prud:step}
+Let $V$ be simple with values $v_1<\dots<v_k$ and $H$ bounded. Then $V\sqsubseteq V+H$ iff $\E H\ge0$ and $\E[(V-v_i)_+H]\ge0$, $i=1,\dots,k$.
+\end{slemma}
+\begin{proof}
+$m(c)=\E[(V-c)_+H]$ is continuous and affine between consecutive values of $V$, vanishes on $[v_k,\infty)$, and for $c\le v_1$ equals $\E[VH]-c\E H$, non-increasing in $c$ when $\E H\ge0$.
+\end{proof}
+
+\begin{slemma}[strict margin]\label{rmP:prud:margin}
+Let $X,Y$ be simple with $\pi_X\le\pi_Y$ and $\delta>0$; put $T=Y+\delta$, $\bar t=\max T$, $\bar x=\max X$, $D=\pi_T-\pi_X$. Then $\bar x\le\bar t-\delta$, $D>0$ on $(-\infty,\bar t)$ and $m_D:=\frac12\min_{c\le\bar x}D(c)>0$.
+\end{slemma}
+\begin{proof}
+If $\bar x>\max Y$, then for $c\in(\max Y,\bar x)$, $\pi_X(c)>0=\pi_Y(c)$; so $\bar x\le\max Y=\bar t-\delta$. $\pi_Y$ is strictly decreasing on $(-\infty,\max Y]$ ($\pi_Y'(c)=-2\E(Y-c)_+<0$). For $c<\max Y$: $\pi_T(c)=\pi_Y(c-\delta)>\pi_Y(c)\ge\pi_X(c)$; for $\max Y\le c<\bar t$: $\pi_T(c)=\pi_Y(c-\delta)>0=\pi_Y(c)\ge\pi_X(c)$. For $c$ below all atoms $D(c)=(\E T^2-\E X^2)-2c(\E T-\E X)$ and $\E T-\E X\ge\delta$ (since $\E X\le\E Y$ from $\pi_X\le\pi_Y$ as for Lemma~\ref{rmP:prud:gen}, evaluating at $c\to-\infty$ and using $\pi_Z(c)=\mathrm{Var}Z+(\E Z-c)^2$ for $c$ below the support), so $D(c)\to+\infty$ as $c\to-\infty$; $D$ is continuous, hence $\min_{c\le\bar x}D>0$.
+\end{proof}
+
+\paragraph{The construction.} Let $F\le_3G$ be simple, $F=\mathrm{law}(X)$, $G=\mathrm{law}(Y)$ with $X,Y$ simple on $\Omega$ (so $\pi_X\le\pi_Y$ by Lemma~\ref{rmP:prud:gen}) and let $\delta>0$. We construct a chain from $F$ to $G^{+\delta}$ by running the following with $\delta/2$. Put $T=Y+\delta/2$ and, with the notation of Lemma~\ref{rmP:prud:margin} (for $\delta/2$), $q=\Prob(T=\bar t)$, $t'=$ the second largest value of $T$ ($-\infty$ if $T$ is constant), $m_D$ as there. Let $g_0=\min(\rmprudsupp X\cup\rmprudsupp T)-1$, $g_K=\bar t$, $L=g_K-g_0$, and let $\mathcal G=\{g_0<g_1<\dots<g_K\}\supseteq\rmprudsupp X\cup\rmprudsupp T$ have all spacings $h_j=g_{j+1}-g_j\le h$. Fix
+\begin{equation}\label{rmP:prud:params}
+\varepsilon\le\min(m_D/L^2,q/2),\qquad h\le m_D/L,\qquad h(4/q+2)\le\min(\bar t-\bar x,\ \bar t-t').
+\end{equation}
+(these exist because $\bar t-\bar x\ge\delta/2>0$ and $\bar t-t'>0$).
+
+\emph{Layer.} Let $\Lambda$ be the uniform law on $\mathcal G$, of mean $m_{\mathcal G}\in(g_0,g_K)$. For each value $x_i$ of $X$ put $\lambda_i=(x_i-m_{\mathcal G})/(g_K-m_{\mathcal G})$, $g^\ast=g_K$ if $x_i\ge m_{\mathcal G}$, and $\lambda_i=(m_{\mathcal G}-x_i)/(m_{\mathcal G}-g_0)$, $g^\ast=g_0$ otherwise; since $g_0<x_i\le\bar x<g_K$, $\lambda_i\in[0,1)$ and $\nu_i=(1-\lambda_i)\Lambda+\lambda_i\delta_{g^\ast}$ has mean $x_i$ and charges every grid point. On each atom $\{X=x_i\}$ take $U_i$ uniform (F1); let $E=\{U_i\le\varepsilon\}$ there, $W=F_{\nu_i}^{-1}(U_i/\varepsilon)-x_i$ on $E\cap\{X=x_i\}$ and $W=0$ off $E$. Then $\Prob(E)=\varepsilon$, $\E[W\mid X,E]=0$, $X+W\mathbf 1_E\in\mathcal G$ a.s., $|W|\le L$. Let $A$ be the law of $X+\mathbf 1_EW$; $\alpha:=\min_{g\in\mathcal G}A(\{g\})\ge\varepsilon\min_i(1-\lambda_i)/|\mathcal G|>0$.
+
+\begin{slemma}[layer step]\label{rmP:prud:layer}
+$X\sqsubseteq X+\mathbf 1_EW$; so $F\to A$ is a $\sqsubseteq$-step. Moreover $\pi_A-\pi_X\le\varepsilon L^2$ on $\R$, $\pi_A(c)\le\varepsilon(\bar t-c)^2$ on $[\bar x,\bar t]$, and $A((g,\infty))\le\varepsilon$ for $g\ge\bar x$.
+\end{slemma}
+\begin{proof}
+Let $H=\mathbf 1_EW$; $\E[H]=0$ and $\E[(X-c)_+H]=\E[(X-c)_+\E[H\mid X]]=0$ since $\E[W\mid X,E]=0$. For $f=(\cdot-c)_+^2$, $f'$ is $2$-Lipschitz, so $f(x+w)\le f(x)+f'(x)w+w^2$; taking expectations, $\E f(X+H)\le\E f(X)+0+\E H^2\le\pi_X(c)+\varepsilon L^2$. For $c\ge\bar x$, $f(X)=0$ and $X+H\le\bar t$, so $\pi_A(c)\le\Prob(E)(\bar t-c)^2$. The third claim holds since $X\le\bar x$ and only on $E$ can $X+H$ exceed $\bar x$.
+\end{proof}
+
+\emph{Mixture and upwind function.} For $s\in[0,1)$ let $\mu_s=(1-s)A+s\,\mathrm{law}(T)$, a law on $\mathcal G$ with $\mu_s(\{g\})\ge(1-s)\alpha$. With $F_A,F_T$ the distribution functions put $\phi_j=F_A(g_j)-F_T(g_j)$ and
+$Q(c)=\sum_{j=0}^{K-1}h_j\big[\phi_j^+(g_j-c)_+-\phi_j^-(g_{j+1}-c)_+\big]$.
+
+\begin{slemma}[upwind lemma]\label{rmP:prud:upwind}
+Let $0<\Delta s\le(1-s)\alpha$, $s'=s+\Delta s$, $V=F_{\mu_s}^{-1}(U)$, $V'=F_{\mu_{s'}}^{-1}(U)$, $H=V'-V$. Then: every point moves at most to an adjacent grid point; mass $\Delta s\,\phi_j^+$ moves from $g_j$ to $g_{j+1}$, mass $\Delta s\,\phi_j^-$ from $g_{j+1}$ to $g_j$, and nothing else; $\E[(V-c)_+H]=\Delta s\,Q(c)$ for all $c$; $\E H=\Delta s(\E T-\E A)>0$. Hence $V\sqsubseteq V'$ iff $Q\ge0$ on $\R$.
+\end{slemma}
+\begin{proof}
+Write $F=F_{\mu_s}$, $F'=F_{\mu_{s'}}$; $F-F'=\Delta s(F_A-F_T)$, so $|F-F'|\le\Delta s$. $V=g_j$ iff $U\in(F(g_{j-1}),F(g_j)]$ and $V'=g_k$ iff $U\in(F'(g_{k-1}),F'(g_k)]$. If $k\ge j+2$, then $F'(g_{k-1})\ge F(g_{j+1})-\Delta s\ge F(g_j)+(1-s)\alpha-\Delta s\ge F(g_j)$, so the intervals are disjoint; $k\le j-2$ is symmetric. Upward move $g_j\to g_{j+1}$: $F'(g_{j+1})\ge F(g_j)$ and $F'(g_j)\ge F(g_j)-\Delta s\ge F(g_{j-1})$, so the intersection of the intervals is $(F'(g_j),F(g_j)]$, of length $(F(g_j)-F'(g_j))^+=\Delta s\,\phi_j^+$; the downward move is symmetric. On the upward set $H=h_j$, on the downward set $H=-h_j$, elsewhere $H=0$; summing gives $\E[(V-c)_+H]$. Finally $\sum_jh_j\phi_j=\int(F_A-F_T)=\E T-\E A=\E T-\E X\ge\delta/2$ ($\E A=\E X$ as $\E H=0$ in Lemma~\ref{rmP:prud:layer}). The last assertion is Lemma~\ref{rmP:prud:step} (checking all $c$; $Q$ does not depend on $s$).
+\end{proof}
+
+\begin{slemma}[remainder estimate]\label{rmP:prud:Qbound}
+With $D_{AT}=\pi_T-\pi_A$: $0\le D_{AT}(c)-2Q(c)\le\sum_{j:\,g_{j+1}>c}h_j^2|\phi_j|$ for all $c$.
+\end{slemma}
+\begin{proof}
+Put $e_j(c)=(g_{j+1}-c)_+^2-(g_j-c)_+^2$. Summation by parts gives $\pi_L(c)=(g_0-c)_+^2+\sum_je_j(c)(1-F_L(g_j))$ for any law $L$ on $\mathcal G$, so $D_{AT}=\sum_j\phi_je_j$. A direct check for $c\le g_j$, $c\in[g_j,g_{j+1}]$, $c\ge g_{j+1}$ gives $0\le e_j-2h_j(g_j-c)_+\le h_j^2\mathbf 1\{g_{j+1}>c\}$ and $0\le2h_j(g_{j+1}-c)_+-e_j\le h_j^2\mathbf 1\{g_{j+1}>c\}$ (in the middle case the second difference is $y(2h_j-y)\le h_j^2$, $y=g_{j+1}-c$). Subtract $2Q=\sum_j[\phi_j^+2h_j(g_j-c)_+-\phi_j^-2h_j(g_{j+1}-c)_+]$ from $D_{AT}=\sum_j(\phi_j^+-\phi_j^-)e_j$ term by term.
+\end{proof}
+
+\begin{slemma}[$Q\ge0$]\label{rmP:prud:Q}
+Under \eqref{rmP:prud:params}, $Q\ge0$ on $\R$.
+\end{slemma}
+\begin{proof}
+Lower bounds for $D_{AT}=D-(\pi_A-\pi_X)$: on $(-\infty,\bar x]$, $D_{AT}\ge2m_D-\varepsilon L^2\ge m_D$ (Lemmas~\ref{rmP:prud:margin}, \ref{rmP:prud:layer}); on $[\bar x,\bar t]$, $\pi_X=0$ and $\pi_T(c)\ge q(\bar t-c)^2$, so $D_{AT}(c)\ge(q-\varepsilon)(\bar t-c)^2\ge\frac q2(\bar t-c)^2$. Since $|\phi_j|\le1$ and $\sum_{j:g_{j+1}>c}h_j\le\min(L,\bar t-c+h)$, Lemma~\ref{rmP:prud:Qbound} gives $2Q(c)\ge D_{AT}(c)-h\min(L,\bar t-c+h)$. Let $w=4h/q$. If $c\le\bar x$: $2Q\ge m_D-hL\ge0$. If $\bar x\le c\le\bar t-w$, with $y=\bar t-c\ge w\ge4h$: $\frac q2y^2\ge2hy\ge h(y+h)$. If $\bar t-w<c<\bar t$: every edge with $g_{j+1}>c$ has $g_j\ge c-h>\bar t-w-h\ge\max(\bar x,t')$ by \eqref{rmP:prud:params}, so $F_T(g_j)=1-q$ (no value of $T$ lies in $(t',\bar t)$) and $F_A(g_j)\ge1-\varepsilon\ge1-q/2$ (Lemma~\ref{rmP:prud:layer}); thus $\phi_j\ge q/2>0$, every term of $Q(c)$ is $h_j\phi_j(g_j-c)_+\ge0$. If $c\ge\bar t$: $Q(c)=0$.
+\end{proof}
+
+\begin{slemma}[endgame]\label{rmP:prud:end}
+Let $\eta_0\in(0,1)$ and $\sigma=\eta_0L/((1-\eta_0)q)$. Then the law $\eta_0A+(1-\eta_0)\mathrm{law}(T)$ is joined to $\mathrm{law}(T+\sigma)$ by two $\sqsubseteq$-steps.
+\end{slemma}
+\begin{proof}
+Realise on $\Omega$ a simple $V$ with this law together with an event $\Gamma$ of probability $\eta_0$ such that $V$ has law $A$ on $\Gamma$ and law $T$ off $\Gamma$ (F1), and a variable $b$ on $\Gamma$ such that $(V,b)$ is any coupling of $A$ with $\mathrm{law}(T)$ on $\Gamma$. Step 1: $H=(b-V)\mathbf 1_\Gamma+\sigma\mathbf 1_{\Gamma^c}$. Then $|b-V|\le L$ and $V\le\bar t$ so $\E[(V-c)_+(b-V)\mathbf 1_\Gamma]\ge-\eta_0L(\bar t-c)_+$, while $\E[(V-c)_+\sigma\mathbf 1_{\Gamma^c}]=\sigma(1-\eta_0)\E(T-c)_+\ge\sigma(1-\eta_0)q(\bar t-c)_+$; the sum is $\ge0$ for all $c$, and $\E H\ge\eta_0(\E T-\E A)+(1-\eta_0)\sigma\ge0$. So this is a $\sqsubseteq$-step by definition; the new law is $\eta_0\mathrm{law}(T)+(1-\eta_0)\mathrm{law}(T+\sigma)$. Step 2: move the $\eta_0$-part up by $\sigma$: $H=\sigma\mathbf 1_\Gamma\ge0$ gives $\E H\ge0$ and $\E[(V-c)_+H]\ge0$; the final law is that of $T+\sigma$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rm:prud:reach}, first sentence]
+grep: write error: Broken pipe
+EqAtomless.log
+EqUniformLaw.log
+
+exec
+/bin/bash -lc "sed -n '488,560p' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Layercake.lean; grep -B10 -A15 'label{dep:mix:weak}' /tmp/leanwork/APPROACH/claims/dep.tex | head -26; head -25 ../../codex2/B/rm_prud_reach.lean; ls wip" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+
+For a nonnegative function `f` on a measure space, the Lebesgue integral of `f` can
+be written (roughly speaking) as: `∫⁻ f ∂μ = ∫⁻ t in 0..∞, μ {ω | f(ω) > t}`.
+
+See `lintegral_eq_lintegral_meas_le` for a version with sets of the form `{ω | f(ω) ≥ t}`
+instead. -/
+theorem lintegral_eq_lintegral_meas_lt (μ : Measure α)
+    (f_nn : 0 ≤ᵐ[μ] f) (f_mble : AEMeasurable f μ) :
+    ∫⁻ ω, ENNReal.ofReal (f ω) ∂μ = ∫⁻ t in Ioi 0, μ {a : α | t < f a} := by
+  rw [lintegral_eq_lintegral_meas_le μ f_nn f_mble]
+  apply lintegral_congr_ae
+  filter_upwards [meas_le_ae_eq_meas_lt μ (volume.restrict (Ioi 0)) f]
+    with t ht
+  rw [ht]
+
+end LayercakeLT
+
+section LayercakeIntegral
+
+variable {α : Type*} [MeasurableSpace α] {μ : Measure α} {f : α → ℝ}
+
+/-- The standard case of the layer cake formula / Cavalieri's principle / tail probability formula:
+
+For an integrable a.e.-nonnegative real-valued function `f`, the Bochner integral of `f` can be
+written (roughly speaking) as: `∫ f ∂μ = ∫ t in 0..∞, μ {ω | f(ω) > t}`.
+
+See `MeasureTheory.lintegral_eq_lintegral_meas_lt` for a version with Lebesgue integral `∫⁻`
+instead. -/
+theorem Integrable.integral_eq_integral_meas_lt
+    (f_intble : Integrable f μ) (f_nn : 0 ≤ᵐ[μ] f) :
+    ∫ ω, f ω ∂μ = ∫ t in Set.Ioi 0, μ.real {a : α | t < f a} := by
+  have key := lintegral_eq_lintegral_meas_lt μ f_nn f_intble.aemeasurable
+  have lhs_finite : ∫⁻ (ω : α), ENNReal.ofReal (f ω) ∂μ < ∞ := Integrable.lintegral_lt_top f_intble
+  have rhs_finite : ∫⁻ (t : ℝ) in Set.Ioi 0, μ {a | t < f a} < ∞ := by simp only [← key, lhs_finite]
+  have rhs_integrand_finite : ∀ (t : ℝ), t > 0 → μ {a | t < f a} < ∞ :=
+    fun t ht ↦ measure_gt_lt_top f_intble ht
+  convert (ENNReal.toReal_eq_toReal_iff' lhs_finite.ne rhs_finite.ne).mpr key
+  · exact integral_eq_lintegral_of_nonneg_ae f_nn f_intble.aestronglyMeasurable
+  · have aux := @integral_eq_lintegral_of_nonneg_ae _ _ ((volume : Measure ℝ).restrict (Set.Ioi 0))
+      (fun t ↦ μ.real {a : α | t < f a}) ?_ ?_
+    · rw [aux]
+      congr 1
+      apply setLIntegral_congr_fun measurableSet_Ioi
+      exact fun t t_pos ↦ ENNReal.ofReal_toReal (rhs_integrand_finite t t_pos).ne
+    · exact Eventually.of_forall (fun x ↦ by positivity)
+    · apply Measurable.aestronglyMeasurable
+      refine Measurable.ennreal_toReal ?_
+      exact Antitone.measurable (fun _ _ hst ↦ measure_mono (fun _ h ↦ lt_of_le_of_lt hst h))
+
+theorem Integrable.integral_eq_integral_meas_le
+    (f_intble : Integrable f μ) (f_nn : 0 ≤ᵐ[μ] f) :
+    ∫ ω, f ω ∂μ = ∫ t in Set.Ioi 0, μ.real {a : α | t ≤ f a} := by
+  rw [Integrable.integral_eq_integral_meas_lt f_intble f_nn]
+  apply integral_congr_ae
+  filter_upwards [meas_le_ae_eq_meas_lt μ (volume.restrict (Ioi 0)) f] with t ht
+  exact congrArg ENNReal.toReal ht.symm
+
+lemma Integrable.integral_eq_integral_Ioc_meas_le {f : α → ℝ} {M : ℝ}
+    (f_intble : Integrable f μ) (f_nn : 0 ≤ᵐ[μ] f) (f_bdd : f ≤ᵐ[μ] (fun _ ↦ M)) :
+    ∫ ω, f ω ∂μ = ∫ t in Ioc 0 M, μ.real {a : α | t ≤ f a} := by
+  rw [f_intble.integral_eq_integral_meas_le f_nn]
+  rw [setIntegral_eq_of_subset_of_ae_sdiff_eq_zero
+      nullMeasurableSet_Ioi Ioc_subset_Ioi_self ?_]
+  apply Eventually.of_forall (fun t ht ↦ ?_)
+  have htM : M < t := by simp_all only [Set.mem_sdiff, mem_Ioi, mem_Ioc, not_and, not_le]
+  have obs : μ {a | M < f a} = 0 := by
+    rw [measure_eq_zero_iff_ae_notMem]
+    filter_upwards [f_bdd] with a ha using not_lt.mpr ha
+  rw [measureReal_def, ENNReal.toReal_eq_zero_iff]
+  exact Or.inl <| measure_mono_null (fun a ha ↦ lt_of_lt_of_le htM ha) obs
+
+end LayercakeIntegral
+
+\subsection{Worst-case VaR of a sum versus the sum of Expected Shortfalls}\label{dep:mix}
+\emph{Problem.} How far does the worst-case $\VaR$ of a sum of $n$ identically distributed losses with unknown dependence stay below $n\,\ES$, as $n\to\infty$? (A question left open in the literature on dependence uncertainty; a precise form was formulated in the project.)
+
+\smallskip\noindent\emph{Definitions.} $G$ is a law on $[0,\infty)$ with mean $\mu\in(0,\infty)$, $X\sim G$, $\bar G(x)=\Prob(X>x)$. For $n\ge2$ let
+\[
+W_n=\sup\{\depessinf(X_1+\dots+X_n):X_i\sim G\},
+\]
+the supremum being over all joint laws (all dependence structures) with the given margins on an atomless probability space; the \emph{mixability deficit} is $\Delta_n=n\mu-W_n\ge0$. Put $b_n=n\,\E(X-n\mu)_+$, $K_\infty=\limsup_{x\to\infty}x^2\bar G(x)$ and $K=\sup_{x>0}x^2\bar G(x)$.
+\emph{Link with $\VaR$ and $\ES$.} If $G$ is the law of $Q(p+(1-p)U)-Q(p)$, where $Q$ is the quantile function of a loss law $F$, $p\in(0,1)$ and $U$ is uniform on $(0,1)$, then $n\ES_p(F)-\sup\VaR_p(X_1+\dots+X_n)\ge\Delta_n$, the supremum being over all $X_i\sim F$; equality holds when $Q$ is continuous on $[p,1)$.
+
+\begin{theorem}\label{dep:mix:weak}
+(a) For every $G$ with finite mean, $\Delta_n\ge b_n$ for every $n\ge2$, and $K_\infty/(4\mu)\le\limsup_nb_n\le K_\infty/\mu$.
+(b) For every non-degenerate $G$ with finite mean: $\sup_n\Delta_n<\infty$ if and only if $K_\infty<\infty$.
+\end{theorem}
+\status{model-refereed}{each main step was checked by a model referee or a local model reviewer; deterministic steps are Lean-checked.}
+\lean{PARTIAL}{the pointwise inequalities behind the lower bound in (a), and a lattice floor chain, compile; the coupling constructions and the limsup bounds are not formalised.}
+\novelty{Ours. Earlier published bounds on this quantity are of order $o(n^{1/k})$ under moment conditions; the boundary statement (b) was not found in the literature read.}
+\seeproof{depP:mix}
+
+\begin{theorem}[non-increasing density]\label{dep:mix:decr}
+Let $G$ have a non-increasing density and essential infimum $0$. (i) If the support is unbounded, $\Delta_n/b_n\to1$. (ii) If $K_\infty<\infty$, then $\Delta_n=b_n+o(1)$, so $\limsup_n\Delta_n\le K_\infty/\mu$, and the constant $1$ in front of $K_\infty/\mu$ cannot be improved. (iii) If $\bar G$ is regularly varying with index $-\beta$, with $\beta>2$, or $\beta=2$ and $K_\infty<\infty$, then $\Delta_n\sim(n\mu)^2\bar G(n\mu)/((\beta-1)\mu)$.
+\end{theorem}
+\status{model-refereed}{line-by-line model referee with independent numerics up to $n=10^7$; the proof uses, on trust, a published existence theorem for couplings with constant sum of laws with non-increasing density (stated at the start of the proof).}
+\lean{PARTIAL}{the dual pointwise bound and the closed forms for a Lomax tail with index $2$ compile; the rest is not formalised.}
+\novelty{Ours; not found in the literature read. (iii) corrects the order $(n\mu)^2\bar G(n\mu)$ that was expected, by the factor $1/((\beta-1)\mu)$.}
+\seeproof{depP:mix}
+/-
+# rm:prud:reach
+Strict third-order dominance with a positive shift admits finite chains of
+coupled steps, while unequal balanced laws cannot be linked without a shift
+even if increasing-convex-order steps are allowed. Here the no-shift obstruction
+is checked for chains of coupled steps on a fixed finite probability space.
+The functions p, x and y represent atom weights and losses; step is the
+document's relation on a coupling, and shiftedSecond is the shifted square
+moment used in its proof. The shifted construction and increasing-convex-order
+steps are outside this statement. The final conclusion is pointwise equality
+on the common space.
+-/
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Basic.Real.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+
+open scoped BigOperators
+namespace RMPrudReach
+
+variable {ι : Type*} [Fintype ι]
+
+def step (p x y : ι → ℝ) : Prop :=
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+
+exec
+/bin/bash -lc "grep -A50 'label{rmP:pelve}' /tmp/leanwork/APPROACH/proofs/rm.tex; cat ../../codex2/B/rm_prud_reach.lean; find /tmp/leanproj/.lake/packages/mathlib/Mathlib -name '*.lean' | xargs grep -nE 'theorem .*integral_comp_add_right|theorem .*integral_comp_add_left' | head -20" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+\subsection{Which dual PELVE curves exist}\label{rmP:pelve}
+Notation of Section~\ref{rm:pelve}. Write $\omega(y)=y/\pi(y)$ and pass to the variable $t=\log(1/y)\in[0,\infty)$ (large $t$ is far in the tail). Put
+\[a(t)=A(e^{-t}),\qquad\tau(\sigma)=\log\pi(e^{-\sigma}),\qquad\varepsilon(\sigma)=e^{-\tau(\sigma)}=\frac1{\pi(e^{-\sigma})}\in(0,1).\]
+The map $\sigma\mapsto\sigma+\tau(\sigma)=\log\big(1/\omega(e^{-\sigma})\big)$ is continuous and strictly increasing from $[0,\infty)$ onto $[t_0,\infty)$, where $t_0=\log\pi(1)>0$. Let $s:[t_0,\infty)\to[0,\infty)$ be its inverse: $s(t)<t$, $s$ is continuous, strictly increasing and $s(t)\to\infty$. The substitution $\sigma=\log(1/y)$ gives
+\[\int_0^1\frac{dy}{y\,\pi(y)}=\int_0^\infty\varepsilon(\sigma)\,d\sigma .\]
+Also put $T_0=t_0$ and $T_{k+1}=s^{-1}(T_k)$ (and the same recursion from any other starting point $T_0\ge t_0$). Then $T_k\uparrow\infty$: a finite limit $T_\infty$ would satisfy $s(T_\infty)=T_\infty$.
+
+\begin{slemma}[the equation]\label{rmP:pelve:eq}
+Let $X\in\mathcal X$. Then $a$ is continuous on $[0,\infty)$, $C^1$ on $(0,\infty)$ and strictly increasing, $e^{-t}a(t)\to0$ as $t\to\infty$, and $\pi_X=\pi$ on $(0,1]$ if and only if
+\begin{equation}\label{rmP:pelve:dde}
+a'(t)=a(t)-a(s(t))\qquad\text{for all }t\ge t_0 .
+\end{equation}
+\end{slemma}
+\begin{proof}
+$F(y)=yA(y)=\int_0^yf$ is $C^1$ with $F'=f$, so $A$ is $C^1$ on $(0,1)$ and $f(w)=A(w)+wA'(w)$. With $w=e^{-t}$, $wA'(w)=-a'(t)$, hence $f(e^{-t})=a(t)-a'(t)$. $A$ is strictly decreasing because it averages the strictly decreasing $f$; so $a$ is strictly increasing. $e^{-t}a(t)=F(e^{-t})\to0$ by integrability. Finally $A(y)=f(y/\pi(y))$ for all $y\in(0,1]$ reads $A(e^{-s(t)})=f(e^{-t})$ for all $t\ge t_0$, i.e.\ $a(s(t))=a(t)-a'(t)$; and $\pi_X(y)$ is the only number with this property, $f$ being strictly decreasing. (At $t=0$, i.e.\ $y=1$, $a'$ may be infinite, which happens when $f(1)=-\infty$, as for a normal loss. This is harmless: \eqref{rmP:pelve:dde} involves $a'$ only at $t\ge t_0>0$.)
+\end{proof}
+
+Equation \eqref{rmP:pelve:dde} is a delay equation: the tail is built step by step from the body. The only question is whether $e^{-t}a(t)\to0$.
+
+\begin{slemma}[key identity]\label{rmP:pelve:key}
+Let $a$ be continuous on $[0,\infty)$, $C^1$ on $(0,\infty)$, monotone near $0$, and satisfy \eqref{rmP:pelve:dde}. With $c(t)=e^{-t}a'(t)$, for $t_0\le t_1\le t_2$,
+\begin{equation}\label{rmP:pelve:keyeq}
+c(t_2)=c(t_1)-\int_{s(t_1)}^{s(t_2)}\varepsilon(\sigma)\,c(\sigma)\,d\sigma .
+\end{equation}
+Consequently, if $a'\ge0$ on $(0,\infty)$ then $c$ is non-increasing on $[t_0,\infty)$.
+\end{slemma}
+\begin{proof}
+By \eqref{rmP:pelve:dde}, $e^{-t}a'(t)=e^{-t}a(t)-e^{-t}a(s(t))$; in the Riemann--Stieltjes sense this gives $d\big(e^{-t}a'(t)\big)=-e^{-t}\,d\big[a(s(t))\big]$, the terms $\pm e^{-t}a'(t)\,dt$ cancelling because $a'(t)=a(t)-a(s(t))$. Integrate over $[t_1,t_2]$ and substitute $\sigma=s(t)$, $t=\sigma+\tau(\sigma)$:
+\[\int_{t_1}^{t_2}e^{-t}\,d[a(s(t))]=\int_{s(t_1)}^{s(t_2)}e^{-\sigma-\tau(\sigma)}a'(\sigma)\,d\sigma=\int_{s(t_1)}^{s(t_2)}\varepsilon(\sigma)c(\sigma)\,d\sigma .\]
+(If $s(t_1)=0$ the integral is still well defined, $a'$ being integrable near $0$ by monotonicity.)
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rm:pelve:thm}: necessity]
+Suppose $\int_0^\infty\varepsilon<\infty$ and, for contradiction, that $X\in\mathcal X$ has $\pi_X=\pi$. By Lemma~\ref{rmP:pelve:eq}, $b:=a'=a-a\circ s>0$ on $[t_0,\infty)$, and $b(t)=\int_{s(t)}^tb$ there.
+
+\emph{Step 1 (comparison).} Let $T\ge t_0$, let $d$ be bounded and piecewise continuous on $[s(T),T)$ with $d\ge0$ there, and $d(t)=\int_{s(t)}^td$ for $t\ge T$. Then $d\ge0$ everywhere. Indeed, let $T_0=T$, $T_{k+1}=s^{-1}(T_k)$. On $[T_k,T_{k+1}]$, $d(t)=g(t)+\int_{T_k}^td$ with $g(t)=\int_{s(t)}^{T_k}d\ge0$ by induction, and this Volterra equation has the unique solution $d(t)=g(t)+\int_{T_k}^te^{t-r}g(r)\,dr\ge0$.
+
+\emph{Step 2 (a reference solution).} As $\varepsilon$ is integrable, there is $\sigma^*\ge t_0$ with $\varepsilon(\sigma^*)<\frac12$ and $\int_{\sigma^*}^\infty\varepsilon<\frac14$; let $T=s^{-1}(\sigma^*)$. Let $b^*$ solve $b^*(t)=\int_{s(t)}^tb^*$ for $t\ge T$ with data $b^*(r)=e^r$ on $[\sigma^*,T)$, and put $c^*(t)=e^{-t}b^*(t)$. Then $c^*=1$ on $[\sigma^*,T)$, $c^*(T)=e^{-T}\int_{\sigma^*}^Te^r\,dr=1-\varepsilon(\sigma^*)$, and $b^*\ge0$ on $[\sigma^*,\infty)$ by Step 1. The function $b^*$ jumps at $T$, so apply the computation of Lemma~\ref{rmP:pelve:key} to the absolutely continuous function $B^*(t)=\int_{\sigma^*}^tb^*$ in place of $a$: for $t\ge T$, $b^*(t)=B^*(t)-B^*(s(t))$, hence $d\big(e^{-t}b^*(t)\big)=-e^{-t}\,d[B^*(s(t))]$ and \eqref{rmP:pelve:keyeq} holds for $c^*$ for $T\le t_1\le t_2$. Since $b^*\ge0$, $c^*$ is non-increasing on $[T,\infty)$ and $c^*\le1$ on $[\sigma^*,\infty)$. Therefore, for $t\ge T$,
+\[c^*(t)=c^*(T)-\int_{\sigma^*}^{s(t)}\varepsilon c^*\ \ge\ 1-\varepsilon(\sigma^*)-\int_{\sigma^*}^\infty\varepsilon\ >\ \frac14 .\]
+
+\emph{Step 3.} $b$ is continuous and positive on the compact window $[\sigma^*,T]$, so $b\ge m\,b^*$ on $[\sigma^*,T)$ for some $m>0$; then at $T$ also $b(T)=\int_{\sigma^*}^Tb\ge m\int_{\sigma^*}^Te^r\,dr=m\,b^*(T)$. By Step 1 applied to $d=b-mb^*$, $b\ge mb^*$ on $[T,\infty)$, i.e.\ $a'(t)\ge\frac m4e^t$. Hence $\liminf_{t\to\infty}e^{-t}a(t)\ge m/4>0$, contradicting $e^{-t}a(t)\to0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rm:pelve:thm}: sufficiency]
+Suppose $\int_0^\infty\varepsilon=\infty$.
+
+\emph{Step 1 (starting data).} Choose $a$ on $[0,t_0]$, $C^1$, with (i) $a'>0$, (ii) $a-a'$ strictly increasing, (iii) $a'(t_0)=a(t_0)-a(0)$:
+\begin{itemize}
+\item if $t_0<\sqrt2$: $a(t)=t+\gamma t^2$ with $\gamma=\frac{1-t_0}{t_0(t_0-2)}$. Property (iii) is the definition of $\gamma$. For $t_0<1$, $\gamma<0$, $a'\ge a'(t_0)=\frac{t_0}{2-t_0}>0$ and $a'-a''=a'-2\gamma>0$. For $1\le t_0<\sqrt2$, $0\le\gamma<\frac12$, $a'>0$ and $a'-a''\ge1-2\gamma>0$;
+\item if $t_0\ge\sqrt2$: $a(t)=e^{\lambda t}$ with $\lambda\in(0,1)$ the root of $\lambda=1-e^{-\lambda t_0}$ (it exists as $t_0>1$); then $a-a'=(1-\lambda)e^{\lambda t}$, and (iii) is the equation for $\lambda$.
+\end{itemize}
+/-
+# rm:prud:reach
+Strict third-order dominance with a positive shift admits finite chains of
+coupled steps, while unequal balanced laws cannot be linked without a shift
+even if increasing-convex-order steps are allowed. Here the no-shift obstruction
+is checked for chains of coupled steps on a fixed finite probability space.
+The functions p, x and y represent atom weights and losses; step is the
+document's relation on a coupling, and shiftedSecond is the shifted square
+moment used in its proof. The shifted construction and increasing-convex-order
+steps are outside this statement. The final conclusion is pointwise equality
+on the common space.
+-/
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Basic.Real.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+
+open scoped BigOperators
+namespace RMPrudReach
+
+variable {ι : Type*} [Fintype ι]
+
+def step (p x y : ι → ℝ) : Prop :=
+  0 ≤ ∑ i, p i * (y i - x i) ∧
+  ∀ c : ℝ, 0 ≤ ∑ i, p i * (max (x i - c) 0 * (y i - x i))
+
+def shiftedSecond (p x : ι → ℝ) (c : ℝ) : ℝ :=
+  ∑ i, p i * (x i - c)^2
+
+theorem step_energy {p x y : ι → ℝ} {c : ℝ} (hc : ∀ i, c ≤ x i)
+    (h : step p x y) :
+    (∑ i, p i * (y i - x i)^2) ≤ shiftedSecond p y c - shiftedSecond p x c := by
+  have ht := h.2 c
+  simp only [max_eq_left (sub_nonneg.mpr (hc _))] at ht
+  have hid : shiftedSecond p y c - shiftedSecond p x c =
+      2 * (∑ i, p i * ((x i - c) * (y i - x i))) +
+        ∑ i, p i * (y i - x i)^2 := by
+    unfold shiftedSecond
+    rw [← Finset.sum_sub_distrib, Finset.mul_sum, ← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  linarith
+
+theorem balanced_chain_constant {p : ι → ℝ} (hp : ∀ i, 0 < p i)
+    (x : ℕ → ι → ℝ) (N : ℕ) (c : ℝ) (hc : ∀ k ≤ N, ∀ i, c ≤ x k i)
+    (hstep : ∀ k < N, step p (x k) (x (k+1)))
+    (hmean : (∑ i, p i * x 0 i) = ∑ i, p i * x N i)
+    (hsecond : (∑ i, p i * x 0 i ^ 2) = ∑ i, p i * x N i ^ 2) :
+    x 0 = x N := by
+  have hexpand (v : ι → ℝ) : shiftedSecond p v c =
+      (∑ i, p i * v i ^ 2) - 2 * c * (∑ i, p i * v i) + ∑ i, p i * c^2 := by
+    unfold shiftedSecond
+    rw [Finset.mul_sum, ← Finset.sum_sub_distrib, ← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  have hends : shiftedSecond p (x 0) c = shiftedSecond p (x N) c := by
+    rw [hexpand, hexpand, hmean, hsecond]
+  have hnon (k : ℕ) : 0 ≤ ∑ i, p i * (x (k+1) i - x k i)^2 :=
+    Finset.sum_nonneg fun i _ => mul_nonneg (hp i).le (sq_nonneg _)
+  have he (k : ℕ) (hk : k < N) := step_energy (hc k hk.le) (hstep k hk)
+  have hm : Monotone (fun k : ℕ => shiftedSecond p (x (min k N)) c) := by
+    apply monotone_nat_of_le_succ
+    intro k
+    by_cases hk : k < N
+    · simpa only [min_eq_left hk.le, min_eq_left (Nat.succ_le_of_lt hk)] using
+        (show shiftedSecond p (x k) c ≤ shiftedSecond p (x (k+1)) c by
+          linarith [he k hk, hnon k])
+    · have hkn := Nat.le_of_not_gt hk
+      rw [min_eq_right hkn, min_eq_right (hkn.trans (Nat.le_succ k))]
+  have hf (k : ℕ) (hk : k ≤ N) : shiftedSecond p (x k) c = shiftedSecond p (x 0) c := by
+    have h₁ := hm (Nat.zero_le k)
+    have h₂ := hm hk
+    simp only [min_eq_left (Nat.zero_le N), min_eq_left hk, min_self] at h₁ h₂
+    exact le_antisymm (h₂.trans_eq hends.symm) h₁
+  have hsame (k : ℕ) (hk : k < N) : x k = x (k+1) := by
+    have hbound := he k hk
+    rw [hf k hk.le, hf (k+1) (Nat.succ_le_of_lt hk), sub_self] at hbound
+    funext i
+    have hi := Finset.single_le_sum
+      (f := fun j => p j * (x (k+1) j - x k j)^2)
+      (fun j _ => mul_nonneg (hp j).le (sq_nonneg _)) (Finset.mem_univ i)
+    have hprod := hi.trans hbound
+    by_contra hne
+    exact (not_lt_of_ge hprod) (mul_pos (hp i) (sq_pos_of_ne_zero (sub_ne_zero.mpr (Ne.symm hne))))
+  have hlast (k : ℕ) : k ≤ N → x 0 = x k := by
+    induction k with
+    | zero => intro; rfl
+    | succ k ih =>
+        intro hk
+        exact (ih (Nat.le_of_succ_le hk)).trans (hsame k (Nat.lt_of_succ_le hk))
+  exact hlast N le_rfl
+
+#print axioms balanced_chain_constant
+end RMPrudReach
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean:954:theorem integral_comp_add_right (d) : (∫ x in a..b, f (x + d)) = ∫ x in a + d..b + d, f x :=
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean:963:nonrec theorem integral_comp_add_left (d) :
+
+exec
+/bin/bash -lc "grep -R -nE '(setIntegral|integral).*add_(right|left)|map_add_(right|left).*volume' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory | grep -v IntervalIntegral | head -40; ls wip; for f in wip/*.log; do grep -H 'error:' \""'$f"; done' in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 1 in 0ms:
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Covering/Differentiation.lean:766:          lintegral_add_left h'f.enorm _
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Covering/Differentiation.lean:797:      (lintegral_add_right _ measurable_const)
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/VectorMeasure/WithDensityVec.lean:157:      rw [lintegral_add_right, add_comm]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Sub.lean:31:  rw [← lintegral_add_right' _ hg]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Sub.lean:44:  · rw [← lintegral_add_right' _ hf]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:280:-- Use stronger lemmas `lintegral_add_left`/`lintegral_add_right` instead
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:314:`MeasureTheory.lintegral_add_right` and primed versions of these lemmas. -/
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:316:theorem lintegral_add_left {f : α → ℝ≥0∞} (hf : Measurable f) (g : α → ℝ≥0∞) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:326:theorem lintegral_add_left' {f : α → ℝ≥0∞} (hf : AEMeasurable f μ) (g : α → ℝ≥0∞) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:328:  rw [lintegral_congr_ae hf.ae_eq_mk, ← lintegral_add_left hf.measurable_mk,
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:331:theorem lintegral_add_right' (f : α → ℝ≥0∞) {g : α → ℝ≥0∞} (hg : AEMeasurable g μ) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:333:  simpa only [add_comm] using lintegral_add_left' hg f
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:337:`MeasureTheory.lintegral_add_left` and primed versions of these lemmas. -/
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:339:theorem lintegral_add_right (f : α → ℝ≥0∞) {g : α → ℝ≥0∞} (hg : Measurable g) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:341:  lintegral_add_right' f hg.aemeasurable
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:352:    rw [lintegral_add_left' hf.1, ih hf.2]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:476:    have h_m := lintegral_add_left (μ := Measure.trim μ hm) hf g
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Add.lean:477:    have h_m0 := lintegral_add_left (μ := μ) (Measurable.mono hf hm le_rfl) g
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Countable.lean:319:      rwa [← lintegral_add_left f₁.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Countable.lean:336:      rw [← lintegral_add_left g₁.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Countable.lean:339:      rw [← lintegral_add_left g₁.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Lebesgue/Markov.lean:45:      rw [lintegral_add_left hφm, lintegral_indicator₀, setLIntegral_const]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/PeakFunction.lean:467:  conv_rhs => rw [← integral_add_left_eq_self x₀ (μ := μ)
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/CircleAverage.lean:120:  rw [intervalIntegral.integral_comp_add_right (fun θ ↦ f (circleMap c R θ))]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/MeanInequalities.lean:73:  rw [lintegral_add_left' (by fun_prop), lintegral_mul_const'' _ (hf.pow_const p),
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/MeanInequalities.lean:324:      rw [lintegral_add_left', lintegral_const_mul'' _ (hf.pow_const p),
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/MeanInequalities.lean:395:      rw [lintegral_add_left' (hf.fun_mul h_add_m)]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/MeanInequalities.lean:446:    exact lintegral_add_left' hf _
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/MeanInequalities.lean:471:      rw [← lintegral_add_left' (hf.pow_const p)]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:146:    rw [lintegral_add_left f₁.measurable.coe_nnreal_ennreal,
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:147:      lintegral_add_left g₁cont.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:212:        rw [lintegral_add_right _ wmeas.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:241:        lintegral_add_left g0_cont.measurable _
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:338:      rwa [← lintegral_add_left f₁.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:346:    rw [lintegral_add_left f₁.measurable.coe_nnreal_ennreal,
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/VitaliCaratheodory.lean:347:      lintegral_add_left g₁cont.measurable.coe_nnreal_ennreal]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean:402:    lintegral_add_right_eq_self fun xᵢ ↦ indicator (univ.pi s) 1 (Function.update x t_i xᵢ)]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean:908:        rw [lintegral_add_left measurable_const, lintegral_const, restrict_apply_univ]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean:917:          simp only [lintegral_add_left measurable_const, lintegral_add_left hξm,
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.lean:927:      rw [hξ₁, lintegral_add_left hξm, lintegral_indicator hE₁, setLIntegral_const]
+AtomlessFinite.log
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+dep_cxmin_strong.log
+
+exec
+/bin/bash -lc "cp ../../codex2/B/dep_mix_weak.lean .
+cat >> dep_mix_weak.lean <<'EOF'
+
+/-- The survival curve of a real random variable. -/
+def mixSurvival {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    (X : Ω → ℝ) (t : ℝ) : ℝ :=
+  P.real {ω | t < X ω}
+
+theorem mixSurvival_antitone {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    [IsFiniteMeasure P] (X : Ω → ℝ) : Antitone (mixSurvival P X) :=
+  fun _ _ hab => measureReal_mono (fun _ hw => hab.trans_lt hw)
+
+theorem dep_mix_stopLoss {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
+    (X : Ω → ℝ) (hX : Integrable X P) [IsFiniteMeasure P] (y : ℝ) :
+    (∫ ω, max (X ω - y) 0 ∂P) = ∫ t in Ioi y, mixSurvival P X t := by
+  have h : Integrable (fun ω => max (X ω - y) 0) P :=
+    (hX.sub (integrable_const y)).max (integrable_const 0)
+  rw [h.integral_eq_integral_meas_lt (ae_of_all _ fun _ => le_max_right _ _)]
+  let e : ℝ ≃ᵐ ℝ := MeasurableEquiv.addRight y
+  have he : MeasurePreserving e volume volume := measurePreserving_add_right volume y
+  have hpre : e ⁻¹' Ioi y = Ioi 0 := by
+    ext t
+    change (y < t + y) ↔ 0 < t
+    linarith
+  rw [← hpre, ← he.map_eq, Measure.map_restrict_preimage e.measurable measurableSet_Ioi,
+    e.integral_map]
+  apply setIntegral_congr_fun (e.measurable measurableSet_Ioi)
+  intro t ht
+  change P.real {ω | t < max (X ω - y) 0} = P.real {ω | t + y < X ω}
+  have ht' : 0 < t := by simpa only [hpre] using ht
+  congr 1
+  ext ω
+  simp only [mem_setOf_eq, lt_max_iff, not_lt.mpr ht'.le, or_false]
+  linarith
+
+#print axioms mixSurvival_antitone
+#print axioms dep_mix_stopLoss
+EOF
+sed -i 's/It omits the limsup and/It also identifies stop-loss with the integral of the survival curve. It omits the limsup and/' dep_mix_weak.lean
+ls wip; tail -4 wip/dep_mix_lim_atomless.log 2>/dev/null" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 1 in 0ms:
+AtomlessFinite.log
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+dep_cxmin_strong.log
+
+exec
+/bin/bash -lc "grep -A43 'label{rmP:pool}' /tmp/leanwork/APPROACH/proofs/rm.tex; cat ../../codex2/B/rm_pool_thm.lean; tail -12 wip/dep_cxmin_strong.log; ps -o pid,etime,cmd -C lean" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 1 in 0ms:
+\subsection{Pooling-consistent scenario-based ratings without continuity}\label{rmP:pool}
+\providecommand{\rmpoolPS}{\mathbf P^{S}}
+\providecommand{\rmpoolone}{\mathbf 1}
+\providecommand{\rmpoolzero}{\mathbf 0}
+\providecommand{\rmpoolB}{\operatorname{Bin}}
+We use the notation of Section~\ref{rm:pool}. Throughout, $g$ is an S-distortion function, $\rho=\rho_g$, $\E_j$ is expectation under $P_j$, and vectors in $[0,1]^s$ are compared coordinatewise. Since $g(\rmpoolzero)=0$, $g(\rmpoolone)=1$ and $g$ is increasing, $0\le g\le1$. Each $P_j$ is atomless, $P_j(S_j)=1$, and null sets of $\Prob$ are null for every $P_j$, so $\rmpoolPS$ does not see them. For a function $g$ that is not assumed increasing the formula for $\rho_g$ is used with the same integral. The proof of Theorem~\ref{rm:pool:thm} is the cycle (i)$\Rightarrow$(ii)$\Rightarrow$(iii)$\Rightarrow$(iv)$\Rightarrow$(v)$\Rightarrow$(i): the first three arrows are trivial, (iv)$\Rightarrow$(v) is the necessity part, (v)$\Rightarrow$(i) the sufficiency part. A second, independent proof of (i)$\Leftrightarrow$(ii)$\Leftrightarrow$(iii) is given at the end.
+
+\subsubsection*{Preliminaries}
+
+\begin{slemma}[monotone and $1$-Lipschitz]\label{rmP:pool:lip}
+Let $X,Y\in L_{[0,1]}$. (a) If $X\le Y$ a.s., then $\rho(X)\le\rho(Y)$. (b) If $X\le Y+\delta$ a.s.\ for a constant $\delta\ge0$, then $\rho(X)\le\rho(Y)+\delta$. Hence $|\rho(X)-\rho(Y)|\le\operatorname{ess\,sup}|X-Y|$.
+\end{slemma}
+\begin{proof}
+(a) $P_j(X>z)\le P_j(Y>z)$ for all $j,z$, and $g$ is increasing. (b) Up to a null set $\{X>z\}\subseteq\{Y>z-\delta\}$, so $\rho(X)\le\int_{-\delta}^{1-\delta}g(\rmpoolPS(Y>u))\,du$. For $u<0$ the integrand is $g(\rmpoolone)=1$, and it is $\ge0$ on $[1-\delta,1]$; so the integral is at most $\delta+\rho(Y)$.
+\end{proof}
+
+\begin{slemma}[realising sequences]\label{rmP:pool:real}
+(a) Let $E$ be a Polish space and $\mu_1,\dots,\mu_s$ Borel probability measures on $E$. There is a random element $V:\Omega\to E$ whose law under $P_j$ is $\mu_j$, $j=1,\dots,s$.
+(b) For each $j$ let $\varpi_j$ be a probability vector on a finite set $\mathcal T$ of types, and for each $\tau\in\mathcal T$ let $\nu_\tau$ be a finitely supported law on $[0,1]$. There are an admissible sequence $(L_n)$ and a random vector $Z$ such that, for every $j$, under $P_j$ the type has law $\varpi_j$ and, given $Z$ (which contains the type), the $L_n$ are i.i.d.\ with law $\nu_\tau$. A Dirac law $\nu_\tau=\delta_v$ gives the constant sequence $v$ on that type.
+\end{slemma}
+\begin{proof}
+Each $(\Omega,\mathcal F,P_j)$ is atomless, so it carries a variable $U_j$ uniform on $[0,1]$ under $P_j$ (a standard fact on atomless spaces). Put $U=\sum_jU_j\mathbf 1_{S_j}$; as $P_j(S_j)=1$, $U$ is uniform under every $P_j$.
+(a) Every Borel probability measure on a Polish space is the image of the uniform law under a Borel map $\Phi_j:[0,1]\to E$ with $\Phi_j(U)\sim\mu_j$. Put $V=\sum_j\Phi_j(U)\mathbf 1_{S_j}$.
+(b) The binary digits of $U$ are i.i.d.\ fair bits under every $P_j$. Distributing them over infinitely many disjoint infinite sets of positions gives Borel maps $\beta_0,\beta_1,\dots$ with $U^m=\beta_m(U)$ i.i.d.\ uniform under every $P_j$ (outside the null set of dyadic rationals). On $S_j$ let the type be $T=\tau_j(U^0)$, where $\tau_j$ is a step function with $\tau_j(U^0)\sim\varpi_j$ under $P_j$, and set $L_n=q_T(U^n)$, $n\ge1$, with $q_\tau$ the quantile function of $\nu_\tau$. Let $Z=(\sum_jj\mathbf 1_{S_j},T)$. Under $P_j$ the first component of $Z$ is constant, $T\sim\varpi_j$, and $(U^n)_{n\ge1}$ is independent of $U^0$, so given $Z$ the $L_n$ are i.i.d.\ $\nu_T$.
+\end{proof}
+
+\begin{slemma}[exchangeability and leave-one-out]\label{rmP:pool:exch}
+Let $(L_i)$ be admissible and fix $j$. (a) For distinct indices $i_1,\dots,i_n$ the vector $(L_{i_1},\dots,L_{i_n})$ has the same $P_j$-law as $(L_1,\dots,L_n)$. (b) For $\ell\ge2$ and $k\in\{1,\dots,\ell\}$ put $L^{(\ell)}_{-k}=\frac1{\ell-1}\sum_{i\le\ell,\,i\ne k}L_i$. Then $L^{(\ell)}_{-k}$ has the same $P_j$-law as $L^{(\ell-1)}$, and $\frac1\ell\sum_{k=1}^\ell L^{(\ell)}_{-k}=L^{(\ell)}$ pointwise.
+\end{slemma}
+\begin{proof}
+Let $q_j(B)=P_j(L_1\in B\mid Z_j)$. Conditional independence and identical conditional distributions give, for distinct $i_1,\dots,i_n$ and Borel $B_1,\dots,B_n$,
+\begin{equation}\label{rmP:pool:ciid}
+P_j(L_{i_1}\in B_1,\dots,L_{i_n}\in B_n\mid Z_j)=\prod_{r=1}^nq_j(B_r)\quad P_j\text{-a.s.}
+\end{equation}
+(a) Taking expectations in \eqref{rmP:pool:ciid}, the two laws agree on measurable rectangles, a class closed under finite intersections that generates the Borel sets of $\R^n$; so they agree. (b) Apply (a) to the indices of $\{1,\dots,\ell\}\setminus\{k\}$ and the map $(y_1,\dots,y_{\ell-1})\mapsto\frac1{\ell-1}\sum y_r$. Also $\frac1\ell\sum_k\frac1{\ell-1}\sum_{i\ne k}L_i=\frac{\ell-1}{\ell(\ell-1)}\sum_{i\le\ell}L_i=L^{(\ell)}$.
+\end{proof}
+
+\subsubsection*{Necessity: (iv) $\Rightarrow$ (v)}
+
+\begin{definition}[test family]\label{rmP:pool:M}
+Fix $x\in[0,1]^s$, a coordinate $k$, a coordinate $i\ne k$ (if $s=1$ there is no $i$ and every term $\delta e_i$ below is read as $0$, $\delta=0$), and numbers $\eta>0$, $\delta\ge0$ with $2\eta\le\min(x_k,1-x_k)$ and $x_i+\delta\le1$. The sequence $\mathcal M(x,k,i,\eta,\delta)$ is given by Lemma~\ref{rmP:pool:real}(b) with:
+\begin{itemize}
+\item under $P_k$: with probability $x_k-2\eta$ the sequence is constant $1$; with probability $4\eta$ the $L_n$ are i.i.d.\ uniform on $\{\frac14,\frac34\}$; with probability $1-x_k-2\eta$ it is constant $0$;
+\item under $P_i$: one constant sequence $L_n\equiv W$ with $P_i(W=1)=x_i$, $P_i(W=\frac12)=\delta$, $P_i(W=0)=1-x_i-\delta$;
+/-
+# rm:pool:thm
+Pooling-effect consistency, pooling monotonicity, comparison against the first
+loss, comparison at sizes one and two, and (C*) are equivalent for general
+scenario distortions. This file checks the leave-one-out tranche comparison
+for linear scenario distortions on finite sample spaces. The weights p
+represent the nonnegative scenario-mixture masses, and the risk is the
+weighted expected tranche. pool and leaveOneOut are the full and leave-one-out
+averages. Equal leaveOneOut expectations express the exchangeability consequence
+used in the proof. A second theorem checks the difference of the four-window
+integrals for the necessity test, taking the survival windows as given.
+The general claims for nonlinear and discontinuous distortions remain open.
+-/
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Basic.Real.Basic
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+
+open scoped BigOperators
+namespace RMPool
+
+noncomputable def tranche (K x : ℝ) : ℝ := max (x-K) 0 / (1-K)
+
+noncomputable def pool {n : ℕ} (a : Fin n → ℝ) : ℝ := (∑ i, a i) / n
+
+noncomputable def leaveOneOut {n : ℕ} (a : Fin n → ℝ) (i : Fin n) : ℝ :=
+  ((∑ j, a j) - a i) / ((n : ℝ) - 1)
+
+theorem tranche_pool_step {Ω : Type*} [Fintype Ω] {n : ℕ} (hn : 1 < n)
+    (x : Ω → Fin n → ℝ) (p : Ω → ℝ) (hp : ∀ ω, 0 ≤ p ω)
+    (K R : ℝ) (hK : K < 1)
+    (hloo : ∀ i, (∑ ω, p ω * tranche K (leaveOneOut (x ω) i)) = R) :
+    (∑ ω, p ω * tranche K (pool (x ω))) ≤ R := by
+  have hn' : 1 < (n : ℝ) := by exact_mod_cast hn
+  have hnpos : 0 < (n : ℝ) := by linarith
+  have hi (a : Fin n → ℝ) : ∑ i, leaveOneOut a i = (n : ℝ) * pool a := by
+    unfold leaveOneOut pool
+    rw [← Finset.sum_div, Finset.sum_sub_distrib]
+    simp only [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+    field_simp [hnpos.ne', show (n : ℝ) - 1 ≠ 0 by linarith]
+  have hpt (a : Fin n → ℝ) : (n : ℝ) * tranche K (pool a) ≤
+      ∑ i, tranche K (leaveOneOut a i) := by
+    unfold tranche
+    rw [← Finset.sum_div, ← mul_div_assoc, div_le_div_iff_of_pos_right (sub_pos.mpr hK),
+      mul_max_of_nonneg _ _ hnpos.le, mul_zero, max_le_iff]
+    constructor
+    · calc
+        _ = ∑ i, (leaveOneOut a i - K) := by
+          rw [Finset.sum_sub_distrib, hi]
+          simp [mul_sub, nsmul_eq_mul]
+        _ ≤ _ := Finset.sum_le_sum fun i _ => le_max_left _ _
+    · exact Finset.sum_nonneg fun i _ => le_max_right _ _
+  have hb : (n : ℝ) * (∑ ω, p ω * tranche K (pool (x ω))) ≤ (n : ℝ) * R := by
+    calc
+      _ = ∑ ω, p ω * ((n : ℝ) * tranche K (pool (x ω))) := by
+        rw [Finset.mul_sum]
+        apply Finset.sum_congr rfl
+        intro ω _
+        ring
+      _ ≤ ∑ ω, p ω * (∑ i, tranche K (leaveOneOut (x ω) i)) :=
+        Finset.sum_le_sum fun ω _ => mul_le_mul_of_nonneg_left (hpt (x ω)) (hp ω)
+      _ = (n : ℝ) * R := by
+        simp_rw [Finset.mul_sum]
+        rw [Finset.sum_comm]
+        simp [hloo, nsmul_eq_mul]
+  exact le_of_mul_le_mul_left hb hnpos
+
+theorem four_window_test {V : Type*} (g : V → ℝ) (lo u v u' v' hi : V) :
+    (g lo + g u' + g v' + g hi)/4 ≤ (g lo + g u + g v + g hi)/4 ↔
+      g u' + g v' ≤ g u + g v := by
+  constructor <;> intro h <;> linarith
+
+#print axioms tranche_pool_step
+#print axioms four_window_test
+end RMPool
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong.lean:224:43: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong.lean:224:55: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'DepStrong.minimumCost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.minimumCost_witness_and_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+    PID     ELAPSED CMD
+
+exec
+/bin/bash -lc "ls wip; for f in wip/*.log; do grep -H 'error:' \""'$f"; done; grep -A20 '"'label{rmP:prud:reform}' /tmp/leanwork/APPROACH/proofs/rm.tex; grep -nE 'theorem .*map_restrict_preimage|def addRight|theorem .*integral_map' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/{MeasurableSpace/Embedding,Measure/Restrict,Integral/Bochner/Basic}.lean | tail -25" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+AtomlessFinite.log
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+dep_cxmin_strong.log
+dep_cxmin_strong_atomless.log
+dep_mix_lim.log
+\subsubsection{Proof of Theorem~\ref{rm:prud:reform}}\label{rmP:prud:reform}
+
+\begin{proof}[Proof of Theorem~\ref{rm:prud:reform}]
+Let $\rho$ be law-invariant, monotone and cash-additive. If (H) holds, $\rho$ is convex by Lemma~\ref{rmP:prud:Hconv}; and $\rho$ is $\le_3$-consistent by Proposition~\ref{rmP:prud:three:prop} (convexity is not used there). Conversely, if $\rho$ is convex and $\le_3$-consistent, then (S) holds and Proposition~\ref{rmP:prud:onlyifprop} (with $n=3$) gives (H).
+\end{proof}
+
+%=====================================================================
+\subsubsection{Proof of Proposition~\ref{rm:prud:ex}}\label{rmP:prud:ex}
+
+\paragraph{Semideviations.}
+\begin{slemma}[the measures $\rho_{p,c}$]\label{rmP:prud:semi}
+Let $p\in[1,\infty)$, $0\le c\le1$ and $\mathrm{SD}_p(X)=\|(X-\E X)_+\|_p$. (a) $\rho_{p,c}$ satisfies (S). (b) Let $p>1$ and $X$ be simple with $\mu=\E X$ and $\mathrm{SD}_p(X)>0$. Then $f_X$ is differentiable at $x$ and $K(X)=\{\varphi\}$,
+\[\varphi(y)=\alpha+\beta(y-\mu)_+^{p-1},\quad\beta=c\,\mathrm{SD}_p(X)^{1-p}>0,\quad\alpha=1-\beta\,\E(X-\mu)_+^{p-1}\ge1-c\ge0.\]
+If $\mathrm{SD}_p(X)=0$ (i.e.\ $X$ constant), $\varphi\equiv1$ is in $K(X)$. (c) Let $p=1$ and $X$ simple with no atom at $\mu=\E X$ (and atoms on both sides of $\mu$). Then $f_X$ is differentiable at $x$ and $K(X)=\{\varphi\}$ with $\varphi(y)=1-c\Prob(X>\mu)+c\mathbf 1_{\{y>\mu\}}$.
+\end{slemma}
+\begin{proof}
+(a) Law invariance and cash additivity are clear. Convexity: $X\mapsto(X-\E X)_+$ is pointwise convex and $\|\cdot\|_p$ is convex and monotone on non-negative functions. Monotonicity (Minkowski): let $X\le Y$, so $\mu_X\le\mu_Y$. From $(x-\mu_X)_+\le(x-\mu_Y)_++(\mu_Y-\mu_X)$, $\mathrm{SD}_p(X)\le\|(X-\mu_Y)_+\|_p+\mu_Y-\mu_X$, so $\rho_{p,c}(X)\le(1-c)\mu_X+c\mu_Y+c\|(X-\mu_Y)_+\|_p\le\mu_Y+c\|(X-\mu_Y)_+\|_p$ (as $c\le1$); and $(X-\mu_Y)_+\le(Y-\mu_Y)_+$ gives $\rho_{p,c}(X)\le\rho_{p,c}(Y)$.
+(b) $t\mapsto t_+^p$ is $C^1$ for $p>1$, so $f_X(v)=\sum p_iv_i+c\big(\sum_ip_i(v_i-\sum_kp_kv_k)_+^p\big)^{1/p}$ is $C^1$ near $x$ (the inner sum is positive at $x$). Its gradient gives, via Lemma~\ref{rmP:prud:K}(ii), $\varphi_i=1+c\,\mathrm{SD}_p^{1-p}\big[(x_i-\mu)_+^{p-1}-\E(X-\mu)_+^{p-1}\big]$, i.e.\ the stated $\varphi$. Moreover $\E(X-\mu)_+^{p-1}\le(\E(X-\mu)_+^p)^{(p-1)/p}=\mathrm{SD}_p^{p-1}$ by Jensen, so $\alpha\ge1-c$. If $X$ is constant then $\rho(Y)\ge\E Y=\rho(X)+\E[Y-X]$.
+(c) Near $x$ the signs of $v_i-\sum_kp_kv_k$ do not change, so $f_X(v)=\sum p_iv_i+c\sum_{i:x_i>\mu}p_i(v_i-\sum_kp_kv_k)$ is linear; differentiate.
+\end{proof}
+
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1070:theorem integral_map_of_stronglyMeasurable {β} [MeasurableSpace β] {φ : α → β} (hφ : Measurable φ)
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1081:theorem integral_map {β} [MeasurableSpace β] {φ : α → β} (hφ : AEMeasurable φ μ) {f : β → G}
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1093:theorem _root_.MeasurableEmbedding.integral_map {β} {_ : MeasurableSpace β} {f : α → β}
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1100:theorem _root_.Topology.IsClosedEmbedding.integral_map {β} [TopologicalSpace α] [BorelSpace α]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean:1105:theorem integral_map_equiv {β} [MeasurableSpace β] (e : α ≃ᵐ β) (f : β → G) :
+
+exec
+/bin/bash -lc "grep -R -nE 'theorem .*map_restrict_preimage|def addRight|theorem .*measurePreserving_add_right|theorem .*integral_comp.*restrict' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory | head -25; tail -10 wip/dep_cxmin_strong_atomless.log; tail -8 wip/dep_mix_lim.log" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_mix_lim.lean:204:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+'dep_bernoulli_coupling_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+exec
+/bin/bash -lc "grep -R -nE 'map_restrict_preimage|measurePreserving_add_right|MeasurableEquiv.addRight' /tmp/leanproj/.lake/packages/mathlib/Mathlib | head -32; ls wip; cat ../../codex2/B/rm_prud_reform.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 84ms:
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/MeasurableEquiv.lean:25:* `MeasurableEquiv.addRight`: additive version of `MeasurableEquiv.mulRight`;
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Prod.lean:467:This should not be confused with `(measurePreserving_add_right μ g).quasiMeasurePreserving`. -/]
+AtomlessFinite.log
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+dep_cxmin_strong.log
+dep_cxmin_strong_atomless.log
+dep_mix_lim.log
+/-
+# rm:prud:reform
+The convex-profile property (H) is equivalent to convexity and third-order
+dominance consistency for law-invariant monetary risk measures.
+Here the normed real vector space represents bounded losses, the dense set
+represents simple losses, and a continuous linear support functional represents
+the expectation pairing with a subgradient. The theorem checks the convexity
+consequence of (H), using arbitrary continuous linear supports on a dense set.
+The dominance equivalence and density of simple losses in the concrete space
+are outside this statement.
+-/
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
+import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Abel
+
+namespace RMPrudReform
+
+theorem convex_of_dense_supports {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    {f : E → ℝ} (hf : Continuous f) {S : Set E} (hd : Dense S)
+    (hs : ∀ x ∈ S, ∃ l : E →L[ℝ] ℝ, ∀ y, f x + l (y - x) ≤ f y) :
+    ConvexOn ℝ Set.univ f := by
+  refine ⟨convex_univ, ?_⟩
+  intro x _ y _ a b ha hb hab
+  change f (a • x + b • y) ≤ a * f x + b * f y
+  let w := a • x + b • y
+  let X : E → E := fun z => x + (z - w)
+  let Y : E → E := fun z => y + (z - w)
+  have hc : IsClosed {z | f z ≤ a * f (X z) + b * f (Y z)} := by
+    refine isClosed_le hf ?_
+    exact (continuous_const.mul (hf.comp (continuous_const.add
+      (continuous_id.sub continuous_const)))).add
+      (continuous_const.mul (hf.comp (continuous_const.add
+        (continuous_id.sub continuous_const))))
+  have hsub : S ⊆ {z | f z ≤ a * f (X z) + b * f (Y z)} := by
+    intro z hz
+    obtain ⟨l, hl⟩ := hs z hz
+    have h₁ := mul_le_mul_of_nonneg_left (hl (X z)) ha
+    have h₂ := mul_le_mul_of_nonneg_left (hl (Y z)) hb
+    have hid : a • (X z - z) + b • (Y z - z) = 0 := by
+      have hX : X z - z = x - w := by dsimp [X]; abel
+      have hY : Y z - z = y - w := by dsimp [Y]; abel
+      rw [hX, hY, smul_sub, smul_sub, sub_add_sub_comm, ← add_smul,
+        hab, one_smul, sub_self]
+    have hlid := congrArg l hid
+    simp only [map_add, map_smul, map_zero, smul_eq_mul] at hlid
+    change f z ≤ _
+    nlinarith [congrArg (fun t : ℝ => t * f z) hab]
+  have hw := (closure_minimal hsub hc : closure S ⊆ _) (hd w)
+  simpa [X, Y, w] using hw
+
+#print axioms convex_of_dense_supports
+
+end RMPrudReform
+
+namespace RMPrudReform
+
+/-- Abstract form of the monetary Lipschitz argument. The order-unit bound
+is the usual essential-supremum norm bound on bounded losses. -/
+theorem monetary_lipschitz {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    [Preorder E] (cash : E) (ρ : E → ℝ) (hmono : Monotone ρ)
+    (hcash : ∀ x m, ρ (x + m • cash) = ρ x + m)
+    (horder : ∀ x y, x ≤ y + ‖x-y‖ • cash) :
+    LipschitzWith 1 ρ := by
+  refine LipschitzWith.of_dist_le_mul fun x y => ?_
+  have hxy := hmono (horder x y)
+  have hyx := hmono (horder y x)
+  rw [hcash] at hxy hyx
+  rw [Real.dist_eq, dist_eq_norm, NNReal.coe_one, one_mul, abs_le]
+  rw [norm_sub_rev] at hyx
+  exact ⟨by linarith, by linarith⟩
+
+theorem monetary_convex_of_dense_supports {E : Type*} [NormedAddCommGroup E]
+    [NormedSpace ℝ E] [Preorder E] (cash : E) (ρ : E → ℝ)
+    (hmono : Monotone ρ) (hcash : ∀ x m, ρ (x + m • cash) = ρ x + m)
+    (horder : ∀ x y, x ≤ y + ‖x-y‖ • cash)
+    {S : Set E} (hd : Dense S)
+    (hs : ∀ x ∈ S, ∃ l : E →L[ℝ] ℝ, ∀ y, ρ x + l (y-x) ≤ ρ y) :
+    ConvexOn ℝ Set.univ ρ :=
+  convex_of_dense_supports (monetary_lipschitz cash ρ hmono hcash horder).continuous hd hs
+
+#print axioms monetary_lipschitz
+#print axioms monetary_convex_of_dense_supports
+end RMPrudReform
+
+exec
+/bin/bash -lc "grep -R -nE 'restrict_preimage|measurePreserving_mul_right' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/{Measure,Group} | head -35; sed -n '1090,1117p' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Integral/Bochner/Basic.lean; tail -10 wip/dep_cxmin_strong_atomless.log; ls wip" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Restrict.lean:728:lemma NullMeasurable.measure_preimage_eq_measure_restrict_preimage_of_ae_compl_eq_const
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Measure.lean:98:theorem measurePreserving_mul_right (μ : Measure G) [IsMulRightInvariant μ] (g : G) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Measure.lean:106:  (measurePreserving_mul_right μ g).comp hf
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Measure.lean:230:    MeasurePreserving (· / g) μ μ := by simp_rw [div_eq_mul_inv, measurePreserving_mul_right μ g⁻¹]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Measure.lean:405:theorem measurePreserving_mul_right_inv (μ : Measure G) [IsInvInvariant μ] [IsMulLeftInvariant μ]
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Measure.lean:412:  (measurePreserving_mul_right_inv μ g).map_eq
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Group/Prod.lean:464:This should not be confused with `(measurePreserving_mul_right μ g).quasiMeasurePreserving`. -/
+    _ = ∫ x, g (φ x) ∂μ := integral_congr_ae (hφ.ae_eq_mk.symm.fun_comp _)
+    _ = ∫ x, f (φ x) ∂μ := integral_congr_ae <| ae_eq_comp hφ hfm.ae_eq_mk.symm
+
+theorem _root_.MeasurableEmbedding.integral_map {β} {_ : MeasurableSpace β} {f : α → β}
+    (hf : MeasurableEmbedding f) (g : β → G) : ∫ y, g y ∂Measure.map f μ = ∫ x, g (f x) ∂μ := by
+  by_cases hgm : AEStronglyMeasurable g (Measure.map f μ)
+  · exact MeasureTheory.integral_map hf.measurable.aemeasurable hgm
+  · rw [integral_non_aestronglyMeasurable hgm, integral_non_aestronglyMeasurable]
+    exact fun hgf => hgm (hf.aestronglyMeasurable_map_iff.2 hgf)
+
+theorem _root_.Topology.IsClosedEmbedding.integral_map {β} [TopologicalSpace α] [BorelSpace α]
+    [TopologicalSpace β] [MeasurableSpace β] [BorelSpace β] {φ : α → β} (hφ : IsClosedEmbedding φ)
+    (f : β → G) : ∫ y, f y ∂Measure.map φ μ = ∫ x, f (φ x) ∂μ :=
+  hφ.measurableEmbedding.integral_map _
+
+theorem integral_map_equiv {β} [MeasurableSpace β] (e : α ≃ᵐ β) (f : β → G) :
+    ∫ y, f y ∂Measure.map e μ = ∫ x, f (e x) ∂μ :=
+  e.measurableEmbedding.integral_map f
+
+omit hE in
+lemma integral_domSMul {G A : Type*} [Group G] [AddCommGroup A] [DistribMulAction G A]
+    [MeasurableSpace A] [MeasurableConstSMul G A] {μ : Measure A} (g : Gᵈᵐᵃ) (f : A → E) :
+    ∫ x, f x ∂g • μ = ∫ x, f ((DomMulAct.mk.symm g)⁻¹ • x) ∂μ :=
+  integral_map_equiv (MeasurableEquiv.smul ((DomMulAct.mk.symm g : G)⁻¹)) f
+
+theorem MeasurePreserving.integral_comp {β} {_ : MeasurableSpace β} {f : α → β} {ν}
+    (h₁ : MeasurePreserving f μ ν) (h₂ : MeasurableEmbedding f) (g : β → G) :
+    ∫ x, g (f x) ∂μ = ∫ y, g y ∂ν :=
+AtomlessFinite.log
+AtomlessUniform.log
+EqAtomless.log
+EqUniformLaw.log
+dep_cxmin_strong.log
+dep_cxmin_strong_atomless.log
+dep_mix_lim.log
+
+exec
+/bin/bash -lc "grep -R -nE 'theorem .*restrict_map|lemma .*restrict_map' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory | head -40; ps aux | grep -E 'lean(run| -j)|lean .*\\.lean' | cut -c1-220" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/VectorMeasure/Operations.lean:377:theorem restrict_map {f : α → β} (hf : Measurable f) {s : Set β} (hs : MeasurableSet s) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Restrict.lean:332:theorem restrict_map {f : α → β} (hf : Measurable f) {s : Set β} (hs : MeasurableSet s) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Restrict.lean:890:theorem restrict_map (μ : Measure α) (s : Set β) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Restrict.lean:910:theorem _root_.MeasurableEquiv.restrict_map (e : α ≃ᵐ β) (μ : Measure α) (s : Set β) :
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/AEMeasurable.lean:351:theorem MeasureTheory.Measure.restrict_map_of_aemeasurable {f : α → δ} (hf : AEMeasurable f μ)
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Function/Jacobian.lean:1151:theorem restrict_map_withDensity_abs_det_fderiv_eq_addHaar (hs : MeasurableSet s)
+user         1  0.0  0.0 296876 13236 ?        Ss   07:29   0:00 codex-linux-sandbox --sandbox-policy-cwd /tmp/leanwork/PROOF/LEAN2/codex3/B --command-cwd /tmp/leanwork/PROOF/LEAN2/codex3/B --permission-profile {"type"
+user         2  0.0  0.0  10352  3376 ?        S    07:29   0:00 /bin/bash -c grep -R -nE 'theorem .*restrict_map|lemma .*restrict_map' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory | head -40; ps aux | gr
+user         6  0.0  0.0   9700  2112 ?        S    07:29   0:00 grep -E lean(run| -j)|lean .*\.lean
+
+ exited 1 in 64848ms:
+exec
+/bin/bash -lc "ls -l wip; cat wip/dep_cxmin_strong_atomless.log; sed -n '906,916p' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Measure/Restrict.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+total 40
+-rw-rw-r-- 1 user user  514 Dec 11 07:29 AtomlessFinite.log
+-rw-rw-r-- 1 user user 1296 Dec 11 07:28 AtomlessUniform.log
+-rw-rw-r-- 1 user user  239 Dec 11 07:28 EqAtomless.log
+-rw-rw-r-- 1 user user  349 Dec 11 07:28 EqUniformLaw.log
+-rw-rw-r-- 1 user user 4406 Dec 11 07:29 dep_cxmin_strong.log
+-rw-rw-r-- 1 user user 4811 Dec 11 07:29 dep_cxmin_strong_atomless.log
+-rw-rw-r-- 1 user user 1005 Dec 11 07:29 dep_mix_lim.log
+-rw-rw-r-- 1 user user 1394 Dec 11 07:29 dep_mix_lim_atomless.log
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:50:11: warning: `MeasureTheory.Measure.coe_finset_sum` has been deprecated: Use `MeasureTheory.Measure.coe_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  Measure.coe_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:50:11: warning: This simp argument is unused:
+  Measure.coe_finset_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, Finset.sum_apply, Measure.dirac_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:61:0: warning: automatically included section variable(s) unused in theorem `DepStrongAtomless.mass_atom`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:76:0: warning: automatically included section variable(s) unused in theorem `DepStrongAtomless.ae_atom`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:95:0: warning: automatically included section variable(s) unused in theorem `DepStrongAtomless.E_meas`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:137:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:137:40: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:138:4: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:140:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:140:40: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:142:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:153:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:297:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:297:39: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_cxmin_strong_atomless.lean:297:43: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DepStrongAtomless.coupling_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongAtomless.coupling_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongAtomless.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongAtomless.no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongAtomless.exact_gap_atomless' depends on axioms: [propext, Classical.choice, Quot.sound]
+  rw [comap_restrict hf, preimage_image_eq _ hf.injective]
+
+end
+
+theorem _root_.MeasurableEquiv.restrict_map (e : α ≃ᵐ β) (μ : Measure α) (s : Set β) :
+    (μ.map e).restrict s = (μ.restrict <| e ⁻¹' s).map e :=
+  e.measurableEmbedding.restrict_map _ _
+
+lemma _root_.MeasurableEquiv.comap_apply (e : α ≃ᵐ β) (μ : Measure β) (s : Set α) :
+    comap e μ s = μ (e.symm ⁻¹' s) := by
+  rw [e.measurableEmbedding.comap_apply, e.image_eq_preimage_symm]
+
+exec
+/bin/bash -lc "cat wip/dep_mix_lim_atomless.log; tail -35 dep_mix_lim_atomless.lean; sed -i 's/Measure.map_restrict_preimage e.measurable measurableSet_Ioi/e.restrict_map/; s/e.integral_map/integral_map_equiv/' dep_mix_weak.lean
+printf '%s\\n' 'INFRA | AtomlessUniform.lean, AtomlessFinite.lean | AtomlessUniform.realise_atomless, AtomlessFinite.exists_label | Rebuilt wave5 atomless realisation modules under the required runner.' 'dep:cxmin:strong | PARTIAL | dep_cxmin_strong.lean + dep_cxmin_strong_atomless.lean | DepStrongAtomless.no_cx_minimum, DepStrongAtomless.exact_gap_atomless | Part (i) checked on every atomless probability space using wave5 realisation. Part (ii) still requires W1 cost transfer and the explicit perturbed law.' >> progress.txt
+../../leanrun-sb.sh \""'$PWD/dep_mix_weak.lean" > wip/dep_mix_weak.log 2>&1' in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 1 in 3864ms:
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_mix_lim_atomless.lean:32:4: error: Tactic `apply` failed: could not unify the conclusion of `ae_of_ae_map (Measurable.aemeasurable hW)`
+  ∀ᵐ (x : Ω) ∂?m.122, ?m.123 (W x)
+with the goal
+  ∀ᵐ (ω : Ω) ∂μ, (fun i ω => bernoulliFloor p i (W ω)) i ω ∈ {0, 1}
+
+Note: The full type of `ae_of_ae_map (Measurable.aemeasurable hW)` is
+  (∀ᵐ (y : ℝ) ∂Measure.map W ?m.122, ?m.123 y) → ∀ᵐ (x : Ω) ∂?m.122, ?m.123 (W x)
+
+case refine_1
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+ha : EqAtomless.Atomless μ
+n : ℕ
+p : ℝ
+hp : 0 ≤ p
+hp' : p ≤ 1
+W : Ω → ℝ
+hW : Measurable W
+hmap : Measure.map W μ = volume.restrict (Ico 0 1)
+hmap' : Measure.map W μ = bernoulliPhase
+hm :
+  ∀ (i : ℕ),
+    Measurable (bernoulliFloor p i) ∧
+      (∀ᵐ (u : ℝ) ∂bernoulliPhase, bernoulliFloor p i u ∈ {0, 1}) ∧
+        bernoulliPhase.real {u | bernoulliFloor p i u = 1} = p
+hl : ∀ᵐ (u : ℝ) ∂bernoulliPhase, ↑⌊↑n * p⌋ ≤ ∑ i ∈ Finset.range n, bernoulliFloor p i u
+i : ℕ
+⊢ ∀ᵐ (ω : Ω) ∂μ, (fun i ω => bernoulliFloor p i (W ω)) i ω ∈ {0, 1}
+'dep_bernoulli_W_atomless' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'dep_bernoulli_deficit_atomless' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+theorem dep_bernoulli_W_atomless {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+    [IsProbabilityMeasure μ] (ha : EqAtomless.Atomless μ) (n : ℕ) {p : ℝ}
+    (hp : 0 ≤ p) (hp' : p ≤ 1) :
+    IsGreatest {t : ℝ | ∃ X : ℕ → Ω → ℝ,
+      (∀ i, BernoulliMarginal μ p (X i)) ∧
+      ∀ᵐ ω ∂μ, t ≤ ∑ i ∈ Finset.range n, X i ω}
+      (↑⌊(n : ℝ)*p⌋ : ℝ) := by
+  obtain ⟨W, hW, hmap⟩ := AtomlessUniform.exists_uniform_Ico ha
+  have hmap' : μ.map W = bernoulliPhase := hmap
+  obtain ⟨hm, hl⟩ := dep_bernoulli_phase_coupling n hp hp'
+  refine ⟨⟨fun i ω => bernoulliFloor p i (W ω), fun i => ⟨(hm i).1.comp hW, ?_, ?_⟩, ?_⟩, ?_⟩
+  · apply ae_of_ae_map hW.aemeasurable
+    rw [hmap']; exact (hm i).2.1
+  · have hA : MeasurableSet {u | bernoulliFloor p i u = 1} :=
+      measurableSet_eq_fun (hm i).1 measurable_const
+    have := (hm i).2.2
+    rw [← hmap', measureReal_def, Measure.map_apply hW hA] at this
+    exact this
+  · apply ae_of_ae_map (p := fun u => (↑⌊(n : ℝ) * p⌋ : ℝ) ≤
+      ∑ i ∈ Finset.range n, bernoulliFloor p i u) hW.aemeasurable
+    rw [hmap']; exact hl
+  · rintro t ⟨X, hX, ht⟩
+    exact dep_bernoulli_coupling_optimal μ n X hX ht
+
+theorem dep_bernoulli_deficit_atomless {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)
+    [IsProbabilityMeasure μ] (ha : EqAtomless.Atomless μ) (n : ℕ) {p : ℝ}
+    (hp : 0 ≤ p) (hp' : p ≤ 1) (Wn : ℝ)
+    (hW : IsGreatest {t : ℝ | ∃ X : ℕ → Ω → ℝ,
+      (∀ i, BernoulliMarginal μ p (X i)) ∧
+      ∀ᵐ ω ∂μ, t ≤ ∑ i ∈ Finset.range n, X i ω} Wn) :
+    (n : ℝ) * p - Wn = (n : ℝ) * p - ⌊(n : ℝ) * p⌋ := by
+  rw [hW.unique (dep_bernoulli_W_atomless μ ha n hp hp')]
+
+#print axioms dep_bernoulli_W_atomless
+#print axioms dep_bernoulli_deficit_atomless
+
+exec
+/bin/bash -lc "sed -i 's/apply ae_of_ae_map hW.aemeasurable/apply ae_of_ae_map (p := fun u => bernoulliFloor p i u ∈ {0, 1}) hW.aemeasurable/' dep_mix_lim_atomless.lean
+cat >> dep_mix_lim_atomless.lean <<'EOF'
+
+/-- Bernoulli survival vanishes above one, independently of the realisation. -/
+theorem dep_bernoulli_zero_tail {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+    {X : Ω → ℝ} {p t : ℝ} (hX : BernoulliMarginal μ p X) (ht : 1 ≤ t) :
+    μ.real {ω | t < X ω} = 0 := by
+  have h : μ {ω | t < X ω} = 0 := by
+    rw [measure_eq_zero_iff_ae_notMem]
+    filter_upwards [hX.2.1] with ω hω
+    simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hω
+    rcases hω with hω | hω <;> simp only [Set.mem_setOf_eq, hω, not_lt] <;> linarith
+  simp [measureReal_def, h]
+
+#print axioms dep_bernoulli_zero_tail
+EOF
+sed -i 's/Difference from the document: none for part (i)./The Bernoulli tail is also proved identically zero above one. The p = 1\\/2\\noscillation is proved in the imported phase module. Difference from the document: none for part (i)./' dep_mix_lim_atomless.lean
+cat wip/dep_mix_weak.log" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+'dep_mix_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_tail_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_mix_weak.lean:133:34: error(lean.invalidField): Invalid field `max`: The environment does not contain `And.max`, so it is not possible to project the field `max` from an expression
+  Integrable.sub hX (integrable_const y)
+of type
+  AEStronglyMeasurable (X - fun x => y) P ∧ HasFiniteIntegral (X - fun x => y) P
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_mix_weak.lean:140:4: error: linarith failed to find a contradiction
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+P : Measure Ω
+X : Ω → ℝ
+hX : Integrable X P
+inst✝ : IsFiniteMeasure P
+y : ℝ
+h : Integrable (fun ω => max (X ω - y) 0) P
+e : ℝ ≃ᵐ ℝ := MeasurableEquiv.addRight y
+he : MeasurePreserving (⇑e) volume volume
+t : ℝ
+⊢ False
+failed
+/tmp/leanwork/PROOF/LEAN2/codex3/B/dep_mix_weak.lean:143:2: error: Tactic `apply` failed: could not unify the conclusion of `setIntegral_congr_fun
+  (MeasurableEquiv.measurable e measurableSet_Ioi)`
+  ∫ (x : ℝ) in ⇑e ⁻¹' Ioi ?m.188, ?m.174 x ∂?m.177 = ∫ (x : ℝ) in ⇑e ⁻¹' Ioi ?m.188, ?m.175 x ∂?m.177
+with the goal
+  ∫ (x : ℝ) in ⇑e ⁻¹' ⇑e ⁻¹' Ioi y, P.real {a | e x < max (X a - y) 0} ∂volume =
+    ∫ (t : ℝ) in Ioi y, mixSurvival P X t ∂Measure.map (⇑e) volume
+
+Note: The full type of `setIntegral_congr_fun (MeasurableEquiv.measurable e measurableSet_Ioi)` is
+  EqOn ?m.174 ?m.175 (⇑e ⁻¹' Ioi ?m.188) →
+    ∫ (x : ℝ) in ⇑e ⁻¹' Ioi ?m.188, ?m.174 x ∂?m.177 = ∫ (x : ℝ) in ⇑e ⁻¹' Ioi ?m.188, ?m.175 x ∂?m.177
+
+Ω : Type u_1
+inst✝¹ : MeasurableSpace Ω
+P : Measure Ω
+X : Ω → ℝ
+hX : Integrable X P
+inst✝ : IsFiniteMeasure P
+y : ℝ
+h : Integrable (fun ω => max (X ω - y) 0) P
+e : ℝ ≃ᵐ ℝ := MeasurableEquiv.addRight y
+he : MeasurePreserving (⇑e) volume volume
+hpre : ⇑e ⁻¹' Ioi y = Ioi 0
+⊢ ∫ (x : ℝ) in ⇑e ⁻¹' ⇑e ⁻¹' Ioi y, P.real {a | e x < max (X a - y) 0} ∂volume =
+    ∫ (t : ℝ) in Ioi y, mixSurvival P X t ∂Measure.map (⇑e) volume
+'mixSurvival_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_stopLoss' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+exec
+/bin/bash -lc "grep -R -nE '(lemma|theorem) Integrable\\.(pos_part|max|sup)' /tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory; ls -la .agents" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ succeeded in 0ms:
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Function/L1Space/Integrable.lean:563:theorem Integrable.sup {β}
+/tmp/leanproj/.lake/packages/mathlib/Mathlib/MeasureTheory/Function/L1Space/Integrable.lean:944:theorem Integrable.pos_part {f : α → ℝ} (hf : Integrable f μ) :
+total 4
+dr-xr-xr-x 2 user user   40 Dec 11 07:30 .
+drwxrwxr-x 8 user user 4096 Dec 11 07:30 ..
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+p='dep_mix_weak.lean'
+s=open(p).read().replace('(hX.sub (integrable_const y)).max (integrable_const 0)','(hX.sub (integrable_const y)).pos_part').replace('    linarith\\n  rw [← hpre, ← he.map_eq, e.restrict_map,\\n    integral_map_equiv]','    exact add_lt_add_iff_right y\\n  conv_rhs => rw [← he.map_eq, e.restrict_map, integral_map_equiv]\\n  rw [← hpre]')
+open(p,'w').write(s)
+PY
+for m in dep_mix_lim_atomless dep_mix_weak; do
+ if LEAN_PATH=\""'$PWD/lib" ../../leanrun-sb.sh "$PWD/$m.lean" > "wip/$m.log" 2>&1; then
+ case "$m" in
+ dep_mix_lim_atomless) printf '"'%s\\n' 'dep:mix:lim | PARTIAL | dep_mix_lim.lean + dep_mix_lim_atomless.lean | dep_bernoulli_W_atomless, dep_bernoulli_deficit_atomless, dep_bernoulli_zero_tail, dep_bernoulli_deficit_oscillation | Part (i) now on every atomless probability space; bounded-density counterexample (ii) unchecked.' >> progress.txt ;;
+ dep_mix_weak) printf '%s\\n' 'dep:mix:weak | PARTIAL | dep_mix_weak.lean | dep_mix_supremum, dep_mix_tail_sandwich, dep_mix_stopLoss | Added tail integral identity for integrable losses. Limsup and coupling remain.' >> progress.txt ;;
+ esac
+ fi
+done" in /tmp/leanwork/PROOF/LEAN2/codex3/B
+ exited 143 in 2012ms:
+turn interrupted
+tokens used
+59,468

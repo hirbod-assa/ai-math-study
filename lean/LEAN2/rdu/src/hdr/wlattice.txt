@@ -1,0 +1,23 @@
+/-
+rdu wave 2.  CLAIM rdu:wlattice (Theorem, lattice dichotomy).
+For every interval I and utility u the following are equivalent: (a) the strong form holds for u;
+(b) W_u is closed under the pointwise maximum of two elements; (c) W_u has a largest element;
+(d) (u, phi_u) is WRA.  If they fail, W_u has at least two maximal elements, and there is no largest
+weighting g with {h weighting : h <= g} contained in W_u.
+Main theorem: `LPB1.wlattice` (a conjunction of five statements: a<->b, a<->c, a<->d, two maximal elements,
+no largest g).
+Definitions against the document: `Wu I u` = {h | IsWeighting h and WRAon I u h} (= W_u); `StrongForm I u`,
+`phi I u`, `WRAon`: as in rduwcex.lean.  I is `IsInterval` (order-connected, non-empty interior), u `StrictMonoOn I`
+(continuity is not needed).  "Largest element": g in W_u with h s <= g s for all h in W_u and s in [0,1].
+Maximal elements: weakly risk averse weightings are only constrained on [0,1], so, to have a genuine partial
+order, maximality is taken in the class `Wc I u` of the members of W_u normalised by h=0 on (-inf,0) and h=1 on
+(1,inf) (every member of W_u has a normalised copy with the same values on [0,1], `can`); `Maximal (· ∈ Wc) m`
+is Mathlib's maximality for the pointwise order.  Existence of maximal elements above each h uses Zorn's lemma
+(`Wc_chain_ub`: the pointwise supremum of a chain is weakly risk averse, an epsilon argument on the finitely many
+levels of a lottery).
+The last clause: the sentence "there is no largest weighting g with {h <= g} ⊆ W_u" of the document is formalised as: there is
+no weighting g with down-set in W_u that is largest among all weightings with this property.  (Read literally,
+"no weighting g has {h <= g} ⊆ W_u" is false, e.g. g = indicator of {1}.)  The proof in the document
+("such a g would be a largest element of W_u") is then exactly the contrapositive of (c) => (a).
+Differences from the document: normalised maximal elements; the last clause as just described.
+-/

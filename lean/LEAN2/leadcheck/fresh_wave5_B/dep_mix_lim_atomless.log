@@ -1,0 +1,2 @@
+'dep_bernoulli_W_atomless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_deficit_atomless' depends on axioms: [propext, Classical.choice, Quot.sound]

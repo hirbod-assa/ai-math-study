@@ -1,0 +1,3 @@
+'EqRduTk.strictly_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduTk.not_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduTk.n_le_7_fails_env' depends on axioms: [propext, Classical.choice, Quot.sound]

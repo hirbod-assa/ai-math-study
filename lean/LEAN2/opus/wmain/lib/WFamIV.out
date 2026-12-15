@@ -1,0 +1,6 @@
+<PROOF>/LEAN2/opus/wmain/WFamIV.lean:142:8: warning: Unused tactic linter: `simp only at e0 e1` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/wmain/WFamIV.lean:168:6: warning: Unused tactic linter: `simp only at e3` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

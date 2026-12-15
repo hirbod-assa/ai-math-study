@@ -1,0 +1,1 @@
+'MixDecr2.jl_of_cone' depends on axioms: [propext, Classical.choice, Quot.sound]

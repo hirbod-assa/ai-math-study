@@ -1,0 +1,10 @@
+<PROOF>/LEAN2/opus/glue/ins/ins_cor_W_full.lean:113:48: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'InsCorWFull.cor_W_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsCorWFull.ins_cor_W_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsCorWFull.dara_implies_W_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsCorWFull.ins_cor_W_dara_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'FanO.drop5_I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_II2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_IIIa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_IIIb' depends on axioms: [propext, Classical.choice, Quot.sound]

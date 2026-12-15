@@ -1,0 +1,59 @@
+<PROOF>/LEAN2/dsspec/par1_ax.lean:431:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/dsspec/par1_ax.lean:431:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/dsspec/par1_ax.lean:498:9: warning: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/dsspec/par1_ax.lean:636:54: warning: Variable name `hφ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hφ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/dsspec/par1_ax.lean:774:12: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/dsspec/par1_ax.lean:830:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/dsspec/par1_ax.lean:832:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/dsspec/par1_ax.lean:970:65: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/dsspec/par1_ax.lean:1170:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'Par1.dep_par1_quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.dep_par1_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.dep_par1_wuvs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.bounded_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.chain_L4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.ode_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.dep_par1_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.dep_par1_wuvs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.dep_par1_quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Par1.bounded_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+/-
+rdu wave 2.  CLAIM rdu:smooth (Theorem, smoothing), the clause "piecewise linear if h is a step function"
+(the rest of the theorem is `smoothing`/`smoothing_general` in LP-B1, reproduced below).
+Main theorem: `LPB1.smoothing_general_PL`: let u be bi-Lipschitz on [a,b] (constants m <= M), h a weighting
+constant on [tau,1) (tau in [0,1)) which is a step function, i.e. h s = sum_{j<J} [tau_j <= s] gamma_j on [0,1]
+with 0 < tau_j <= 1; if (u,h) is k-WRA and not WRA there is a continuous strictly increasing weighting h' such
+that (u,h') is k-WRA, not WRA, and h' is piecewise linear.
+Definitions against the document: `BiLip`, `IsWeighting`, `kWRA`, `WRA` as in LP-B1; the step function is the
+text's right-continuous step weighting `h(p) = sum_{j: tau_j <= p} gamma_j` (0-indexed); piecewise linear
+(`PLon01`): there is a finite set B of break points such that h' is affine on every closed subinterval of [0,1]
+whose interior contains no point of B (equivalent to the usual definition, finite partition into affine pieces).
+Proof: the moving-average construction of `smoothing_general` (LP-B1; replaces the ramps of the text); the
+average of a step function is affine between its jump points and their translates (`avg_step_affine`), the
+other summands are `hc` (max of two affine functions) and affine ramps (`hη` below/above theta).
+Differences from the document: the construction is the moving average, not the ramp of the written proof; the
+hypotheses right-continuity and finiteness of discontinuities are implicit in the step form.
+-/

@@ -1,0 +1,4 @@
+'EqEuT2bFull.indep_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.ce_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.T2b' depends on axioms: [propext, Classical.choice, Quot.sound]

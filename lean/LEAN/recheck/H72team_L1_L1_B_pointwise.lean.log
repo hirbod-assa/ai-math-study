@@ -1,0 +1,2 @@
+'L1B.tangent_pp_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1B.tangent_pp_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

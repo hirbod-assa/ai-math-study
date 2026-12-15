@@ -1,0 +1,3 @@
+'DepGauss.mills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.strictConvexOn_gInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.Phi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

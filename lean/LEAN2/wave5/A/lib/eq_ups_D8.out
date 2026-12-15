@@ -1,0 +1,57 @@
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:57:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:57:45: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:63:35: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:76:46: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:80:21: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:57:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.succ_ne_zero, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:99:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:104:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'EqUpsD8.alloc_utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD8.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD8.no_jackpot_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD8.dominating_not_jackpot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsD8.exists_PO_not_jackpot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqTK.wTK_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/wave5/A/eq_ups_D8.lean:155:57: warning: `single_mem_stdSimplex` has been deprecated: Use `Convexity.StdSimplex.single` instead
+
+Note: The updated constant has a different type:
+  {X : Type u_2} →
+    {R : Type u} →
+      [inst : PartialOrder R] → [inst_1 : Semiring R] → [IsStrictOrderedRing R] → X → Convexity.StdSimplex R X
+instead of
+  ∀ (𝕜 : Type u_2) {ι : Type u_1} [inst : Semiring 𝕜] [inst_1 : PartialOrder 𝕜] [inst_2 : Fintype ι]
+    [inst_3 : DecidableEq ι] [ZeroLEOneClass 𝕜] (i : ι), Pi.single i 1 ∈ stdSimplex 𝕜 ι
+'EqUpsD8.D8_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+<PROOF>/LEAN2/rm/rm_prud_ex.lean:83:78: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/rm/rm_prud_ex.lean:72:8: warning: Unused tactic linter: `simp only [Matrix.head_cons]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RmPrudEx.rho_pc_not_consistent_c_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.iii_empty_subdifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.rhoM_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

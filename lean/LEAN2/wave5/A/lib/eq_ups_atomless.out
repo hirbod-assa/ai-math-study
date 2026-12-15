@@ -1,0 +1,2 @@
+'EqUpsAtomless.R3_of_atomless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsAtomless.D8_of_atomless' depends on axioms: [propext, Classical.choice, Quot.sound]

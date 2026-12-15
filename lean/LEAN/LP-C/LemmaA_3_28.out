@@ -1,0 +1,3 @@
+$ cd <lake-project> && lake env lean <PROOF>/LEAN/LP-C/LemmaA_3_28.lean
+'LPC.LemmaA.lemmaA' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit status: 0

@@ -1,0 +1,32 @@
+<PROOF>/LEAN2/ri2/ri_T1d.lean:129:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/ri2/ri_T1d.lean:129:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/ri2/ri_T1d.lean:129:42: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/ri2/ri_T1d.lean:278:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/ri2/ri_T1d.lean:243:17: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hf, hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/ri2/ri_T1d.lean:312:8: warning: Unused tactic linter: `simp only [smul_eq_mul] at hlin hmul` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RiT1d.T1d_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiT1d.T1d_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiT1d.T1d_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiT1d.inv_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RiLog.logform_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 time=4s

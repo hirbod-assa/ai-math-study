@@ -1,0 +1,3 @@
+'RmSubmodEx.rm_submod_example_structural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmodEx.rho_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmodEx.rho_cashAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]

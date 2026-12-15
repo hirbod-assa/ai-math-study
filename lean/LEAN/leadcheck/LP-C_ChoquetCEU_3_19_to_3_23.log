@@ -1,0 +1,33 @@
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:861:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:867:23: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:917:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:943:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:993:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean:998:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'LPC.Choquet.theoremE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.corCP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.twoIndividuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.twoStatesTwoIndividuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.chq_eq_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.FP_iff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPC.Choquet.CP_iff_real' depends on axioms: [propext, Classical.choice, Quot.sound]

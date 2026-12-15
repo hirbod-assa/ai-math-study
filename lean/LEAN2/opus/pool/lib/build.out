@@ -1,0 +1,16 @@
+rm_pool_thm_base exit=0
+PoolCore exit=0
+PoolProb exit=0
+'RMPoolReal.one_var_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolReal.concaveOn_Ioo_of_locally_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolReal.Ftocstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolReal.cstar_four_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.spe_implies_cstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.spe_to_spm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.spm_to_p3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.p3_to_p4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.four_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPoolProb.necessity_cstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPool.tranche_pool_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPool.four_window_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+done

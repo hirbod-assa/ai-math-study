@@ -1,0 +1,22 @@
+/-
+Subject agg, Lean wave 2: agg:thm:T2 (dual aggregation theorem) and agg:cor:T2c.
+agg:thm:T2  X=[0,1], individuals V_{id,w_i}, society V_{u0,w0}, u0 continuous, all w continuous and
+  strictly increasing. (a) PI and WP iff u0 = alpha x + beta, alpha>0, and w0 = sum a_i w_i with a in
+  the simplex. (b) SP iff this is possible with all a_i>0.                     AggT2.T2_a, T2_b
+agg:cor:T2c  u : X -> R with a nondegenerate interval as range, u0 arbitrary: PI and WP iff
+  u0 = alpha u + beta, alpha>0, and w0 in conv{w_i}; SP iff positive weights.  AggT2.T2c_a, T2c_b
+Definitions against the document:
+ * A finitely supported lottery on X is a finite family of outcomes x : Fin r -> X with
+   probabilities p (repetitions allowed; the value depends only on the induced distribution).
+ * `AggRDU.V (u o x) w p` is its rank-dependent value (see AggRDU.V_ordered: the increment form).
+ * `CW w`: w(0)=0, w(1)=1, continuous and strictly increasing on [0,1].
+ * `PIX`, `WPX`, `SPX` (= PI and the strict part) are the Pareto conditions on all such lotteries.
+ * `Rep ... a`: u0 = alpha u + beta (alpha>0), a in the standard simplex, w0 = sum a_i w_i on [0,1].
+Differences:
+ * T2 is obtained as the special case of T2c; continuity of u0 is not used.
+ * (b) assumes n >= 1.
+Proof route: as in the supplement; local affinity uses LP-C Lemma A (copied below); Farkas is
+replaced by Hahn-Banach separation; Step 4 by the finite intersection property; for (b) the vector
+y is written directly as a finite combination of (w_i(t))_i and a grid containing these points is
+used (no kernel-minimising grid).
+-/

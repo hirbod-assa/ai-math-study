@@ -1,0 +1,2 @@
+'AmbWitness.triangle_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbWitness.triangle_second' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+<PROOF>/LEAN/LP-DEA/E520_WhoServes.lean:190:19: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-DEA/E520_WhoServes.lean:190:34: warning: Variable name `h2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LPDEA.E520.cheaper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.served1_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.served2_cond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.wins1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.wins2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.psi_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.tranches_cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.tranches_cheaper_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.tranches_served' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPDEA.E520.same_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

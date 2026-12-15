@@ -1,0 +1,33 @@
+/-
+Subject agg (aggregating rank-dependent and Choquet preferences), Lean wave 2.
+Claims in this file:
+ * agg:ex:noR      -- n=2, u1=u2=(3,2,1,0), w1=id, w2=t^2, u0=u1, w0=(w1+w2)/2: V0=(V1+V2)/2, so
+                      SP holds, yet w0 differs from w1 and from w2.            AggSmall.NoR.noR
+ * agg:ex:mn1      -- n=2, m=3, u1=(3,1,0), u2=(3,2,0), w1=w2=id, u0=u1+u2, w0=t+c t(1-t), c=+-1/5:
+                      SP, u0=u1+u2 is the only affine representation, w0<>id.  AggSmall.Mn1.mn1
+ * agg:ex:PIspan   -- n=3, m=5: gaps span R^3, (R) fails, V0=V3+sqrt(V1-V2), PI, not affine, WP
+                      fails on the exact pair of the supplement.               AggSmall.PIspan.PIspan
+ * agg:prop:T2sharp-- (i) |X|=2: SP for every strictly increasing w0; (ii) two-outcome lotteries do
+                      not suffice.                        AggSmall.T2sharp.part_i, part_ii_*
+ * agg:ex:binary   -- X={0,1}^2, u_i=x_i, w1=t^2, w2=(t+t^2)/2, EU society x1+x2: SP.
+                                                                               AggSmall.Binary.binary
+ * agg:prop:mirror -- u0,u1 anticomonotone, u2=u0-u1: V_{u0,w}=V_{u1,dual w}+V_{u2,w}.
+                                                                               AggSmall.Mirror.mirror
+Definitions against the document:
+ * A lottery on a finite outcome set is p >= 0 with sum 1 (`IsLottery`); outcomes of zero
+   probability are allowed.
+ * `AggRDU.V u w p` is the rank-dependent value written without choosing an ordering:
+   sum over utility levels v of v*(w(P(u>=v)) - w(P(u>v))). `V_ordered` proves it equals the
+   increment form along ANY ordering with u nonincreasing, `V_gaps` that it equals the document's
+   defining formula u(y_r)+sum (u(y_k)-u(y_{k+1})) w(P_k), and `V_equiv` that relabelling does not
+   matter.
+ * PI, WP, SP are written out in each statement, over all lotteries on the finite X.
+Differences from the documents:
+ * mn1: the proof avoids the integral of the gradient (exact secant identity instead).
+ * mn1/noR/PIspan/binary: nothing weaker; the instance data are those of the claim.
+ * PIspan: "not affine" is proved as: no beta, b satisfy the identity on all lotteries.
+ * T2sharp(i): proved for every n; PI part uses n>=1. T2sharp(ii): a two-outcome lottery is a pair
+   of outcomes x>=y (any reals, so in particular in [0,1]) with probabilities p; sure outcomes are
+   included. WP is also proved.
+ * mirror: proved for an arbitrary function w (monotonicity and w(0)=0, w(1)=1 are not used).
+-/

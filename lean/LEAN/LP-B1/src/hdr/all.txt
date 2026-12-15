@@ -1,0 +1,13 @@
+/-
+LP-B1 combined file: all results of this role in one file (same content as the individual files
+LPB1_Lem2_10_Cut.lean, LPB1_Lem2_08_MergeSplit.lean, LPB1_Thm2_07_ConvexRegions.lean,
+LPB1_Thm2_09_ThreeOutcomes.lean, LPB1_Thm2_11_Smoothing.lean, see their headers).
+CREDIT result: Part B, Lemma 2.8, Theorem 2.7, Theorem 2.9, Lemma 2.10, Theorem 2.11 (partB.tex l.63-91).
+Statement in words: see the individual files.
+Lean statement: `cut_lemma`, `cut_lemma_gap`, `merge_lemma`, `split_lemma`, `thmA_a`, `thmA_b`,
+  `thmA_WRA_iff`, `thmB`, `thmB_3WRA`, `thmB_S`, `thmB_RS`, `smoothing`, `smoothing_general`,
+  fidelity bridge `V_eq_credit`, `V_ofCredit`.
+@COMMON@
+Proof route: see the individual files.
+Not covered: Theorem 2.11's clause "piecewise linear if h is a step function".
+-/

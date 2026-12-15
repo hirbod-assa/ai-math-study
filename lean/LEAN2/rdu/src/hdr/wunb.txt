@@ -1,0 +1,16 @@
+/-
+rdu wave 2.  CLAIM rdu:wunb (Theorem, convex utilities on unbounded intervals).
+For a convex utility u on an interval I unbounded above or below the strong form holds; moreover on
+I=[a,inf), phi_u(p)=inf_{x>a} R(a,x,p) and on I=(-inf,b], phi_u(p)=inf_{y<b} R(y,b,p) for p in (0,1).
+Main theorems: `LPB1.wunb_above`, `LPB1.wunb_below` (strong form), `LPB1.wunb_formula_above`,
+`LPB1.wunb_formula_below`.
+Definitions against the document: `Rr`, `phi I u`, `StrongForm I u`, `IsInterval`, `Lottery`, `V`, `gap`,
+`IsWeighting` as in rduwcex.lean/LP-B1.  `UnboundedAbove I`: for every M there is x in I with M<x
+(`UnboundedBelow` dually).  u is `StrictMonoOn` I, `ContinuousOn` I and `ConvexOn ℝ I`.  The formulas are
+stated for I = Set.Ici a and I = Set.Iic b.
+Proof: strong form from `wthree_b` (and its mirror `iic_dom`) applied on [min X, inf) (resp. (-inf, max X]);
+the formula by building the weighting rho(p) = inf_{x>a} R(a,x,p) (`rhoP`), using the same two-value
+reduction (`ici_dom`/`iic_dom`) to show that rho is weakly risk averse on pairs.
+Differences from the document: none (the Lean statements are for a general interval resp. for the two
+half-line types, as in the text).
+-/

@@ -1,0 +1,5 @@
+'WMain.Chk.rdu_wmain_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.main_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.Chk.H0_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.Chk.IV_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LPB1.wcts_i_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.wcts_i_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.wcts_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.wcts_iii_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'EqRduPrice.quantile_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduPrice.profitable_bet' depends on axioms: [propext, Classical.choice, Quot.sound]

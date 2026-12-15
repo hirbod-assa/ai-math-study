@@ -1,0 +1,76 @@
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:34:0: warning: automatically included section variable(s) unused in theorem `RiLog.P3_i`:
+  hij
+  hjk
+  hik
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hij hjk hik in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:35:0: warning: automatically included section variable(s) unused in theorem `RiLog.P3_j`:
+  hjk
+  hik
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hjk hik in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:36:0: warning: automatically included section variable(s) unused in theorem `RiLog.P3_k`:
+  hij
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hij in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:53:74: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:71:0: warning: automatically included section variable(s) unused in theorem `RiLog.P3_outside`:
+  hjk
+  hik
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hjk hik in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:194:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:194:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:198:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:198:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:199:10: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:180:42: warning: This simp argument is unused:
+  hrat0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp, add_zero, hχ, hderivΦ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:196:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hik]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/ri2/lib/RiLog.lean:197:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

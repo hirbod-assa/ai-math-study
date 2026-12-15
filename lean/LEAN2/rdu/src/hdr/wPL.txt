@@ -1,0 +1,17 @@
+/-
+rdu wave 2.  CLAIM rdu:wPL (Theorem, piecewise-linear utilities).
+For u piecewise linear on [c_0,c_n] with knots c_0<...<c_n (any shape) and a weighting h:
+WRA iff (i) V_h(X) <= u(E X) for every X with values in the knots C and (ii) for every convex kink c_j
+(sigma_{j-1} < sigma_j) V_h(X) <= u(c_j) for every X with values in C u {z}, z in I, E X = c_j.  In
+particular WRA iff it holds for lotteries with values in the knots plus one free point (at most n+2 values).
+Main theorems: `LPB1.wPL`, `LPB1.wPL_free`.
+Definitions against the document: `PLdata u n c σ` says: c is strictly increasing on 0..n, the slopes
+σ j are positive and u t = u (c j) + σ j (t - c j) on [c j, c (j+1)] (so u is continuous, strictly
+increasing, piecewise linear with knot set `P.knots = {c 0,...,c n}`); convex kink at c_j (0<j<n) means
+σ (j-1) < σ j.  `WRA`, `gap`, `V`, `Lottery` as in LP-B1.
+Proof: extremal maximiser of Γ(y)=sum w_i u(y_i) - u(sum p_i y_i) among ordered vectors (largest sum of
+squares): two distinct non-knot blocks can be moved in opposite directions along which Γ has non-negative
+second difference (`two_blocks`), and one non-knot block whose mean is not a convex kink can be moved
+(`one_block`, u is mid-concave at the mean).  The polytope-vertex argument of the text is thus replaced.
+Differences from the document: none.
+-/

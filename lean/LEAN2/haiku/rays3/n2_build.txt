@@ -1,0 +1,6 @@
+'FanRays2.listed_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanRays2.complete_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanRays2.count_listed' does not depend on any axioms
+'FanRays2.listed_nodup' does not depend on any axioms
+'FanRays2.listed_are_found' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

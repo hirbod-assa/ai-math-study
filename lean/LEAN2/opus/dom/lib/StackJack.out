@@ -1,0 +1,25 @@
+<PROOF>/LEAN2/opus/dom/StackJack.lean:15:0: warning: automatically included section variable(s) unused in theorem `StackJack.rho_ind_gen`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/dom/StackJack.lean:56:28: warning: Variable name `hbdd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hbdd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/dom/StackJack.lean:90:15: warning: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+<PROOF>/LEAN2/opus/dom/StackJack.lean:90:29: warning: This simp argument is unused:
+  ofPred_forall
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [setOf_forall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StackJack.V_eq_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackJack.H_attained_of_usc' depends on axioms: [propext, Classical.choice, Quot.sound]

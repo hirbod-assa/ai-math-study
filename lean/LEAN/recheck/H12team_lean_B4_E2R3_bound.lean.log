@@ -1,0 +1,9 @@
+<PROOF>/H12team/lean/B4_E2R3_bound.lean:25:36: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K1B4.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B4.bound_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K1B4.not_concave' depends on axioms: [propext, Classical.choice, Quot.sound]

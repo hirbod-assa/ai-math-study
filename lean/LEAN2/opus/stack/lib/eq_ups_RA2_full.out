@@ -1,0 +1,5 @@
+<PROOF>/LEAN2/opus/stack/eq_ups_RA2_full.lean:170:44: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'EqUpsRA2Full.eq_ups_RA2_full' depends on axioms: [propext, Classical.choice, Quot.sound]

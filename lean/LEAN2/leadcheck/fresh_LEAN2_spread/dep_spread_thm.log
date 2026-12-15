@@ -1,0 +1,18 @@
+<PROOF>/LEAN2/spread/dep_spread_thm.lean:81:33: warning: Variable name `π` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _π
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Spread.dep_spread_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_closed_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_one_over_q_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_example_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_example_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.spread_closed_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.VaR_sum_intervalIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.dep_spread_counter_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.counter_ES_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spread.RU_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+  Behavioural framework (shared with the other LP-B2 files; CREDIT partB.tex lines 123-126; note H9-note.tex
+  Section "First-order condition", lines 1270-1298):
+  * Action sets are Fin m (any finite set, up to relabelling). Payoffs u : Fin m -> Fin n -> R.
+  * Policy n m: a finite family (K atoms) of triples (weight p_k, posterior gamma_k, action act_k). A posterior may
+    occur several times with different actions, so this represents exactly a finite-support distribution of
+    posteriors together with a (mixed) action rule sigma(.|gamma); zero weights are allowed.
+  * Feasible mu pi: p_k >= 0, sum p_k = 1, gamma_k in the closed simplex, sum p_k gamma_k = mu (pi in R(mu),
+    Bayes plausibility). val H mu u pi = sum_k p_k (gamma_k . u_{act k}) - (sum_k p_k H(gamma_k) - H(mu)):
+    expected payoff minus the UPS cost K_H. Optimal H mu u pi: feasible and val maximal among feasible policies.
+  * Pr mu pi a w = mu_w^{-1} sum_{k: act k = a} p_k gamma_k(w) (the choice rule P(a|w)); Pa pi a = sum_{k: act k = a}
+    p_k (= sum_w mu_w P(a|w) for feasible pi, lemma Pa_eq); rev mu pi a w = mu_w P(a|w)/P(a) (revealed posterior).
+    "a chosen" is 0 < Pa pi a. "Optimal policy with interior posteriors" = optimal policy whose positive-weight
+    posteriors lie in the open simplex S n (the note's "problem with interior optimal posteriors", line 1274).
+  * F H w x := H x + sum_v x_v D_{wv}H(x); theorem F_eq_partial_Hhat (in T223_logit_shannon.lean) proves that this
+    is the partial derivative d_w Hhat of the homogeneous extension, as in the paper.
+  * Proved framework results: foc (note Lemma lem:foc3(1): at an optimum with interior posteriors there is theta
+    with u_{act k} - F(gamma_k) = theta for every positive-weight atom), foc_rev (each chosen action has one
+    posterior, equal to the revealed posterior, and u_a - F(gamma^a) = theta), tangent_optimal (lem:foc3(2):
+    in the problem u_a = F(x^a) + eta with prior sum q_a x^a the canonical policy is optimal, and a feasible
+    policy is optimal iff every positive-weight atom with action a has posterior x^a), two_point_problem
+    (the two-action test problems used in the proofs). The FOC is proved directly by two perturbations of an
+    optimal policy (moving two posteriors along e_w - e_v with the mean kept; moving weight between two atoms),
+    not through the note's Lemma L:foc.

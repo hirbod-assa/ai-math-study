@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/codex2/A/eq_layer_cex_two.lean:50:26: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/codex2/A/eq_layer_cex_two.lean:201:27: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EqLayerCexTwo.g_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerCexTwo.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerCexTwo.rho_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerCexTwo.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqLayerCexTwo.identity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/opus/red/eq_ups_red_full.lean:105:0: warning: automatically included section variable(s) unused in theorem `EqUpsRedOpus.div_mul_cancel_fun`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EqUpsRedOpus.hull_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.jackpot_rdu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.wg_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRedOpus.eq_ups_red_full' depends on axioms: [propext, Classical.choice, Quot.sound]

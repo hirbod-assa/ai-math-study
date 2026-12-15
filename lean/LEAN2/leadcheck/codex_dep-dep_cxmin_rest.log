@@ -1,0 +1,2 @@
+'dep_cxmin_gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_cxmin_gap_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]

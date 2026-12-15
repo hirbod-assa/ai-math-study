@@ -1,0 +1,3 @@
+'Amb.dim_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Amb.dim_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

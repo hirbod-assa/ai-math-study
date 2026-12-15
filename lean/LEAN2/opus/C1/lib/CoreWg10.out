@@ -1,0 +1,1 @@
+'EqUpsC1.wg10_core' depends on axioms: [propext, Classical.choice, Quot.sound]

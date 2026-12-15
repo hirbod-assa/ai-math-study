@@ -1,0 +1,2 @@
+'InsC4.no_SPNE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsC4.efficient_not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+InsB56a exit=0 t=33s
+B56Base exit=1 t=3s
+B56Base exit=0 t=34s
+B56Exist exit=1 t=4s
+B56Exist exit=1 t=4s
+B56Exist exit=1 t=4s
+B56Exist exit=0 t=3s
+B56NPlayer exit=1 t=4s
+B56NPlayer exit=0 t=4s
+B56Below exit=1 t=3s
+B56Below exit=1 t=3s
+B56Below exit=1 t=4s
+B56Below exit=1 t=5s
+B56Below exit=0 t=5s
+ins_prop_B56_full exit=1 t=4s
+ins_prop_B56_full exit=0 t=4s

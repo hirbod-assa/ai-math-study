@@ -1,0 +1,6 @@
+# label | verdict | file | theorem names | note
+# Recheck (10 Dec 2026): from <lake-project> run nice lake env lean -j 1 -M 7000 <absolute-file>.
+# Lean 4.35.0 returned exit 0 with no warnings for all three files. The corresponding .out files contain the raw checks.
+# The 12 printed axiom reports list only propext, Classical.choice, and Quot.sound.
+ri:uniq | FULL | ri_uniq.lean | DeferredRI.representation_unique, DeferredRI.block_uniqueness, DeferredRI.entropy_coefficient_unique | Closed simplex in cell-mass and conditional coordinates. Affine ambiguity, converse compensation, and uniqueness of the entropy coefficient checked.
+ri:T4 | PARTIAL | ri_T4.lean, ri_T4_general.lean | DeferredRI.Closedness.rootGenerator_exists_optimum, rootGenerator_strictConvex, rootGenerator_not_closed, rootExample_optimal, quadraticGenerator_strictConvex, quadratic_no_optimum, DeferredRI.Closedness.General.closed_hull_contact_transfer, boundary_menu_no_optimum, failed_hull_contact_no_optimum | Part (iii) fully checked. In (i) the transfer is checked given existence of the hull optimum and affine payoff bound. In (ii) the two-action construction is checked given the effective-domain properties of the hull and the supporting payoffs. The general hull, optimizer, and support existence steps remain pending.

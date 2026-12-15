@@ -1,0 +1,7 @@
+'L1F.sum_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.phi_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.U_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.U_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.machina_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1F.B_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

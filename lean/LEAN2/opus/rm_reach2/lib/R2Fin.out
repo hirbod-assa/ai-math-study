@@ -1,0 +1,77 @@
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:41:13: warning: `MeasureTheory.Measure.coe_finset_sum` has been deprecated: Use `MeasureTheory.Measure.coe_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  Measure.coe_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:38:0: warning: automatically included section variable(s) unused in theorem `RMReach2.fmS_univ`:
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:41:13: warning: This simp argument is unused:
+  Measure.coe_finset_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fmS]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:51:18: warning: `MeasureTheory.Measure.coe_finset_sum` has been deprecated: Use `MeasureTheory.Measure.coe_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  Measure.coe_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:47:0: warning: automatically included section variable(s) unused in theorem `RMReach2.map_fmS`:
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:68:18: warning: `MeasureTheory.Measure.coe_finset_sum` has been deprecated: Use `MeasureTheory.Measure.coe_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  Measure.coe_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:88:62: warning: This simp argument is unused:
+  Set.compl_subset_compl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:89:62: warning: This simp argument is unused:
+  Set.compl_subset_compl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:100:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:100:17: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:130:60: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:131:38: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/rm_reach2/R2Fin.lean:151:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

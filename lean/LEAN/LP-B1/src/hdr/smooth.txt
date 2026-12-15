@@ -1,0 +1,27 @@
+/-
+CREDIT result: Part B, Theorem 2.11 (pB:smooth), partB.tex l.87-91.
+Statement in words: let u be bi-Lipschitz on I and h right-continuous with finitely many discontinuities
+  and constant on [τ,1) for some τ < 1.  If (u,h) is k-WRA and not WRA, there is a continuous strictly
+  increasing weighting h' (piecewise linear if h is a step function) such that (u,h') is k-WRA and not WRA.
+Lean statement: `LPB1.smoothing` (CREDIT hypotheses), `LPB1.smoothing_general` (same conclusion without
+  right-continuity and without finiteness of the discontinuities; h any weighting constant on [τ,1),
+  τ ∈ [0,1)).  Lemmas: `ramp_kWRA` (note Lemma S1), `hc_WRA` (note Lemma S3), `lift_bound`, `avg_*`.
+  FULL for the existence of a continuous strictly increasing h'; the parenthetical "piecewise linear if h
+  is a step function" is NOT covered (see below).
+  Hypotheses: `BiLip a b m M u` (0 < m ≤ M, m(x-y) ≤ u x - u y ≤ M(x-y) for y < x in I; note assumption
+  (B), l.472); `IsWeighting h`; right-continuity `∀ s ∈ [0,1), ContinuousWithinAt h (Ici s) s`; finiteness of
+  {s ∈ [0,1] : h not continuous at s within [0,1]}; `∀ s s' ∈ [τ,1), h s = h s'` with τ < 1; `kWRA k`;
+  `¬ WRA`.  Conclusion: `ContinuousOn h' [0,1] ∧ StrictMonoOn h' [0,1] ∧ IsWeighting h' ∧ kWRA k ∧ ¬WRA`.
+@COMMON@
+Proof route: note H8-note.tex Theorem thm:S and its proof, l.476-535: Step 1 = Lemma S1 (ramp into 1,
+  l.488-497) as in the note; Step 3 = Lemma S3 (h_c = max(λs, 1-(1-s)/λ) is WRA, l.508-518) as in the note;
+  Step 4 (moving mass η from x_1 to x_n, parameters as (P3),(P4)) as in the note.  DIFFERENCE: Step 2
+  (note Lemma S2, ramps after the jumps, l.499-506, which uses right-continuity and finitely many jumps) is
+  replaced by a moving average h_η(s) = (1/η)∫_{s-η}^{s} h for s ≤ θ = 1-η1 and h_η = h̃ (the S1 ramp) on
+  [θ,1]; it has the two properties the note uses (h_η ≤ h̃ and h_η(s+η) ≥ h(s)) and is continuous and
+  non-decreasing for any weighting h.  Hence the right-continuity and finite-discontinuity hypotheses of
+  CREDIT are not needed (they are kept in `smoothing` only for fidelity).
+Not covered: the clause "(piecewise linear if h is a step function)": the h' built here is not shown to be
+  piecewise linear (the moving average of a step function is piecewise linear, but this is not formalised),
+  and the note's specific h' (min-ramps, l.502) is not the one constructed.
+-/

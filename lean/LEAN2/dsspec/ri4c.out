@@ -1,0 +1,2 @@
+'DeferredRI.RIT4c.supgrad_relint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.RIT4c.supgrad_relint_euclid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,35 @@
+DegDD exit=1 t=1984s Sat Dec 12 10:00:55 AM GMT 2026
+DegDD exit=1 t=6s Sat Dec 12 11:34:35 GMT 2026
+DegDD exit=0 t=8s Sat Dec 12 11:34:59 GMT 2026
+DegU exit=1 t=6s Sat Dec 12 11:35:05 GMT 2026
+DegDD exit=0 t=6s Sat Dec 12 11:48:02 AM GMT 2026
+DegU exit=1 t=11s Sat Dec 12 11:48:20 AM GMT 2026
+DegU exit=1 t=424s Sat Dec 12 11:56:08 AM GMT 2026
+DegU exit=0 t=64s Sat Dec 12 11:57:48 AM GMT 2026
+DegOnlyIf exit=0 t=184s Sat Dec 12 12:00:57 PM GMT 2026
+DegPower exit=1 t=4s Sat Dec 12 12:01:06 PM GMT 2026
+DegPower exit=0 t=4s Sat Dec 12 12:04:05 PM GMT 2026
+DegDisc exit=1 t=5s Sat Dec 12 12:04:13 PM GMT 2026
+DegDisc exit=1 t=6s Sat Dec 12 12:06:55 PM GMT 2026
+DegDisc exit=1 t=12s Sat Dec 12 12:09:57 PM GMT 2026
+DegDisc exit=0 t=466s Sat Dec 12 12:18:59 PM GMT 2026
+DegStep exit=1 t=7s Sat Dec 12 12:19:08 PM GMT 2026
+DegStep exit=0 t=7s Sat Dec 12 12:19:20 PM GMT 2026
+DegPath exit=0 t=9s Sat Dec 12 12:19:30 PM GMT 2026
+DegShift exit=1 t=3s Sat Dec 12 12:22:40 PM GMT 2026
+DegShift exit=1 t=3s Sat Dec 12 12:22:54 PM GMT 2026
+DegShift exit=0 t=3s Sat Dec 12 12:23:00 PM GMT 2026
+DegReg exit=1 t=63s Sat Dec 12 12:25:43 PM GMT 2026
+DegReg exit=1 t=21s Sat Dec 12 12:26:10 PM GMT 2026
+DegReg exit=0 t=22s Sat Dec 12 12:26:34 PM GMT 2026
+DegIf exit=0 t=5s Sat Dec 12 12:27:57 PM GMT 2026
+DegIf2 exit=1 t=159s Sat Dec 12 12:31:15 PM GMT 2026
+DegIf2 exit=0 t=245s Sat Dec 12 12:35:22 PM GMT 2026
+DegIf3 exit=0 t=94s Sat Dec 12 12:37:13 PM GMT 2026
+DegSub exit=1 t=214s Sat Dec 12 12:43:59 PM GMT 2026
+DegSub exit=75 t=2401s Sat Dec 12 01:24:29 PM GMT 2026
+DegSub exit=1 t=784s Sat Dec 12 01:37:37 PM GMT 2026
+DegSub exit=0 t=4s Sat Dec 12 01:51:43 PM GMT 2026
+DegCounter exit=1 t=4s Sat Dec 12 01:51:52 PM GMT 2026
+DegCounter exit=0 t=3s Sat Dec 12 01:52:24 PM GMT 2026
+DegResult exit=0 t=3s Sat Dec 12 01:52:48 PM GMT 2026

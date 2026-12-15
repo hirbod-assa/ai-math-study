@@ -1,0 +1,2 @@
+'InsS.band_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsS.Z_interval_in_K' depends on axioms: [propext, Classical.choice, Quot.sound]

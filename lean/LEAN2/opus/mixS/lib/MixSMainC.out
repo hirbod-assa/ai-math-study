@@ -1,0 +1,74 @@
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:45:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.lintegral_Rest`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:51:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.Rest_apply`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:91:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.m_τ`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:119:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.A_le_restrict`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:130:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.smul_mono`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:140:53: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:145:53: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:151:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.L1sq`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:154:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.gbar_nonneg`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:196:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.cdom_ge1`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:197:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.cdom_ge2`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:308:0: warning: automatically included section variable(s) unused in theorem `MixSO.MEH.C_toReal`:
+  H
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/mixS/MixSMainC.lean:308:70: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

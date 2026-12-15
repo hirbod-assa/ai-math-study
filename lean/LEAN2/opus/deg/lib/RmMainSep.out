@@ -1,0 +1,2 @@
+'RmMain.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.u3_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]

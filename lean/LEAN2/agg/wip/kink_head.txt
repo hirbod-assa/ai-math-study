@@ -1,0 +1,12 @@
+/-
+Subject agg, Lean wave 2: agg:prop:kink (a positive derivative is needed).
+(i) n=2, u1=(15,12,1,0), u2=(5,4,3,0), (R) holds; w1 piecewise linear with slopes 1/2,3/2, w2 with
+    slopes 3/2,1/2 (break at 1/2), w0=id, u0=u1+u2: V0=min(2V1+2/3 V2, 2/3 V1+2V2), SP, although
+    w0<>w_i and a=(1,1) is the unique representation.                      AggKink.kink_i
+(ii) composing the three with theta(t)=1/2+4(t-1/2)^3 gives C^1 strictly increasing weighting
+    functions with derivative zero only at 1/2, for which SP still holds.  AggKink.kink_ii
+Definitions: `AggRDU.V` is the rank-dependent value (see V_gaps); `Good w`: w has a derivative
+everywhere which is continuous, zero at 1/2 and positive elsewhere, w strictly increasing on [0,1],
+w(0)=0, w(1)=1. The unique representation is the same in (ii) since the utilities are unchanged.
+Differences: none (derivatives are taken on the whole line, which implies the statement on [0,1]).
+-/

@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/opus/dom/DomEnvBase.lean:31:65: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/dom/DomEnvBase.lean:74:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'DomEnvBase.wb_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DomEnvBase.rho_eq_env_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]

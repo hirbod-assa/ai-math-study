@@ -1,0 +1,49 @@
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:109:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:117:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:142:18: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:149:22: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:190:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:190:36: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:239:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:239:55: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:319:48: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵d̵i̵f̵f̵S̲e̲t̲.̲m̲e̲m̲_̲s̲d̲i̲f̲f̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_ii_atoms.lean:349:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'DepStrongIIAtoms.exists_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongIIAtoms.lt_quantile_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongIIAtoms.backward_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongIIAtoms.backward'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongIIAtoms.no_stoploss_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongIIAtoms.no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

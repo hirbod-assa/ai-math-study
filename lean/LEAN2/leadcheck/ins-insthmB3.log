@@ -1,0 +1,62 @@
+<PROOF>/LEAN2/ins/insthmB3.lean:140:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:140:46: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:140:58: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:147:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:147:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:147:58: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:154:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:154:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:154:58: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/ins/insthmB3.lean:621:5: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ins/insthmB3.lean:715:50: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'InsB3.cost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.rec_from_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_v_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_v_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_v_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_v_half_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_vi_noover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_vi_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_vi_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB3.part_vii' depends on axioms: [propext, Classical.choice, Quot.sound]

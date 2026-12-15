@@ -1,0 +1,7 @@
+LPB1_All rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Defs rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Lem2_08_MergeSplit rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Lem2_10_Cut rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Thm2_07_ConvexRegions rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Thm2_09_ThreeOutcomes rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0
+LPB1_Thm2_11_Smoothing rc=0 errors=0 forbidden_in_source=0 sorry_in_log=0 nonstandard_axioms=0

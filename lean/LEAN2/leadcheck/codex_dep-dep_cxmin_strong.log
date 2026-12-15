@@ -1,0 +1,5 @@
+'DepStrong.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.twoLevelGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.witness_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.equal_mixture_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.stability' depends on axioms: [propext, Classical.choice, Quot.sound]

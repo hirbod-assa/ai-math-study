@@ -1,0 +1,4 @@
+'UpsEvInst.r2s2w7_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvInst.r2s2w8_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvInst.r2s2w9_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvInst.r2s2w10_third' depends on axioms: [propext, Classical.choice, Quot.sound]

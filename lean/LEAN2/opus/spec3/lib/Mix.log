@@ -1,0 +1,23 @@
+<PROOF>/LEAN2/opus/spec3/Mix.lean:112:30: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/spec3/Mix.lean:179:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/spec3/Mix.lean:250:52: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RMC.exists_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.ES_mix_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.Emean_mix' depends on axioms: [propext, Classical.choice, Quot.sound]

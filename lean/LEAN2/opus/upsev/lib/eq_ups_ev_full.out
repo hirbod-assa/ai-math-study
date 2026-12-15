@@ -1,0 +1,7 @@
+'EqUpsEvFull.control_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEvFull.eq_ups_ev_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEv.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvCor.every_model_le_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvCor.grid_eq_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvCor.mixed_closed_grid_eq_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UpsEvList.recorded_third' depends on axioms: [propext, Classical.choice, Quot.sound]

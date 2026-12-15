@@ -1,0 +1,40 @@
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:131:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:131:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:132:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:132:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:134:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:134:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:135:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/H5team/lean/T7_OrdinalSum.lean:135:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'J05T7.mu_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.mu_fst_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.mu_snd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.dens_TP2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.inclusion_block2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.T7_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.T7_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T7.T7_random' depends on axioms: [propext, Classical.choice, Quot.sound]

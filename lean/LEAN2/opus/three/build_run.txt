@@ -1,0 +1,8 @@
+amb_thm_band exit=0 t=9s
+amb_thm_cones exit=0 t=4s
+amb_cones_rank exit=0 t=5s
+AmbCEU exit=0 t=4s
+T3Base exit=0 t=7s
+T3Edge exit=0 t=4s
+T3Main exit=0 t=12s
+T3Ex exit=0 t=5s

@@ -1,0 +1,8 @@
+'LPF.FB.Int4.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.not_FB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.signed01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.noninteger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.lsa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.FB.Int4.usa' depends on axioms: [propext, Classical.choice, Quot.sound]

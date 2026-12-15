@@ -1,0 +1,3 @@
+'EVCap.cap3_den2_count' depends on axioms: [propext]
+'EVCap.cap3_den3_count' depends on axioms: [propext]
+'EVCap.cap3_den2_super' depends on axioms: [propext]

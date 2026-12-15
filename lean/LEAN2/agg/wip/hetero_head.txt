@@ -1,0 +1,16 @@
+/-
+Subject agg, Lean wave 2: agg:prop:hetero (heterogeneous tastes).
+Statement: CEU agents (u_j, v_j), u_j affine on lotteries. Under (RMA: lotteries p,q with
+u_i(p)>u_i(q) for all i) and (5: u0 = sum theta_i u_i + gamma, theta>=0, theta<>0), Common-Taste
+Pareto Dominance holds iff the criterion of Theorem E holds for (v0; v1..vn).
+Lean: AggHetero.hetero (the proposition); AggHetero.hetero_sharp_conditional (the sharper
+"CTPD iff (5) and criterion", with the unchecked published implication CTPD -> (5) as a hypothesis).
+Definitions against the document:
+ * Lotteries: a convex set L in a real vector space (simple lotteries are such a set).
+   `AffOn L u`: u(t p + (1-t) q) = t u p + (1-t) u q on L.
+ * Acts: f : Fin m -> E with f s in L. V_j(f) = choquet v_j (u_j o f).
+ * `D f g` = conv(f(S) u g(S)); `CommonTaste`: all individuals induce the same weak order on D.
+ * `CTPD`: weak Pareto implication for common-taste acts. `Crit`: criterion of Theorem E.
+ * v_j are arbitrary set functions (stronger). "u_j nonconstant" is not needed.
+Part 1 is PROOF/LEAN/LP-C/ChoquetCEU_3_19_to_3_23.lean unchanged.
+-/

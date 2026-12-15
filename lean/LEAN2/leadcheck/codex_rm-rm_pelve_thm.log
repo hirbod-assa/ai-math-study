@@ -1,0 +1,3 @@
+'RMPelve.affine_tail_attains_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPelve.bounded_candidate_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMPelve.affine_tail_uniform_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]

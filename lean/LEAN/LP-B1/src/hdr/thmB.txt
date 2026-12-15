@@ -1,0 +1,21 @@
+/-
+CREDIT result: Part B, Theorem 2.9 (pB:B), partB.tex l.75-79.
+Statement in words: let a ≤ c1 ≤ c2 ≤ b and u concave on [a,c1], convex on [c1,c2], concave on [c2,b].
+  Suppose h is star-shaped at 1 if c1 > a, and star-shaped at 0 if c2 < b.  Then for every lottery X there
+  is Y with E Y = E X, gap_h(Y) ≥ gap_h(X) and at most one value in each of [a,c1], (c1,c2) and
+  [c2,b] \ [a,c1].  In particular 3-WRA implies WRA; for S-shaped u only star shape at 0 is needed, for
+  reverse-S u only star shape at 1.
+Lean statement: `LPB1.thmB` (support reduction), `LPB1.thmB_3WRA` (3-WRA ⇒ WRA), `LPB1.thmB_S`,
+  `LPB1.thmB_RS` (the two special shapes).  Helpers `LPB1.reduce_low`, `LPB1.reduce_high`.  FULL.
+  Hypotheses: `IsUtility a b u`, `IsWeighting h`, `ConcaveOn ℝ (Icc a c1) u`, `ConvexOn ℝ (Icc c1 c2) u`,
+  `ConcaveOn ℝ (Icc c2 b) u`; star shape at 1 = `MonotoneOn (fun s => (1 - h s)/(1 - s)) (Ico 0 1)`
+  (assumed only when a < c1), star shape at 0 = `MonotoneOn (fun s => h s / s) (Ioc 0 1)` (assumed only
+  when c2 < b) -- exactly CREDIT l.22.  Groups as Finset filters `x ∈ Icc a c1`, `x ∈ Ioo c1 c2`,
+  `x ∈ Icc c2 b ∧ x ∉ Icc a c1`.
+@COMMON@
+Proof route: note H8-note.tex Theorem thm:B, l.411-454: Step 2 (the convex region, via the core of
+  Theorem 2.7(a), file section ThmA) first, then Step 1 (merge the lowest block under (St1) and the top
+  block under (St0), via Lemma 2.8(i) `merge_lemma`; the chord conditions are derived from star shape exactly
+  as in the note).  As the note's termination argument shows, one pass in this order suffices.
+Not covered: nothing.
+-/

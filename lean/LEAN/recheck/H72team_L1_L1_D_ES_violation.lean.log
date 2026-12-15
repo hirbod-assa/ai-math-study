@@ -1,0 +1,8 @@
+'L1D.es4_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.dominance_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.es_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.es_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.es_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1D.violating_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

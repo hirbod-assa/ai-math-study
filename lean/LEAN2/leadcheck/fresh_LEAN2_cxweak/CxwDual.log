@@ -1,0 +1,4 @@
+'CxwDual.dual_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxwDual.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxwDual.int_psi_Fw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxwDual.int_psi_Feta' depends on axioms: [propext, Classical.choice, Quot.sound]

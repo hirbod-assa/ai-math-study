@@ -1,0 +1,8 @@
+'AmbCEU.cones_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.cones_ii_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.Cset_choquet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.const_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.const_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.not_additive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.choquet_rk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbCEU.choquet_IB' depends on axioms: [propext, Classical.choice, Quot.sound]

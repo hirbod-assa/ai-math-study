@@ -1,0 +1,67 @@
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:49:47: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:49:49: warning: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:49:51: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:181:0: warning: automatically included section variable(s) unused in theorem `RduCarry.TK_map'`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:219:0: warning: automatically included section variable(s) unused in theorem `RduCarry.mp_exists`:
+  hlh
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hlh in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:245:10: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:271:0: warning: automatically included section variable(s) unused in theorem `RduCarry.between_cst`:
+  [MixSpace C]
+  [MeasurableSpace Ω]
+  H
+  hlh
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] [MeasurableSpace Ω] H hlh in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:295:0: warning: automatically included section variable(s) unused in theorem `RduCarry.btw_of_ind`:
+  hlh
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hlh in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:377:0: warning: automatically included section variable(s) unused in theorem `RduCarry.seg_mix`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:386:9: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/carry/CarryB1.lean:386:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

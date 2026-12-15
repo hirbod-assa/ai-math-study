@@ -1,0 +1,4 @@
+'EqUpsDom.nonvoid_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsDom.cap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsDom.positive_weights_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsDom.dom_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]

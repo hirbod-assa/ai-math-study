@@ -1,0 +1,2 @@
+'EqEuT2aBrouwer.brouwer_Δ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aBrouwer.balance' depends on axioms: [propext, Classical.choice, Quot.sound]

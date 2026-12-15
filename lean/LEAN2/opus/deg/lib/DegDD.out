@@ -1,0 +1,8 @@
+'RmDeg.interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.gen_rolle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_nonneg_of_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_neg_of_strictConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.convexOnSupp_of_dd' depends on axioms: [propext, Classical.choice, Quot.sound]

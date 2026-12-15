@@ -1,0 +1,7 @@
+'J05Jensen.jensen_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.event_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.event_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.prob_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.quad_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.cdf_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05Jensen.c_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

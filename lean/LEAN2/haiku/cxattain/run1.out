@@ -1,0 +1,133 @@
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:52:72: error: elaboration function for `Mathlib.Tactic.superscriptTerm` has not been implemented
+  ᵇ
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:61:26: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑(Real.toNNReal ?r)
+in the target expression
+  |↑({ toFun := fun x => (min (g x) ↑k).toNNReal, continuous_toFun := ⋯ } x) -
+        ↑({ toFun := fun x => (min (g x) ↑k).toNNReal, continuous_toFun := ⋯ } y)| ≤
+    ↑k
+
+ι : Type u_1
+inst✝⁴ : Fintype ι
+inst✝³ : DecidableEq ι
+X : Type u_2
+inst✝² : TopologicalSpace X
+inst✝¹ : MeasurableSpace X
+inst✝ : OpensMeasurableSpace X
+g : X → ℝ
+hg : Continuous g
+k : ℕ
+x y : X
+hk : 0 ≤ ↑k
+h1 : 0 ≤ max (min (g x) ↑k) 0
+h2 : max (min (g x) ↑k) 0 ≤ ↑k
+h3 : 0 ≤ max (min (g y) ↑k) 0
+h4 : max (min (g y) ↑k) 0 ≤ ↑k
+⊢ |↑({ toFun := fun x => (min (g x) ↑k).toNNReal, continuous_toFun := ⋯ } x) -
+        ↑({ toFun := fun x => (min (g x) ↑k).toNNReal, continuous_toFun := ⋯ } y)| ≤
+    ↑k
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:70:6: warning: declaration uses `sorry`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:70:40: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:73:2: warning: Unused tactic linter: `have hcont :
+  ∀ k : ℕ, Continuous fun ν : ProbabilityMeasure X => ∫⁻ x, ((truncBCF g hg k x : ℝ≥0) : ℝ≥0∞) ∂(ν : Measure X) :=
+  fun k => ProbabilityMeasure.continuous_lintegral_boundedContinuousFunction (truncBCF g hg k)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:76:2: warning: Unused tactic linter: `have hpt : ∀ x, ENNReal.ofReal (g x) = ⨆ k : ℕ, ((truncBCF g hg k x : ℝ≥0) : ℝ≥0∞) :=
+  by
+  intro x
+  apply le_antisymm
+  · obtain ⟨k, hk⟩ := exists_nat_ge (g x)
+    refine le_iSup_of_le k ?_
+    rw [truncBCF_apply, min_eq_left hk]
+    exact le_rfl
+  · refine iSup_le fun k => ?_
+    rw [truncBCF_apply]
+    exact ENNReal.ofReal_le_ofReal (min_le_left _ _)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:86:2: warning: Unused tactic linter: `have heq :
+  (fun ν : ProbabilityMeasure X => ∫⁻ x, ENNReal.ofReal (g x) ∂(ν : Measure X)) = fun ν =>
+    ⨆ k : ℕ, ∫⁻ x, ((truncBCF g hg k x : ℝ≥0) : ℝ≥0∞) ∂(ν : Measure X) :=
+  by
+  funext ν
+  simp only [hpt]
+  rw [lintegral_iSup]
+  · intro k
+    exact (ENNReal.continuous_coe.comp (truncBCF g hg k).continuous).measurable
+  · intro k m hkm x
+    rw [truncBCF_apply, truncBCF_apply]
+    exact ENNReal.coe_le_coe.2 (Real.toNNReal_le_toNNReal (min_le_min_left _ (Nat.cast_le.2 hkm)))` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:97:2: warning: Unused tactic linter: `rw [heq]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:98:2: warning: Unused tactic linter: `exact lowerSemicontinuous_iSup fun k => (hcont k).lowerSemicontinuous` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:76:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:86:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:97:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:98:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:121:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:104:0: warning: automatically included section variable(s) unused in theorem `CxAttain.tight_marg`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:139:0: warning: automatically included section variable(s) unused in theorem `CxAttain.marg_closed`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:162:0: warning: automatically included section variable(s) unused in theorem `CxAttain.sl_lsc`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:169:21: error: Application type mismatch: The argument
+  LowerSemicontinuous.lowerSemicontinuousOn (sl_lsc t)
+has type
+  ∀ (s : Set (ProbabilityMeasure (?m.26 → ℝ))), LowerSemicontinuousOn (fun ν => sl ν t) s
+but is expected to have type
+  LowerSemicontinuousOn ?m.17 (marg F)
+in the application
+  LowerSemicontinuousOn.exists_isMinOn (marg_nonempty F) (marg_compact F)
+    (LowerSemicontinuous.lowerSemicontinuousOn (sl_lsc t))
+<PROOF>/LEAN2/haiku/cxattain/dep_cxmin_attain.lean:180:0: warning: automatically included section variable(s) unused in theorem `CxAttain.cxMin_iff_attains_all`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CxAttain.tight_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.marg_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.marg_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.lsc_lintegral_ofReal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CxAttain.sl_lsc' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CxAttain.stopMin_attained' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CxAttain.cxMin_iff_attains_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxAttain.cxmin_attain' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

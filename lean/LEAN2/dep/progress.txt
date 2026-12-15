@@ -1,0 +1,2 @@
+# label | verdict | file | theorem names | note
+dep:point:lp | PARTIAL | dep_point_lp.lean | DepPointLp.lp_fail, moment_ineq, crossing, swap_eq | part (b) FULL: for every q>p-1 (p>=1) an explicit law mu (Pareto tail alpha=min(q+1,p+1), atom at -1): probability, mean 0, in L^p, f>=-1, and NO pair g=d g' with g-g'=d f and g in L^q on ANY probability space (Type 0); via crossing balance + Tonelli moment inequality (constant 2*4^s instead of (s+1)2^s). NOT done: part (a) existence for q<=p-1 (size-biased kernel construction)

@@ -1,0 +1,8 @@
+<PROOF>/LEAN2/opus/mixS/MixSSample.lean:214:64: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'MixSO.sys_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.sys_intensity_qf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.sys_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.measurable_qf_param' depends on axioms: [propext, Classical.choice, Quot.sound]

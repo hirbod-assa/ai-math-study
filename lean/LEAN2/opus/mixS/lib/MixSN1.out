@@ -1,0 +1,14 @@
+<PROOF>/LEAN2/opus/mixS/MixSN1.lean:29:75: warning: Variable name `huL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _huL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/mixS/MixSN1.lean:95:100: warning: This simp argument is unused:
+  i1'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MixSO.absorberData_N1' depends on axioms: [propext, Classical.choice, Quot.sound]

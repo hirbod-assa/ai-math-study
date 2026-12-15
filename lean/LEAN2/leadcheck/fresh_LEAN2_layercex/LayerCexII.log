@@ -1,0 +1,41 @@
+<PROOF>/LEAN2/layercex/LayerCexII.lean:92:54: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/layercex/LayerCexII.lean:154:0: warning: automatically included section variable(s) unused in theorem `LayerCexII.slopes_nonempty`:
+  hfc
+  hf0
+  hfz
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hfc hf0 hfz in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+<PROOF>/LEAN2/layercex/LayerCexII.lean:472:22: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/layercex/LayerCexII.lean:481:0: warning: automatically included section variable(s) unused in theorem `LayerCexII.partition_of_uniform`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/layercex/LayerCexII.lean:481:57: warning: Variable name `hXm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hXm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LayerCexII.convEnv_greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.boxn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.attained_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.partition_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerCexII.identity_sInf' depends on axioms: [propext, Classical.choice, Quot.sound]

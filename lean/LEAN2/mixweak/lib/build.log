@@ -1,0 +1,10 @@
+EqAtomless (src <PROOF>/LEAN2/wave5/B) exit=0 t=2s
+EqUniformLaw (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+AtomlessUniform (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+dep_mix_weak (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+MixWeakA (src <PROOF>/LEAN2/mixweak) exit=0 t=5s
+MixSys (src <PROOF>/LEAN2/mixweak) exit=0 t=4s
+MixQuant (src <PROOF>/LEAN2/mixweak) exit=0 t=3s
+MixTail (src <PROOF>/LEAN2/mixweak) exit=0 t=4s
+MixConfig (src <PROOF>/LEAN2/mixweak) exit=0 t=5s
+MixWeakB (src <PROOF>/LEAN2/mixweak) exit=0 t=6s

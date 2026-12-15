@@ -1,0 +1,5 @@
+'MixDecr.Lom_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Lom_decr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Lom_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Lom_Kinf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixDecr.Lom_essinf' depends on axioms: [propext, Classical.choice, Quot.sound]

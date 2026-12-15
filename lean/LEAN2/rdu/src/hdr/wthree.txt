@@ -1,0 +1,18 @@
+/-
+rdu wave 2.  CLAIM rdu:wthree (Theorem, three outcomes suffice for convex utilities).
+(a) for convex u, WRA iff 3-WRA, and on a compact I=[a,b] it suffices to check values in {a,z,b};
+(b) on I=[a,infinity), WRA iff gap <= 0 for lotteries with at most two values whose lower value is a.
+Main theorems: `LPB1.wthree_a` (any interval I that is order-connected, u continuous and convex on I),
+`LPB1.wthree_a_compact`, `LPB1.wthree_b`.
+Definitions against the document: `Lottery`, `V`, `gap`, `IsWeighting` as in LP-B1; `WRAon I u h` is
+WRA for lotteries with values in the set I (for I=[a,b] it is `WRA a b u h`: `WRAon_Icc`), `kWRAon k I`
+likewise.  `ConvexOn ℝ I u` is Mathlib's convexity.  The utility is only assumed continuous (on I) and
+convex; strict monotonicity is not used.
+Proof: Mathlib has no polytope vertices, so the vertex argument of the text is replaced by an extremal
+maximiser: among the maximisers of F(y)=sum_i w_i u(y_i) at fixed mean on the compact set of ordered
+vectors choose one of largest sum of squares (`exists_extremal_max`); two distinct interior blocks
+could then be moved in opposite directions along which a convex u does not decrease the average
+(`two_blocks`), a contradiction.  For (b) the compact box is [a, large b], with b chosen so that the
+upper bound is never active.
+Differences from the document: none in the statements.
+-/

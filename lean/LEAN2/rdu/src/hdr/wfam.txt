@@ -1,0 +1,20 @@
+/-
+rdu wave 2.  CLAIM rdu:wfam (Theorem, two families of counterexamples for convex three-piece utilities), parts (a) and (b).
+(a) u convex PL on I=[0,x_3] with knots 0<x_1<x_2<x_3, u(0)=0, slopes 0<sigma_1<sigma_2<sigma_3, kappa=x_1/x_2.
+If phi_u(kappa)=u_1/u_2 and sigma_3 u_2 (x_3-x_1) > sigma_2 x_2 (u_3-u_1) then with z_t=(x_1-t x_3)/(kappa-t) and X_t
+taking the values 0,z_t,x_3 with probabilities 1-kappa, kappa-t, t there is t_0 in (0,kappa) such that for all t in (0,t_0):
+x_1<z_t<x_2, E X_t = x_1 and V_{phi_u}(X_t) > u(x_1).  In particular the strong form fails for u.
+(b) If phi_u(pi)=(u_2-u_1)/(u_3-u_1), pi=(x_2-x_1)/(x_3-x_1), and sigma_2 u_2 (x_3-x_1) > sigma_1 x_2 (u_3-u_1), then with
+z_t = x_1(1-pi)/(1-pi-t) and X_t taking 0,z_t,x_3 with probabilities t, 1-pi-t, pi, for small t: x_1<z_t<x_2, E X_t = x_2,
+V_{phi_u}(X_t) > u(x_2).
+Main theorems: `LPB1.wfam_a`, `LPB1.wfam_a_not_strong`, `LPB1.wfam_b`, `LPB1.wfam_b_not_strong`.
+Definitions against the document: `PLdata u 3 c σ`: knots c 0<c 1<c 2<c 3 (0-indexed: the document's x_i is `c i`), slopes
+σ 0, σ 1, σ 2 > 0 (the document's sigma_1, sigma_2, sigma_3); the hypotheses are c 0 = 0, u 0 = 0, σ 0<σ 1<σ 2 (so u is convex:
+`PLdata.convex3`); `hφ` is phi_u(kappa)=u_1/u_2 (`phi (Icc (c 0) (c 3)) u` as in rduwcex.lean) and
+`hmain` of (a) is sigma_3 u_2 (x_3-x_1) > sigma_2 x_2 (u_3-u_1) in 0-indexed form: σ 1 * c 2 * (u (c 3) - u (c 1)) <
+σ 2 * u (c 2) * (c 3 - c 1).  X_t is `ofVec 3 (v3 0 z_t (c 3)) (v3 (1-κ) (κ-t) t)` (an `IsVec` is part of the conclusion).
+Proof: the linear lower bound phi_u(t) >= t L (`fam_phi_lower`, convexity and slope bounds), the layer form of V (`v3_V`), and
+a continuity argument at t=0 (`ContinuousAt.eventually`) replacing the limit.
+In (b) the hypotheses are `hφ : phi I u π = (u (c 2) - u (c 1))/(u (c 3) - u (c 1))` and `hmain : σ 0 * c 2 * (u (c 3) - u (c 1)) < σ 1 * u (c 2) * (c 3 - c 1)`; the bound `1 - φ(1-t) ≤ t D` is `fam_phi_upper`.
+Differences from the document: the bound t_0 is obtained by a continuity argument, not explicit.
+-/

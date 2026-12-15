@@ -1,0 +1,1 @@
+'EqUpsO1Full.eq_ups_O1_full' depends on axioms: [propext, Classical.choice, Quot.sound]

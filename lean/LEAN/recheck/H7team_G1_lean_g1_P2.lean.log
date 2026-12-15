@@ -1,0 +1,4 @@
+'binary_wra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'three_point_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gap_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'h_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,169 @@
+FanDefs exit=0 errors=0 t=6s
+FanBridge exit=0 errors=0 t=7s
+FanCheck exit=0 errors=0 t=11s
+FanList exit=0 errors=0 t=8s
+FanDecomp exit=0 errors=0 t=8s
+AmbSuff exit=0 errors=0 t=45s
+FanPT exit=0 errors=0 t=8s
+FanCert exit=0 errors=0 t=7s
+FanCertBase exit=0 errors=0 t=7s
+FanData1 exit=0 errors=0 t=7s
+FanTree1_0 exit=0 errors=0 t=9s
+FanRays1 exit=0 errors=0 t=10s
+FanData2 exit=0 errors=0 t=17s
+FanTree2_0 exit=0 errors=0 t=7s
+FanRays2 exit=0 errors=0 t=6s
+FanData3 exit=0 errors=0 t=9s
+FanTree3_0 exit=0 errors=0 t=13s
+FanRays3 exit=0 errors=0 t=6s
+FanData4 exit=0 errors=0 t=25s
+FanTree4_0 exit=0 errors=0 t=45s
+FanTree4_1 exit=0 errors=0 t=31s
+FanRays4 exit=0 errors=0 t=6s
+FanData5 exit=0 errors=0 t=129s
+FanTree5_0 exit=0 errors=0 t=52s
+FanTree5_1 exit=0 errors=0 t=60s
+FanTree5_2 exit=0 errors=0 t=47s
+FanTree5_3 exit=0 errors=0 t=53s
+FanTree5_4 exit=0 errors=0 t=55s
+FanTree5_5 exit=0 errors=0 t=56s
+FanTree5_6 exit=0 errors=0 t=50s
+FanTree5_7 exit=0 errors=0 t=47s
+FanTree5_8 exit=0 errors=0 t=56s
+FanTree5_9 exit=0 errors=0 t=54s
+FanTree5_10 exit=0 errors=0 t=48s
+FanTree5_11 exit=0 errors=0 t=50s
+FanTree5_12 exit=0 errors=0 t=52s
+FanTree5_13 exit=0 errors=0 t=52s
+FanTree5_14 exit=0 errors=0 t=55s
+FanTree5_15 exit=0 errors=0 t=54s
+FanTree5_16 exit=0 errors=0 t=51s
+FanTree5_17 exit=0 errors=0 t=32s
+FanTree5_18 exit=0 errors=0 t=20s
+FanRays5 exit=0 errors=0 t=3s
+FanEnum exit=0 errors=0 t=4s
+FanCert3_0 exit=0 errors=0 t=4s
+FanCertAll3 exit=0 errors=0 t=4s
+FanCert4_0 exit=0 errors=0 t=5s
+FanCert4_1 exit=0 errors=0 t=5s
+FanCertAll4 exit=0 errors=0 t=4s
+FanCert5_0 exit=0 errors=0 t=6s
+FanCert5_1 exit=0 errors=0 t=6s
+FanCert5_2 exit=0 errors=0 t=5s
+FanCert5_3 exit=0 errors=0 t=5s
+FanCert5_4 exit=0 errors=0 t=6s
+FanCert5_5 exit=0 errors=0 t=4s
+FanCertAll5 exit=0 errors=0 t=5s
+FanCertMain exit=0 errors=0 t=4s
+FanData6 exit=0 errors=0 t=98s
+FanCert6_0 exit=0 errors=0 t=9s
+FanCert6_1 exit=0 errors=0 t=8s
+FanCert6_2 exit=0 errors=0 t=7s
+FanCert6_3 exit=0 errors=0 t=8s
+FanCert6_4 exit=0 errors=0 t=7s
+FanCert6_5 exit=0 errors=0 t=7s
+FanCert6_6 exit=0 errors=0 t=7s
+FanCert6_7 exit=0 errors=0 t=7s
+FanCert6_8 exit=0 errors=0 t=4s
+FanCertAll6 exit=0 errors=0 t=7s
+FanData7 exit=0 errors=0 t=24s
+FanData7L_0 exit=0 errors=0 t=51s
+FanData7L_1 exit=0 errors=0 t=52s
+FanData7L_2 exit=0 errors=0 t=48s
+FanData7L_3 exit=0 errors=0 t=56s
+FanData7L_4 exit=0 errors=0 t=51s
+FanData7L_5 exit=0 errors=0 t=44s
+FanData7L_6 exit=0 errors=0 t=44s
+FanData7L_7 exit=0 errors=0 t=18s
+FanData7S exit=0 errors=0 t=17s
+FanCert7_0 exit=0 errors=0 t=15s
+FanCert7_1 exit=0 errors=0 t=14s
+FanCert7_2 exit=0 errors=0 t=12s
+FanCert7_3 exit=0 errors=0 t=12s
+FanCert7_4 exit=0 errors=0 t=11s
+FanCert7_5 exit=0 errors=0 t=10s
+FanCert7_6 exit=0 errors=0 t=11s
+FanCert7_7 exit=0 errors=0 t=11s
+FanCert7_8 exit=0 errors=0 t=9s
+FanCert7_9 exit=0 errors=0 t=12s
+FanCert7_10 exit=0 errors=0 t=12s
+FanCert7_11 exit=0 errors=0 t=10s
+FanCert7_12 exit=0 errors=0 t=10s
+FanCert7_13 exit=0 errors=0 t=12s
+FanCert7_14 exit=0 errors=0 t=11s
+FanCert7_15 exit=0 errors=0 t=13s
+FanCertAll7 exit=0 errors=0 t=29s
+FanDropBase exit=0 errors=0 t=4s
+FanDrop3 exit=0 errors=0 t=8s
+FanDrop4 exit=0 errors=0 t=10s
+FanDrop5 exit=0 errors=0 t=34s
+FanDrop6 exit=0 errors=0 t=104s
+FanRandBase exit=0 errors=0 t=9s
+FanRand3_0 exit=0 errors=0 t=7s
+FanRand3_1 exit=0 errors=0 t=7s
+FanRand3_2 exit=0 errors=0 t=7s
+FanRand3_3 exit=0 errors=0 t=7s
+FanRand3_4 exit=0 errors=0 t=7s
+FanRand3_5 exit=0 errors=0 t=8s
+FanRandAll3 exit=0 errors=0 t=3s
+FanRand4_0 exit=0 errors=0 t=15s
+FanRand4_1 exit=0 errors=0 t=15s
+FanRand4_2 exit=0 errors=0 t=14s
+FanRand4_3 exit=0 errors=0 t=15s
+FanRand4_4 exit=0 errors=0 t=16s
+FanRand4_5 exit=0 errors=0 t=17s
+FanRand4_6 exit=0 errors=0 t=18s
+FanRand4_7 exit=0 errors=0 t=15s
+FanRand4_8 exit=0 errors=0 t=15s
+FanRand4_9 exit=0 errors=0 t=14s
+FanRandAll4 exit=0 errors=0 t=4s
+FanRand5_0 exit=0 errors=0 t=47s
+FanRand5_1 exit=0 errors=0 t=50s
+FanRandAll5 exit=0 errors=0 t=4s
+FanMain exit=0 errors=0 t=4s
+--- axioms (FanMain) ---
+'FanO.fanRay_iff_kerLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays4_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays5_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays2_zsign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays3_zsign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays4_zsign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays5_zsign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.nonneg_of_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.suff_enum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.cert_rays3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.cert_rays4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.cert_rays5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.suff_by_certs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.condA_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_II2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_IIIa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop3_IIIb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_II2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_IIIa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop4_IIIb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_II2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_IIIa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop5_IIIb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.certs6_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.certs7_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_I1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_I2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_II1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_II2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_IIIa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.drop6_IIIb' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- forbidden tokens in sources ---
+none
+build_all exit=0

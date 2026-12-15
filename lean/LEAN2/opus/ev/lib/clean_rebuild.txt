@@ -1,0 +1,34 @@
+EvDefs exit=0 t=4s
+EvNull exit=0 t=4s
+EvNullData exit=0 t=8s
+EvNullThm exit=0 t=22s
+EvBits exit=0 t=4s
+EvChoq exit=0 t=5s
+EvSanity exit=0 t=4s
+EvCapData3 exit=0 t=6s
+EvCap3 exit=0 t=33s
+EvCapData4 exit=0 t=8s
+EvCap4Tmin0 exit=0 t=45s
+EvCap4Tmin1 exit=0 t=39s
+EvCap4Tmin2 exit=0 t=33s
+EvCap4Tmax0 exit=0 t=31s
+EvCap4Tmax1 exit=0 t=38s
+EvCap4Tmax2 exit=0 t=49s
+EvCap4c exit=0 t=49s
+EvCap4 exit=0 t=17s
+EvCapCount exit=0 t=4s
+EvCapEnum exit=0 t=42s
+rdu_ev_full exit=0 t=8s
+EvHaikuGrid exit=0 t=66s
+'RduEv.no_mismatch3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.no_mismatch4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.no_mismatch4_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.count129' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.count571' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.count7246' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EV.grid2' depends on axioms: [propext]
+'EV.grid3' depends on axioms: [propext]
+'EV.grid4' depends on axioms: [propext]
+'RduEv.ev_nullity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RduEv.rdu_ev_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

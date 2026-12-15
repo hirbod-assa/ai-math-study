@@ -1,0 +1,2 @@
+'EqRduGammaA.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduGammaA.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]

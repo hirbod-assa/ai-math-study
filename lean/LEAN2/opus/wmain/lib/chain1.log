@@ -1,0 +1,63 @@
+WSplit5 exit=0 t=44s
+WSplit6 exit=1 t=5s
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:92:65: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 1
+  c - d ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+  a + b - c ≥ 1
+where
+ a := ↑n0
+ b := ↑(k - n0)
+ c := ↑(m - 1)
+--
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:94:55: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 2
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+  a + b - c ≥ 0
+where
+ a := ↑n0
+ b := ↑(k - n0)
+ c := ↑(Nat.find hP)
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:130:34: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+  a + b - c ≥ 1
+where
+ a := ↑n0
+ b := ↑(k - n0)
+ c := ↑(m - 1)
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:130:53: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 1
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+  a + b - c ≥ 1
+where
+ a := ↑n0
+ b := ↑(k - n0)
+ c := ↑(m - 1)
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:130:62: error: Type mismatch
+  sS0
+has type
+  0 < Sm (m - 1)
+but is expected to have type
+  Sm (m - 1 + 1) < 0
+<PROOF>/LEAN2/opus/wmain/WSplit6.lean:138:49: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 2
+  b ≥ 0
+  a ≥ 0
+  a + b ≥ 0
+  a + b - c ≥ 0
+CHAIN STOP at WSplit6

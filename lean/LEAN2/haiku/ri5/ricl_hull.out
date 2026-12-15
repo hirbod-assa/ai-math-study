@@ -1,0 +1,4 @@
+'DeferredRI.Ricl.ricl_le_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Ricl.ricl_convex_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Ricl.ricl_lsc_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeferredRI.Ricl.ricl_eq_on_riint' depends on axioms: [propext, Classical.choice, Quot.sound]

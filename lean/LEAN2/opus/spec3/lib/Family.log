@@ -1,0 +1,59 @@
+<PROOF>/LEAN2/opus/spec3/Family.lean:49:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/spec3/Family.lean:122:29: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:122:33: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, h0, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:150:11: warning: This simp argument is unused:
+  a0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, a1, a2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:150:19: warning: This simp argument is unused:
+  a2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, a0, a1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:156:11: warning: This simp argument is unused:
+  a0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, a1, th, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:161:11: warning: This simp argument is unused:
+  a0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, a1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:198:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/spec3/Family.lean:222:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/opus/spec3/Family.lean:222:30: warning: Unused tactic linter: `(exfalso; omega)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RMC.FamData.fam_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.FamData.famQ_t_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.FamData.V_open' depends on axioms: [propext, Classical.choice, Quot.sound]

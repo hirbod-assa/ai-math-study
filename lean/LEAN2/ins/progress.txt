@@ -1,0 +1,34 @@
+# label | verdict | file | theorems | note   (ins; estimates: E easy, M medium, H hard; open claims excluded)
+# plan E: thm:C4 prop:B12 thm:B3 cor:W thm:A1 thm:A2 prop:A3 | M: thm:C2 prop:C5 prop:B thm:S thm:T prop:B56 ev:B ex:A6 | H: thm:no ex:AB thm:K prop:D
+ins:prop:C5 | FULL-stronger | inspropC5.lean | InsC5.no_SPNE, concave_shapes | PROVED for the stated instance (was evidence only), continuum of loadings, any theta_min<=1/6, any optimal response; '3 of 40' search count not formalised
+ins:thm:C4 | FULL | insthmC4.lean | InsC4.no_SPNE, efficient_not_attained | as stated (Theta=[0,inf), any optimal response incl. randomised)
+ins:prop:B12 | FULL-stronger | inspropB12.lean | InsB12.partA, partB | any dependence of losses (independence/comonotonicity unused)
+ins:thm:B3 | FULL | insthmB3.lean | InsB3.part_i..part_vii, cost_formula, rec_from_model | all seven items incl. numerical instances; rho>=0 allowed
+ins:thm:A1 | FULL-stronger | insthmA1A2.lean | InsA.A1_i, A1_ii, A1_ii', A1_iii, A1_iv, A1_iv_atoms, A1_iv_sufficient, A1_iv_not_necessary | (ii) needs only the one distortion 2s-s^2; (iii) finite support as Fin n atoms
+ins:thm:A2 | FULL | insthmA1A2.lean | InsA.A2_a, A2_a_sign_rule, A2_printed_form, A2_b, sign_rule | (a) f continuous, phi Borel, left-continuous on support (as stated); printed integral over (F(t),1] w.r.t. Pi_f proved equal to my nu-form (A2_printed_form); (b) finite support atoms listed lexicographically (hypotheses hX monotone, hlex), any distortion, all atoms positive mass; sign rule + min value rho_f(X)-int m^- (min(m,0))
+ins:thm:C2 | PARTIAL | insthmC2.lean | InsC2.part_a, part_b, part_c, part_f, ex1_unique, ex1_values, swap_SPNE, Pi_rc | (a),(b),(c: (θ1,θ1) SPNE with profit Π/2),(f: (0,0) unique SPNE, zero profit, insurer pays ΣD min(f,r), efficient) and example (1) (unique SPNE (3/5,3/5), profit 1/200 each, insurer pays 24/25, positive profit = witness of (d)) are FULL for the split-retain rule; NOT done: (e), example (2) (inefficiency numbers), split-cede non-existence in ex.(1), "existence depends on tie rule"
+ins:cor:W | NOT-DONE | - | - | needs the RDU structure theorem S (optimum, multiplier, SR) as input; depends on thm:S
+ins:prop:A3 | NOT-DONE | - | - | needs finite-support convex subdifferential of Choquet functional (not in Mathlib); not started
+ins:prop:B | NOT-DONE | - | - | needs integration by parts for absolutely continuous functions (Mathlib has only the C^1/HasDerivAt version) plus Fubini for the sign rule; not started
+ins:thm:S | NOT-DONE | - | - | uses known facts (existence, multiplier) as hypotheses; long case analysis; not started
+ins:thm:T | NOT-DONE | - | - | depends on prop:B and cor:W
+ins:prop:B56 | NOT-DONE | - | - | needs Hoeffding inequality + fixed-point theorem for correspondences (Kakutani) in function space; not started
+ins:ev:B | NOT-DONE | - | - | computational evidence (epsilon-equilibria by branch and bound), not a theorem; not started
+ins:ex:A6 | NOT-DONE | - | - | needs the finite-law/continuous-law Choquet core argument with a log-defined f; not started (A2_a in insthmA1A2.lean gives the affine representation it relies on only for atomless X with continuous f, but Y here is random given X, so the comonotone hypothesis fails; the example uses A3-type reasoning)
+ins:thm:no | NOT-DONE | - | - | numerics with 40-digit quadrature of an inverse-S function; depends on prop:B
+ins:ex:AB | NOT-DONE | - | - | same
+ins:thm:K | NOT-DONE | - | - | same
+ins:prop:D | NOT-DONE | - | - | same (root found numerically)
+ins:thm:C2 | FULL | insthmC2b.lean (+insthmC2.lean) | InsC2.part_e, ex2_unique, ex2_inefficient, ex1_cede_none, tie_rule_matters (plus part_a,b,c,f, ex1_unique from insthmC2.lean copied into C2b) | wave 3: (e) proved with s_i data and f/g, r/g nonincreasing; example (2) unique SPNE (10/13,10/13) social cost 32/9 vs min 191/54; split-cede in ex.(1) has no SPNE (so existence under split-retain, none under split-cede). Only the stated split-retain/split-cede responses; 'any insurer response' remarks of the referee not formalised. (d) witnessed by ex.(1) only.
+ins:prop:B | FULL (core: optimality+uniqueness of G*; SPECIALISED w.r.t. the document's reduction from contracts I to problem (eqP) and construction of Gh through (u')^{-1}) | inspropB.lean | InsB.propB_optimal, InsB.propB_unique, InsB.suff, InsB.ibp, InsB.T_le_L, Fam.N_le, Fam.NG, Fam.Gs_adm | built on Mathlib AbsolutelyContinuousOnInterval IBP (Mathlib now has it); no Fubini needed; sign rule N<=0 proved from tangent-point property via MVT+convexity; Gh monotone derived; Gh given by its defining relation (hypotheses), AC assumed
+ins:prop:B | FULL (wave 3, final) | inspropB.lean | InsB.propB_optimal, propB_unique, propB_shape (+ suff, ibp, T_le_L, Fam.N_le, Fam.NG, Fam.Gs_adm) | optimality+uniqueness of G* AND "not deductible/threefold when (H) strict on positive measure"; statement is at the level of problem (eqP) (reduction from contracts I/premium to (eqP) not formalised), Gh enters through its defining relation u'(w-Gh)T'=lam with AC as hypothesis; tangent point a a hypothesis. Mathlib already has IBP for absolutely continuous functions (AbsolutelyContinuousOnInterval), no Fubini needed.
+ins:thm:T | SPECIALISED (part (ii) core only) | insthmT.lean | InsB.T_ii_core (copies all of inspropB) | exponential utility: closed-form arc Gh=alpha^-1 ln(T'(s0)/T'(z)), G* unique optimum under A_T<=alpha*m on (s0,a), budget Delta(s0) formula proved; NOT done: part (i) (needs thm:S/cor:W), s0->Delta(s0) bijection (IVT), c=0 limit, optimal-value formula, numerics alpha_a
+ins:cor:W | NOT-DONE | - | - | needs the structure theorem S (Steps 1-5 of its proof: flat top, z1>=a, no interior full cover, no-cover band, Z-set) which needs existence of the optimum + multiplier as hypotheses and ~6 case analyses on N; not started
+ins:thm:S | NOT-DONE | - | - | see cor:W; the sufficiency half (prop B machinery: suff, ibp, N) is now available in inspropB.lean, but the necessity-type case analysis (Steps 1-6) is not done
+ins:thm:no | NOT-DONE | - | - | prop B is now available; missing: T_{4/5} facts (T'', its single sign change b, tangent point a=0.1608.. as a root), (H) as 50-digit/interval inequality; certified numerics not started
+ins:ex:AB | NOT-DONE | - | - | same: instance of prop B for T_{1/2}, truncated exponential quantile; needs certified numerics
+ins:thm:K | NOT-DONE | - | - | uses prop B/(SR) with k-1 dips; intermediate-value constructions + T_{1/2} numerics; not started
+ins:prop:D | NOT-DONE | - | - | root of a transcendental 2-equation system (found numerically); not started
+ins:prop:A3 | NOT-DONE | - | - | not started (finite-support convex subdifferential)
+ins:prop:B56 | NOT-DONE | - | - | not started (Hoeffding + Kakutani)
+ins:ex:A6 | NOT-DONE | - | - | not started

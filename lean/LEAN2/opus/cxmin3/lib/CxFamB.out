@@ -1,0 +1,8 @@
+'CxMin3.fam_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_13_5' depends on axioms: [propext, Classical.choice, Quot.sound]

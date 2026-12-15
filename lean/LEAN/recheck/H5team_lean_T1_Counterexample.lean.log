@@ -1,0 +1,21 @@
+<PROOF>/H5team/lean/T1_Counterexample.lean:70:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/H5team/lean/T1_Counterexample.lean:78:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/H5team/lean/T1_Counterexample.lean:111:35: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'J05T1.R_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.R_ne_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.R_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.theta_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.theta_identity_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.event_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.T1_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J05T1.T1_W_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

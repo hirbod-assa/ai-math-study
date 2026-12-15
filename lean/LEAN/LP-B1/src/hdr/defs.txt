@@ -1,0 +1,15 @@
+/-
+LP-B1 shared definitions file (Lean 4.35 + Mathlib).
+CREDIT result: Part B, Section 2.1 "Support-size bounds for weak risk aversion in rank-dependent
+  utility" -- definitions (jury/CREDIT/partB.tex l.14-25) only; no CREDIT theorem is proved here.
+Statement in words: finite lotteries on I = [a,b], survival levels, rank-dependent value V_h with the
+  weighting applied to survival levels, gap_h(X) = V_h(X) - u(E X), weak risk aversion (WRA, k-WRA),
+  plus the elementary toolkit used by the result files LPB1_*.lean.
+Lean statement: definitions `Lottery`, `Lottery.S`, `Lottery.Sgt`, `Lottery.mean`, `Lottery.InI`,
+  `Lottery.map`, `V`, `gap`, `IsUtility`, `IsWeighting`, `WRA`, `kWRA`; fidelity theorems
+  `V_eq_credit`, `exists_enum`, `ofCredit`, `V_ofCredit`; toolkit lemmas `V_map`, `layer`, `V_layer`,
+  `V_mono_h`, `gap_affine`, `tail_gt`, `tail_ge`, `sum_rank`.
+@COMMON@
+Proof route: own elementary finite-sum arguments (strong induction on the number of values above a point).
+Not covered: nothing claimed beyond the definitions and toolkit lemmas.
+-/

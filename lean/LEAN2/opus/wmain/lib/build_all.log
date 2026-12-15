@@ -1,0 +1,41 @@
+WBase exit=0 t=8s
+WCore1 exit=0 t=7s
+WCore2 exit=0 t=7s
+WSplit1 exit=0 t=14s
+WSplit2 exit=0 t=7s
+WSplit3 exit=0 t=14s
+WSplit4 exit=0 t=5s
+WSplit5 exit=0 t=6s
+WSplit6 exit=0 t=8s
+WTransfer exit=0 t=30s
+WPL exit=0 t=9s
+WData exit=0 t=5s
+WCheck exit=0 t=8s
+WWalk exit=0 t=6s
+WFamBase exit=0 t=9s
+WFamIt exit=0 t=9s
+WFamII exit=0 t=12s
+WFamIV exit=0 t=25s
+WFamH0 exit=0 t=7s
+WCertIt exit=0 t=14s
+WCertII exit=0 t=12s
+WCertH0 exit=0 t=8s
+WCertIV_0 exit=0 t=14s
+WCertIV_1 exit=0 t=15s
+WCertIV_2 exit=0 t=15s
+WCertIV_3 exit=0 t=13s
+WCertIV_4 exit=0 t=10s
+WCertIV_5 exit=0 t=17s
+WCertIV_6 exit=0 t=13s
+WCertIV_7 exit=0 t=15s
+WCertIV_8 exit=0 t=20s
+WCertIV_9 exit=0 t=21s
+WCertIV_10 exit=0 t=12s
+WCertIV_11 exit=0 t=20s
+WCertIV exit=0 t=9s
+WMainThm exit=0 t=11s
+'WMain.Chk.rdu_wmain_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.main_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.Chk.H0_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WMain.Chk.IV_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

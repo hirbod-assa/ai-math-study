@@ -1,0 +1,3 @@
+'EqUpsRA2.coverage_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRA2.wT_convolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsRA2.wT_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

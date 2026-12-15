@@ -1,0 +1,2 @@
+'Amb.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Amb.dual_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

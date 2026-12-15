@@ -1,0 +1,81 @@
+Claims awaiting full Lean verification. The rerun results and supporting Lean files are documented below.
+Characteristics: (A) existence or uniqueness of equilibria and prices (fixed points, atomless spaces); (B) convex order / mixability / extremal dependence on continuous laws; (C) general-n theorems with long inductions; (D) results needing Choquet or entropy theory missing from Mathlib.
+eq (A): eu:T2a eu:T2b rdu:price rdu:sing rdu:gamma rdu:cor rdu:uniq eu:S4
+eq (C): ups:stack ups:Jn ups:hull ups:O1 ups:red ups:centre ups:aw ups:dom ups:L ups:half ups:RA2 ups:two ups:Q ups:env ups:slice layer:main layer:nec
+dep (B): mix:weak mix:decr mix:S mix:lim cxmin:weak cxmin:strong cxmin:rest spread:thm par1:thm gauss:thm cross:thm mid:thm point:thm
+rm (D): prud:main prud:reform prud:deg prud:reach pelve:thm wass:thm spec:thm pool:thm submod:thm
+ri (D): T1b T1c ns T2 T4 conv
+
+Lean rerun — 10 Dec 2026
+
+All 14 distinct files listed below compiled with the project's pinned Lean
+4.35.0 and Mathlib from <lake-project>. To reproduce a check, run
+`lake env lean -j 1 -M 7000 /absolute/path/to/file.lean` from that project.
+The files that print their axiom dependencies reported only propext,
+Classical.choice, and Quot.sound.
+
+Current status (54 original claims): 1 FULL, 8 PARTIAL, 1 SPECIALISED,
+44 NOT ATTEMPTED. The 53 remaining claims are listed above.
+
+Supporting Lean files that passed (paths relative to jury/PROOF)
+
+dep:mix:weak | PARTIAL | pointwise lower bound and lattice lemmas
+  HAteam/lean/K2_LowerPointwise.lean
+  HAteam/lean/K5_Lattice.lean
+dep:mix:decr | PARTIAL | pointwise dual bound and Lomax formulas
+  HAteam/lean/K3_DualPointwise.lean
+  HAteam/lean/K4_Lomax2.lean
+dep:mix:S | PARTIAL | arithmetic and rotation lemmas
+  HAteam/lean/K6_SmallCombinations.lean
+  HAteam/lean/K7_Rotation.lean
+dep:mix:lim | PARTIAL | Bernoulli telescoping and lattice lemmas
+  HAteam/lean/K1_Bernoulli.lean
+  HAteam/lean/K5_Lattice.lean
+dep:gauss:thm | PARTIAL | abstract Jensen and probability-bound steps for part (i)
+  H5team/lean/T2_JensenStep.lean
+rm:prud:main | PARTIAL | finite real-variable lemmas for the subgradient characterization
+  H72team/L1/L1_A_regularisation.lean
+  H72team/L1/L1_B_pointwise.lean
+  H72team/L1/L1_C_summation.lean
+  H72team/L1/L1_F_machina_nonneg.lean
+ri:T1b | SPECIALISED | C^2 on the open simplex, with the third pair's invariance in derivative form
+  LEAN/LP-B2/T215_transitivity.lean (LPB2.T215_beh_part1, LPB2.T215_beh_part2)
+ri:T2 | PARTIAL | polynomial identities for the n = m = 2 example
+  H9team/lean/H9Exact.lean (t2_piece0, t2_piece1, t2_piece2)
+ri:T4 | PARTIAL | earlier polynomial identity check for the two-state example
+  H9team/lean/H9Exact.lean (exE_identity)
+
+New formalizations — 10 Dec 2026
+
+ri:uniq | FULL | LEAN2/ri/ri_uniq.lean
+  DeferredRI.representation_unique proves the affine ambiguity between two
+  block representations and uniqueness of the entropy coefficient in cells
+  of size at least three. DeferredRI.block_uniqueness also checks the converse.
+  The proof uses one-cell posteriors, which are allowed by the proposition's
+  equality on the closed simplex. The file compiles on Lean 4.35.0. All three
+  axiom reports contain only propext, Classical.choice, and Quot.sound.
+
+ri:T4(iii) | FULL | LEAN2/ri/ri_T4.lean
+  DeferredRI.Closedness.rootGenerator_exists_optimum proves existence for
+  every finite nonempty menu and every interior prior in the two-state
+  square-root example. The proof finds a two-point policy and an affine
+  payoff bound, then proves the bound is strict at both endpoints.
+  rootGenerator_strictConvex and rootGenerator_not_closed verify strict
+  convexity and failure of lower semicontinuity. rootExample_optimal verifies
+  the explicit policy on 1/10 and 9/10. quadraticGenerator_strictConvex and
+  quadratic_no_optimum verify the second generator and show that its stated
+  menu has supremum zero with no maximizing policy.
+  The file compiles on Lean 4.35.0. All six axiom reports contain only
+  propext, Classical.choice, and Quot.sound. Parts (i) and (ii) remain
+  deferred, so ri:T4 stays PARTIAL overall.
+
+ri:T4(i)–(ii) | PARTIAL | LEAN2/ri/ri_T4_general.lean
+  closed_hull_contact_transfer verifies the finite-policy transfer in (i),
+  given an optimal achievable value for the hull and a supporting affine
+  payoff bound. failed_hull_contact_no_optimum verifies the two-action
+  construction in (ii), including recovery of the supremum and nonattainment,
+  given the effective-domain properties of the hull and the supporting
+  affine payoffs. Construction of the lower semicontinuous hull and the
+  general optimizer and supporting-function existence steps remain pending.
+  The file compiles on Lean 4.35.0. Its three axiom reports are in
+  LEAN2/ri/ri_T4_general.out and list only the standard axioms.

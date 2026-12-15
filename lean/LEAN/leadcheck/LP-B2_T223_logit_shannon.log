@@ -1,0 +1,136 @@
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:548:14: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [yr, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:619:18: warning: This simp argument is unused:
+  Function.comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:709:36: warning: This simp argument is unused:
+  Ne.symm hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:709:49: warning: This simp argument is unused:
+  Ne.symm hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, hjk, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:735:21: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hik, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:735:26: warning: This simp argument is unused:
+  hik
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hjk, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:735:31: warning: This simp argument is unused:
+  hjk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_apply, hij, hik, Ne.symm hij, Ne.symm hjk, Ne.symm hik, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:750:42: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:751:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:752:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, Ne.symm hik, Ne.symm hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:759:19: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1026:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1350:17: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1350:39: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1513:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1513:41: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1369:48: warning: Variable name `hμ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hμ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:1711:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:2046:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hd, hvw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:2190:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-B2/T223_logit_shannon.lean:2320:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'LPB2.T223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T223_n2_beh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.FLocal_of_choiceInv2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.choiceInv_of_FLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.FLocal_of_behDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.behDiff_of_FLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.T223_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.F_eq_partial_Hhat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.foc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB2.tangent_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]

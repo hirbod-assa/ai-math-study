@@ -1,0 +1,15 @@
+'EqUpsHalf.majorisation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.half_layer_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/A/eq_ups_half.lean:67:8: warning: automatically included section variable(s) unused in theorem `_private._stdin.0.EqUpsHalf.rho_integral`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EqUpsHalf.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.sharp_wT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.three_agent_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.three_agent_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.three_agent_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.two_split_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsHalf.allocation_majorisation' depends on axioms: [propext, Classical.choice, Quot.sound]

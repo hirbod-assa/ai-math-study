@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/opus/spec2/Rho.lean:204:28: warning: Variable name `hα0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/spec2/Rho.lean:239:9: warning: Variable name `α` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _α
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RMC.rho_mix_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rho_contOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.rho_fam_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

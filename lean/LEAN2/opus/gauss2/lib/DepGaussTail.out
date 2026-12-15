@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/gauss2/DepGaussTail.lean:420:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/opus/gauss2/DepGaussTail.lean:420:25: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/gauss2/DepGaussTail.lean:420:46: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DepGauss.O_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.T_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_ii_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+== build Sat Dec 12 06:41:01 AM GMT 2026
+DepGaussPhi exit=0 t=4s
+DepGaussCore exit=0 t=5s
+DepGaussPartI exit=0 t=5s
+DepGaussN2 exit=0 t=3s
+dep_gauss_thm_parts exit=1 t=4s
+== build Sat Dec 12 06:41:26 AM GMT 2026
+DepGaussPhi exit=0 t=4s
+DepGaussCore exit=0 t=4s
+DepGaussPartI exit=0 t=5s
+DepGaussN2 exit=0 t=4s
+dep_gauss_thm_parts exit=0 t=3s

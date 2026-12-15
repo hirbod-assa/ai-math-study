@@ -1,0 +1,8 @@
+'AmbIV.dim_iv_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.Fn_ne_minV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.grad_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.Cset_Fn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.Fn_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.Fn_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.one_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.minV_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]

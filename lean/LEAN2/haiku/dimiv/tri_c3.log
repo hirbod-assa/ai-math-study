@@ -1,0 +1,96 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:730:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:762:17: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?u + ?v) ⬝ᵥ ?w
+in the target expression
+  (sv - qv) ⬝ᵥ (a • x + b • y) = a * (sv - qv) ⬝ᵥ x + b * (sv - qv) ⬝ᵥ y
+
+a b : ℝ
+x y : Fin 3 → ℝ
+⊢ (sv - qv) ⬝ᵥ (a • x + b • y) = a * (sv - qv) ⬝ᵥ x + b * (sv - qv) ⬝ᵥ y
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:765:17: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (?u + ?v) ⬝ᵥ ?w
+in the target expression
+  (rv - qv) ⬝ᵥ (a • x + b • y) = a * (rv - qv) ⬝ᵥ x + b * (rv - qv) ⬝ᵥ y
+
+a b : ℝ
+x y : Fin 3 → ℝ
+⊢ (rv - qv) ⬝ᵥ (a • x + b • y) = a * (rv - qv) ⬝ᵥ x + b * (rv - qv) ⬝ᵥ y
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:913:2: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Field 𝕜✝
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:1006:79: error: unsolved goals
+case inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one ∅))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one ∅)) + 1 / 15 * vecHead (Amb.one ∅) ∨
+    1 / 10 * vecHead (Amb.one ∅) +
+        (1 / 12 * vecHead (vecTail (Amb.one ∅)) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one ∅))))) ≤
+      0
+
+case inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {0}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {0})) + 1 / 15 * vecHead (Amb.one {0}) ∨
+    1 / 10 * vecHead (Amb.one {0}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {0})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {0}))))) ≤
+      0
+
+case inr.inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {1}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {1})) + 1 / 15 * vecHead (Amb.one {1}) ∨
+    1 / 10 * vecHead (Amb.one {1}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {1})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {1}))))) ≤
+      0
+
+case inr.inr.inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {2}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {2})) + 1 / 15 * vecHead (Amb.one {2}) ∨
+    1 / 10 * vecHead (Amb.one {2}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {2})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {2}))))) ≤
+      0
+
+case inr.inr.inr.inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {0, 1}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {0, 1})) + 1 / 15 * vecHead (Amb.one {0, 1}) ∨
+    1 / 10 * vecHead (Amb.one {0, 1}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {0, 1})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {0, 1}))))) ≤
+      0
+
+case inr.inr.inr.inr.inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {0, 2}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {0, 2})) + 1 / 15 * vecHead (Amb.one {0, 2}) ∨
+    1 / 10 * vecHead (Amb.one {0, 2}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {0, 2})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {0, 2}))))) ≤
+      0
+
+case inr.inr.inr.inr.inr.inr.inl
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one {1, 2}))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one {1, 2})) + 1 / 15 * vecHead (Amb.one {1, 2}) ∨
+    1 / 10 * vecHead (Amb.one {1, 2}) +
+        (1 / 12 * vecHead (vecTail (Amb.one {1, 2})) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one {1, 2}))))) ≤
+      0
+
+case inr.inr.inr.inr.inr.inr.inr
+⊢ 3 / 20 * vecHead (vecTail (vecTail (Amb.one univ))) ≤
+      1 / 12 * vecHead (vecTail (Amb.one univ)) + 1 / 15 * vecHead (Amb.one univ) ∨
+    1 / 10 * vecHead (Amb.one univ) +
+        (1 / 12 * vecHead (vecTail (Amb.one univ)) + -(11 / 60 * vecHead (vecTail (vecTail (Amb.one univ))))) ≤
+      0
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_tri.lean:1018:2: error: linarith failed to find a contradiction
+φ : Fin 3 → ℝ
+r : ℝ
+x y : Fin 3 → ℝ
+a b : ℝ
+ha : 0 ≤ a
+hb : 0 ≤ b
+hab : a + b = 1
+hx : r ≤ x ⬝ᵥ φ
+hy : r ≤ y ⬝ᵥ φ
+a✝ : a * x ⬝ᵥ φ + b * y ⬝ᵥ φ < r
+⊢ False
+failed

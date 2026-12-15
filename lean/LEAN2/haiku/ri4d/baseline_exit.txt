@@ -1,0 +1,4 @@
+baseline_ri_T4 exit 0
+baseline_ri_T4_general exit 0
+baseline_ri_T4_exist exit 0
+done

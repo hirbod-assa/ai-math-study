@@ -1,0 +1,14 @@
+/-
+rdu wave 2.  CLAIM rdu:wpieces (Theorem, binary bound of two- and three-piece utilities).
+(a) u PL on [c_0,c_2] with one interior knot, slopes sigma_1, sigma_2 > 0: sigma_1 >= sigma_2 gives
+phi_u = id; sigma_1 < sigma_2 gives phi_u = chi_{sigma_2/sigma_1}.  (b) u PL on [x_0,x_3] with three slopes:
+sigma_1 < sigma_2 > sigma_3 gives phi_u = chi_{sigma_2/sigma_1}; sigma_1 > sigma_2 < sigma_3 gives
+phi_u = chi_{sigma_3/sigma_2}.  In all these cases phi_u is convex.
+Main theorems: `LPB1.wpieces_a`, `LPB1.wpieces_b` (formulas for p in (0,1)), `LPB1.wpieces_convex_a`,
+`LPB1.wpieces_convex_b` (convexity of phi_u on [0,1]).
+Definitions against the document: `PLdata u n c σ` (knots c 0 < ... < c n, slopes σ 0, ..., σ (n-1) > 0,
+u affine with slope σ j on [c j, c (j+1)]); slopes are 0-indexed (the document's sigma_1 is `σ 0`).
+`chi s p = p/(p + s (1-p))`; `phi I u p` = infimum of R(y,x,p), as in rduwcex.lean, here with
+I = Set.Icc (c 0) (c n).  Convexity is `ConvexOn ℝ (Set.Icc 0 1) (phi I u)` (phi is 0 at 0, 1 at 1).
+Differences from the document: formulas stated for p in (0,1) (at 0 and 1 phi is 0 and 1 by definition).
+-/

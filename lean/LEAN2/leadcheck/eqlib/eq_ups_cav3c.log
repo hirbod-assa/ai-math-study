@@ -1,0 +1,120 @@
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:91:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:109:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:124:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:135:22: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:135:35: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:138:22: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:143:27: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:144:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:141:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:141:36: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:146:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:176:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:180:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:184:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:176:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:180:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:184:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:198:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:230:0: warning: automatically included section variable(s) unused in theorem `EqUpsCav3c.not_jackpot`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:286:8: warning: `Set.diff_eq_empty` has been deprecated: Use `Set.sdiff_eq_empty` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̲diff_eq_empty
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:287:8: warning: `MeasureTheory.measureReal_diff` has been deprecated: Use `MeasureTheory.measureReal_sdiff` instead
+
+Hint: Replace the deprecated name:
+  measureReal_s̲diff
+<PROOF>/LEAN2/eq/eq_ups_cav3c.lean:283:31: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EqUpsCav3c.w_cavex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.gamma_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.alloc_utility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.lamOpt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.pareto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.not_jackpot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.maximisers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.caution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsCav3c.no_nested_realisation' depends on axioms: [propext, Classical.choice, Quot.sound]

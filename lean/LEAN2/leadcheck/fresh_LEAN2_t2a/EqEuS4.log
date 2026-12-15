@@ -1,0 +1,2 @@
+'EqEuS4.individual_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuS4.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]

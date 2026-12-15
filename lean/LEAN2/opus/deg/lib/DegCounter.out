@@ -1,0 +1,31 @@
+<PROOF>/LEAN2/opus/deg/DegCounter.lean:34:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/deg/DegCounter.lean:42:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/deg/DegCounter.lean:117:57: warning: This simp argument is unused:
+  hy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/deg/DegCounter.lean:156:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/deg/DegCounter.lean:193:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RmDeg.dd_hh_neg_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_hh_neg_nonint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.dd_hh_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.rhoP_not_consN' depends on axioms: [propext, Classical.choice, Quot.sound]

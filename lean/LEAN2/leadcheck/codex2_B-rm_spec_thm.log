@@ -1,0 +1,13 @@
+'RMSpec.backtest_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.no_open_horizontal_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.mean_backtest_zero_reports' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_spec_thm.lean:136:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/B/rm_spec_thm.lean:150:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RMSpec.ratio_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.strict_midpoint_of_unique_minimizers' depends on axioms: [propext, Classical.choice, Quot.sound]

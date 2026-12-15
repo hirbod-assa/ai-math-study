@@ -1,0 +1,2 @@
+'FanO.rays3_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.rays3_zsign' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+INFRA | AtomlessUniform.lean, AtomlessFinite.lean | AtomlessUniform.realise_atomless, AtomlessFinite.exists_label | Rebuilt wave5 atomless realisation modules under the required runner.
+dep:cxmin:strong | PARTIAL | dep_cxmin_strong.lean + dep_cxmin_strong_atomless.lean | DepStrongAtomless.no_cx_minimum, DepStrongAtomless.exact_gap_atomless | Part (i) checked on every atomless probability space using wave5 realisation. Part (ii) still requires W1 cost transfer and the explicit perturbed law.

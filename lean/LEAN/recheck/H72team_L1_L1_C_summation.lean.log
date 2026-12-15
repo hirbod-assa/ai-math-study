@@ -1,0 +1,4 @@
+'L1C.term_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1C.sum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1C.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1C.B_ge_I_sub' depends on axioms: [propext, Classical.choice, Quot.sound]

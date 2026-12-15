@@ -1,0 +1,14 @@
+== chain 2 (ins:cor:W) Sat Dec 12 06:30:49 AM GMT 2026
+ins_thm_T exit=0 t=5s
+ins_thm_S exit=0 t=5s
+ins_S_exist exit=0 t=4s
+ins_S_kkt exit=0 t=7s
+ins_cor_W exit=0 t=1s
+ins_cor_W_full exit=0 t=4s
+== chain 2 (ins:cor:W) Sat Dec 12 06:32:29 AM GMT 2026
+ins_thm_T exit=0 t=5s
+ins_thm_S exit=0 t=5s
+ins_S_exist exit=0 t=4s
+ins_S_kkt exit=0 t=8s
+ins_cor_W exit=0 t=2s
+ins_cor_W_full exit=0 t=3s

@@ -1,0 +1,2 @@
+'MixS.small_combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixS.small_combination' depends on axioms: [propext, Classical.choice, Quot.sound]

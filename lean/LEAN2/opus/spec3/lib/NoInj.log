@@ -1,0 +1,2 @@
+'RMC.noInjLowerDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMC.noInj_prod' depends on axioms: [propext, Classical.choice, Quot.sound]

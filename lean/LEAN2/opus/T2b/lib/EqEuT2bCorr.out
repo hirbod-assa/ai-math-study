@@ -1,0 +1,4 @@
+'EqEuT2bFull.F_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.F_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.F_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2bFull.F_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

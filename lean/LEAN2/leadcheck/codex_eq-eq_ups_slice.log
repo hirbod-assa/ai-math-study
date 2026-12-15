@@ -1,0 +1,2 @@
+'EqUpsSlice.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsSlice.nonconvex' depends on axioms: [propext, Classical.choice, Quot.sound]

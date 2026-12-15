@@ -1,0 +1,128 @@
+<PROOF>/LEAN/LP-F/F601_Indices.lean:116:0: warning: automatically included section variable(s) unused in theorem `LPF.Idx.ne_of_disj`:
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:206:12: warning: This simp argument is unused:
+  Finpartition.card_bot
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [kk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:444:0: warning: automatically included section variable(s) unused in theorem `LPF.Idx.affine_to_inv`:
+  hm
+  hn
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hm hn in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:548:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:549:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:550:46: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:551:50: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:552:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:633:0: warning: automatically included section variable(s) unused in theorem `LPF.Idx.inv_to_formT1c_ge5`:
+  hm
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hm in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:806:0: warning: automatically included section variable(s) unused in theorem `LPF.Idx.inv_to_formT1c_eq4`:
+  hm
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hm in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:911:0: warning: automatically included section variable(s) unused in theorem `LPF.Idx.affine_of_mu`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1054:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1054:51: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1108:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1110:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1156:54: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1159:22: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1169:63: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1182:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1257:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1258:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1259:52: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1260:61: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1261:61: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-F/F601_Indices.lean:1262:61: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'LPF.Idx.T1a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.inv_to_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.affine_to_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1a_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1a_n3_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1a_n3_not_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.formT1c_to_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1c_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1b_ge5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1b_eq4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1b_eq4_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.T1b_eq4_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.null_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.null_n3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

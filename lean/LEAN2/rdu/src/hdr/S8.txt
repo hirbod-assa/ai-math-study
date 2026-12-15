@@ -1,0 +1,33 @@
+/-
+rdu wave 2.  CLAIM rdu:S8 (Theorem, kappa(S) >= 8), full statement.
+In words: for each k = 3..7 there are an S-shaped piecewise-linear utility u on [0,1] with rational
+knots and values and a step weighting h with k+1 rational jumps such that (u,h) is k-WRA and a
+lottery with k+1 values has positive gap.  Hence kappa(S) >= 8 and kappa(U_r) >= 8 for r >= 1.
+Main theorems: `LPB1.SA.pair`, `SB.pair`, `SC.pair`, `SD.pair`, `SE.pair` (k = 3..7, the pairs SA-SE
+of the proof, exact gaps), `LPB1.kappa_S_ge_8`, `LPB1.kappa_U_ge_8`.
+Definitions against the document (APPROACH/claims/rdu.tex, "Definitions" of rdu:sub0 and rdu:sub1):
+  * `Lottery` (finite set of values with positive masses summing to 1), `X.InI a b`, `X.S t = P(X>=t)`,
+    `X.Sgt t = P(X>t)`, `X.mean`, `V u h X = sum_x [h(S x) - h(Sgt x)] u x`, `gap u h X = V - u(E X)`,
+    `WRA a b u h`, `kWRA k a b u h`, `IsUtility a b u` (continuous, strictly increasing on [a,b]),
+    `IsWeighting h` (non-decreasing [0,1] -> [0,1], h 0 = 0, h 1 = 1): shared definitions of LP-B1
+    (the bridge theorems `V_eq_credit`, `V_ofCredit` below show V is the indexed formula of the text).
+  * `Cert.SShaped u`: exists c in [0,1], u convex on [0,c] and concave on [c,1].  `Cert.InU r u`:
+    r+1 consecutive closed intervals covering [0,1] with u convex or concave on each (degenerate
+    intervals allowed in the inclusion S in U_r).
+  * "kappa(C) >= 8" is stated as: for every k <= 7 there is a pair with u in C that is k-WRA and not
+    WRA.  (I = [0,1]; kappa quantifies over all compact intervals, so this is enough.)
+  * `Cert.Inst`: the integer data of a pair.  `I.u = plOf ...` is the piecewise-linear interpolation of
+    the knots (C_i/Dc, U_i/Du); `I.h s = sum_{i : level i <= s} jump i` is the right-continuous step
+    weighting (`jump i = g_i/Dg`, `level i = sum_{j>=i} Delta_j/Dp`; `Inst.rightCont`), with
+    `Inst.J = number of jumps`, the largest level being 1.  The list `rem` stores (g, Delta) in
+    increasing order of the values of the bad lottery, i.e. in decreasing order of the jump points.
+Proof of k-WRA (a different route from the text, which enumerates the set E_k of Lemma rdu:red):
+  for a lottery with at most k values, V_h = sum_j gamma_j u(z_j) with z_j the quantiles
+  (`V_step`), E X >= sum_j (tau_j - tau_{j-1}) z_j (`mean_quant`), and two adjacent z_j coincide
+  (`Inst.kWRA_of`).  Each of the k merged problems is a maximum over a compact set of ordered
+  vectors; a maximiser of largest norm has all coordinates at knots except at most one block, whose
+  mean is then a convex kink (`Cert.check_sound`).  These finitely many cases are checked by the
+  kernel (`decide +kernel`, natural-number arithmetic; no native_decide).  The data were parsed from
+  APPROACH/proofs/rdu.tex by script (gen/data.py), which also re-checked the printed gaps.
+Differences from the document: none in the statement.
+-/

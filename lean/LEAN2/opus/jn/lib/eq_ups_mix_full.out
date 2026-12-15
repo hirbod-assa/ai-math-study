@@ -1,0 +1,2 @@
+'EqUpsMixFull.eq_ups_mix_cavex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsMixFull.eq_ups_mix_last' depends on axioms: [propext, Classical.choice, Quot.sound]

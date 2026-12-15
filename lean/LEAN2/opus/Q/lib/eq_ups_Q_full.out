@@ -1,0 +1,7 @@
+'EqUpsQFull.choq_eq_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.part_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.part_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.part_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.hrdu_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.hrdu_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.eq_ups_Q_full' depends on axioms: [propext, Classical.choice, Quot.sound]

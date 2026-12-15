@@ -1,0 +1,36 @@
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:188:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:192:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:199:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:203:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:188:66: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:192:66: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:199:77: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:203:77: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'EqRduGamma.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduGamma.singular_large_endowment' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/A/eq_rdu_gamma.lean:316:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'EqRduGamma.utility_eq_rho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduGamma.lebesgue_instance' depends on axioms: [propext, Classical.choice, Quot.sound]

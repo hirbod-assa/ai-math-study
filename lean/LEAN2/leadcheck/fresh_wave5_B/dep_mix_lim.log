@@ -1,0 +1,14 @@
+'dep_bernoulli_floor_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_deficit_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_phase_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/wave5/B/dep_mix_lim.lean:203:5: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+<PROOF>/LEAN2/wave5/B/dep_mix_lim.lean:204:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+'dep_bernoulli_coupling_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_bernoulli_W' depends on axioms: [propext, Classical.choice, Quot.sound]

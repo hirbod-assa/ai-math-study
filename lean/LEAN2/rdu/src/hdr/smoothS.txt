@@ -1,0 +1,14 @@
+/-
+rdu wave 2.  CLAIM rdu:smoothS (Corollary), full statement.
+In words: kappa(S) >= 8 holds also when only continuous strictly increasing weightings are allowed.
+Main theorem: `LPB1.kappa_S_ge_8_continuous`: for every k <= 7 there are an S-shaped continuous
+strictly increasing utility u on [0,1] and a continuous strictly increasing weighting h' such that
+(u,h') is k-WRA and not WRA.
+Definitions against the document: the same as in rduS8.lean (`Lottery`, `V`, `WRA`, `kWRA`,
+`IsUtility`, `IsWeighting`, `Cert.SShaped`; `Cert.Inst` holds the integer data of the pairs SA-SE).
+Proof: the five certified pairs SA-SE (k-WRA by kernel certificate, exact positive gaps), each u
+checked to be bi-Lipschitz (`Cert.PL_biLip`) and each step h constant on [tau,1), then the smoothing
+theorem (`LPB1.smoothing_general`, the LP-B1 formalisation of rdu:smooth).  So the corollary is no
+longer conditional: the hypotheses of rdu:smooth on the instances are checked here.
+Differences from the document: none.
+-/

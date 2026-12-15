@@ -1,0 +1,18 @@
+/-
+rdu wave 2.  CLAIM rdu:wcts (Proposition, continuous strictly increasing weightings), CONDITIONAL on part (i).
+Let u be the PL utility through (0,0),(1,1),(7,13),(8,17) on [0,8] (u of rdu:wcex2(a)) and h_1, h_2 the continuous PL
+weightings through the listed nodes.  Claims: both strictly increasing; (i) h_1, h_2 in W_u; (ii) max(h_1,h_2) is continuous,
+strictly increasing and <= phi_u but not WRA (gap 212386/14917875 on the lottery 0, 8/3, 8 with probabilities 2/25, 11/175,
+6/7); (iii) h_1 is not <= psi_u (psi_u = largest convex function <= phi_u).
+Main theorems: `LPB1.H1_props`, `H2_props`, `Hm_props` (weighting, continuous, strictly increasing), `gap_Hm`, `wcts_not_WRA`, `wcts_iii`
+(unconditional), `wcts_ii_le`, `wcts_iii_cond` (under the hypotheses `hW1 : H1 ∈ Wu (Icc 0 8) u2`, `hW2 : H2 ∈ Wu ..`).
+Lean content: h_1, h_2 are defined as `plh` (continuous PL, node data in the statement of the definitions
+`H1`, `H2`); proved unconditionally: both are continuous strictly increasing weightings on [0,1]; the exact gap of max(h_1,h_2) on
+the lottery X2 equals 212386/14917875 > 0 (so max(h_1,h_2) is not WRA); every convex minorant psi of phi_u on [0,1] has
+psi(6/7) <= 27981/37555 < h_1(6/7) = 654/875, hence h_1 is not <= psi_u (phi_u(21/25) = 21/29 and phi_u(22/25) = 143/185 are
+computed from rdu:wcompact(c) with the knots {1/8,7/8}).  Under the HYPOTHESES (i) `H1 ∈ Wu` and `H2 ∈ Wu` (the exact
+computation of the document, NOT formalised here) also: max(h_1,h_2) <= phi_u, and h_1 in W_u with h_1 not <= psi_u.
+Definitions: `plh x0..x4 y0..y4` is the sum of the clamped segments with slopes (y_{i+1}-y_i)/(x_{i+1}-x_i); `Wu I u`,
+`phi I u`, `WRAon` as in rduwlattice.lean/rduwcex.lean; `psi_u` is not defined (any convex ψ ≤ φ on [0,1] is covered).
+Differences from the document: (i) is a hypothesis, not proved.
+-/

@@ -1,0 +1,3 @@
+<PROOF>/LEAN2/opus/cxmin3/CxRestGlue.lean:58:10: warning: `Measurable.ennreal_tsum` has been deprecated: Use `Measurable.tsum` from `Mathlib.MeasureTheory.Constructions.Polish.Basic` instead
+'CxRest.measurable_piK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxRest.glue' depends on axioms: [propext, Classical.choice, Quot.sound]

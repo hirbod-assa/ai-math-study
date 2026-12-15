@@ -1,0 +1,29 @@
+<PROOF>/LEAN2/opus/cxmin/CxMinIII.lean:40:0: warning: automatically included section variable(s) unused in theorem `CxMin.avg_apply`:
+  [MeasurableSingletonClass α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/cxmin/CxMinIII.lean:55:38: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/cxmin/CxMinIII.lean:129:10: warning: This simp argument is unused:
+  Set.indicator_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hA.eq_iff, Ne.symm hl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/cxmin/CxMinIII.lean:139:10: warning: This simp argument is unused:
+  Set.indicator_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CxMin.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.no_cxMin_law1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.no_cxMin_law2' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,44 @@
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:100:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.int_lin2`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:204:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.rho2_lawinv`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:235:59: warning: Variable name `ha0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:235:80: warning: Variable name `hb0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RmPrudP2.rho2_S_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:343:0: warning: automatically included section variable(s) unused in theorem `RmPrudP2.bu`:
+  [IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:471:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/wave5/B/rm_prud_ex_p2.lean:477:21: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'RmPrudP2.rhoMin_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudP2.rhoMin_empty_subdifferential' depends on axioms: [propext, Classical.choice, Quot.sound]

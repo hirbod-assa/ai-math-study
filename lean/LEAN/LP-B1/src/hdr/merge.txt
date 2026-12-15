@@ -1,0 +1,25 @@
+/-
+CREDIT result: Part B, Lemma 2.8 (pB:merge), parts (i) and (ii), partB.tex l.69-73.
+Statement in words: (i) if u is concave on [x_i,x_j] and h(S_l) is weakly below the chord of h on
+  [S_{j+1}, S_i] for l = i+1..j, replacing x_i..x_j by their conditional mean keeps E X and does not lower
+  the gap.  (ii) if a < x_i < b, u'(x_i) > 0 exists and h is strictly above its chord on [S_{i+1}, S_i] at
+  some point, splitting x_i into two values gives a lottery with the same mean and strictly larger gap.
+Lean statement: `LPB1.merge_lemma` (part (i)), `LPB1.split_lemma` (part (ii)).  FULL.
+  (i): hypotheses `IsUtility a b u`, `IsWeighting h`, X in I, xi < xj values of X, `ConcaveOn ℝ [xi,xj] u`,
+  chord condition for every value x with xi < x ≤ xj (these are exactly the levels S_{i+1..j}).  Conclusion:
+  the merged lottery `X.merge xi xj` (= law of X with values in [xi,xj] sent to their conditional mean
+  `X.blockMean xi xj`) has the same mean, gap ≥, lies in I, its values are ȳ and the values of X outside
+  [xi,xj], with xi < ȳ < xj (so it has n-(j-i) values).
+  (ii): hypotheses X in I, value x with a < x < b, `HasDerivAt u d x`, d > 0, a level s' with
+  P(X>x) < s' < P(X≥x) at which h is strictly above the chord through (P(X>x), h(P(X>x))),
+  (P(X≥x), h(P(X≥x))).  Conclusion: ∃ Y in I, E Y = E X, #values(Y) = #values(X)+1, gap(Y) > gap(X).
+  For (ii) no monotonicity of u or h is needed (CREDIT assumes u utility, h weighting).
+@COMMON@
+  * chord of h on [q,s] at t: h q + (h s - h q)/(s - q) (t - q), written out in the hypotheses.
+Proof route: (i) note H8-note.tex Lemma lem:merge, l.381-392: Jensen for the concave u with the rank
+  weights, then ŷ ≤ ȳ by summation by parts (in Lean: the layer form applied to G = h - chord, truncated to
+  (S_{j+1}, S_i)).  (ii) note Lemma lem:split, l.394-407: the explicit split x_i - ϑδ, x_i + (1-ϑ)δ with
+  ϑ = (s' - S_{i+1})/p_i, and the first-order expansion of u at x_i (Lean: little-o form of HasDerivAt,
+  δ chosen below the neighbour gaps and the little-o radius).
+Not covered: nothing.
+-/

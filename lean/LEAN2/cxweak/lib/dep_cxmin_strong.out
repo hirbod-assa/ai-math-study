@@ -1,0 +1,77 @@
+'DepStrong.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.twoLevelGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.witness_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.equal_mixture_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:158:23: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [cost, stop]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:161:49: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [cost, stop]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:207:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:213:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:213:33: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:217:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:217:33: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:217:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:221:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:221:33: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:221:45: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:221:57: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:224:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:224:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:224:43: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/wave5/B/dep_cxmin_strong.lean:224:55: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'DepStrong.minimumCost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.minimumCost_witness_and_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrong.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

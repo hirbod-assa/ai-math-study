@@ -1,0 +1,21 @@
+<PROOF>/LEAN2/opus/dom/QParts.lean:33:0: warning: automatically included section variable(s) unused in theorem `EqUpsQFull.comp_ext`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/dom/QParts.lean:151:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/dom/QParts.lean:152:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/opus/dom/QParts.lean:158:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'EqUpsQFull.part_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.mix_alloc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsQFull.part_i' depends on axioms: [propext, Classical.choice, Quot.sound]

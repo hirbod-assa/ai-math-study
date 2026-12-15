@@ -1,0 +1,4 @@
+'FanO.cert_rays3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.cert_rays4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.cert_rays5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FanO.suff_by_certs' depends on axioms: [propext, Classical.choice, Quot.sound]

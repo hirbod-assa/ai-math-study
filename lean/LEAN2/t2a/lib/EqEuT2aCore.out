@@ -1,0 +1,15 @@
+<PROOF>/LEAN2/t2a/EqEuT2aCore.lean:408:9: warning: Variable name `l` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _l
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/t2a/EqEuT2aCore.lean:415:9: warning: Variable name `l` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _l
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'EqEuT2aFull.f_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.g_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqEuT2aFull.exists_fg' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,59 @@
+CxFamA exit=0 t=2s Sat Dec 12 09:02:53 AM GMT 2026
+'CxMin3.fam_20_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_20_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_20_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_20_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+CxFailsB exit=0 t=2s Sat Dec 12 09:02:55 AM GMT 2026
+ChB_0 exit=0 t=59s Sat Dec 12 09:03:54 AM GMT 2026
+ChB_1 exit=0 t=75s Sat Dec 12 09:05:09 AM GMT 2026
+ChB_2 exit=0 t=3s Sat Dec 12 09:05:12 AM GMT 2026
+CxFamB exit=0 t=2s Sat Dec 12 09:05:14 AM GMT 2026
+'CxMin3.fam_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_12_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin3.fam_13_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+CxMainAB exit=1 t=3s Sat Dec 12 09:05:17 AM GMT 2026
+<PROOF>/LEAN2/opus/cxmin3/CxMainAB.lean:40:71: error: Tactic `decide` failed to reduce
+  @decide (∀ f ∈ FAILS_12_6, (f.toFinset.sort fun x1 x2 => x1 ≤ x2) = f)
+    (List.decidableBAll (fun f => (f.toFinset.sort fun x1 x2 => x1 ≤ x2) = f) FAILS_12_6)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqList` and `List.decidableBAll`, reduction got stuck at
+  match [0, 1, 4, 5, 7, 12].toFinset.sort fun x1 x2 => x1 ≤ x2 with
+  | [] =>
+    match [0, 1, 4, 5, 7, 12] with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match [0, 1, 4, 5, 7, 12] with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | { decide := true, reflects_decide := hab } =>
+        match as.hasDecEq bs with
+        | { decide := true, reflects_decide := habs } => isTrue ⋯
+        | { decide := false, reflects_decide := nabs } => isFalse ⋯
+      | { decide := false, reflects_decide := nab } => isFalse ⋯
+<PROOF>/LEAN2/opus/cxmin3/CxMainAB.lean:41:71: error: Tactic `decide` failed to reduce
+  @decide (∀ f ∈ FAILS_13_5, (f.toFinset.sort fun x1 x2 => x1 ≤ x2) = f)
+    (List.decidableBAll (fun f => (f.toFinset.sort fun x1 x2 => x1 ≤ x2) = f) FAILS_13_5)
+to `true` or `false`.
+
+After unfolding the instances `instDecidableEqList` and `List.decidableBAll`, reduction got stuck at
+  match [0, 1, 5, 7, 13].toFinset.sort fun x1 x2 => x1 ≤ x2 with
+  | [] =>
+    match [0, 1, 5, 7, 13] with
+    | [] => isTrue ⋯
+    | head :: tail => isFalse ⋯
+  | a :: as =>
+    match [0, 1, 5, 7, 13] with
+    | [] => isFalse ⋯
+    | b :: bs =>
+      match decEq a b with
+      | { decide := true, reflects_decide := hab } =>
+        match as.hasDecEq bs with
+        | { decide := true, reflects_decide := habs } => isTrue ⋯

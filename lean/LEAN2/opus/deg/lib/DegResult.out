@@ -1,0 +1,5 @@
+'RmDeg.rm_prud_deg_only_if' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.rm_prud_deg_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.rm_prud_deg_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.rm_prud_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmDeg.rm_prud_deg_three_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

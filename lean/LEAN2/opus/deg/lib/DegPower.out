@@ -1,0 +1,20 @@
+<PROOF>/LEAN2/opus/deg/DegPower.lean:134:30: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hinge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/deg/DegPower.lean:174:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+<PROOF>/LEAN2/opus/deg/DegPower.lean:182:14: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RmDeg.rhoP_consN_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]

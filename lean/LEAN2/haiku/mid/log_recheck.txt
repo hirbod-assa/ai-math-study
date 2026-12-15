@@ -1,0 +1,70 @@
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:155:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:172:37: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:206:71: warning: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [intervalIntegral.integral_const, smul_eq_mul, sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:253:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:270:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:292:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:360:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:374:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:385:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:444:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/haiku/mid/DepMidProb.lean:574:39: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DepMidProb.integral_max_lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.sumTail_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.cellTail_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.weightedProb_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.weightedProb_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.lawTail_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.weightedProb_lt_lawTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.lawTail_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.lawTail_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.lawTail_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepMidProb.stairDensity_noninc' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m9.595s
+user	0m13.777s
+sys	0m1.939s

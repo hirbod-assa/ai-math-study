@@ -1,0 +1,7 @@
+<PROOF>/LEAN2/wave5/B/AtomlessFinite.lean:57:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+'AtomlessFinite.exists_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtomlessFinite.integral_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtomlessFinite.measureReal_label' depends on axioms: [propext, Classical.choice, Quot.sound]

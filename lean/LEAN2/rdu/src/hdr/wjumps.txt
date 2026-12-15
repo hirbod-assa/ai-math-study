@@ -1,0 +1,12 @@
+/-
+rdu wave 2.  CLAIM rdu:wjumps (Proposition, number of jumps).
+For a right-continuous step weighting with jump points tau_1<...<tau_J: (u,h) is WRA iff (J+1)-WRA, and
+iff J-WRA when tau_J=1; consequently k-WRA and not WRA force at least k jump points in (0,1).
+Main theorems: `LPB1.wjumps` (all three statements), `LPB1.step_reduction` (Lemma rduP:wstep: the lottery
+X' with masses Delta tau_j at the quantiles z_j and 1-tau_J at the minimum has the same V_h and smaller mean).
+Definitions against the document: the step weighting is `h s = sum_{j<J} [τ j ≤ s] γ j` with
+0<τ 0<...<τ (J-1)<=1, h 1 = 1 (so sum γ = 1), as in the text (0-indexed); `X.quant t` is the largest value x
+with P(X>=x) >= t, i.e. z_j = x_{iota(j)}.  γ_j >= 0 is not needed.  "at least k jump points in (0,1)" is
+`k ≤ card {j<J | τ j < 1}`.  `IsUtility a b u`, `WRA`, `kWRA`: as in LP-B1.
+Differences from the document: none.
+-/

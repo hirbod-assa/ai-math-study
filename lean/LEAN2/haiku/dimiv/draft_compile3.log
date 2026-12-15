@@ -1,0 +1,5 @@
+'AmbDim.Stair.M_le_three_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.Stair.B_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.tri_nondeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.qv_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.qv_free_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

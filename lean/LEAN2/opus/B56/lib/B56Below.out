@@ -1,0 +1,51 @@
+<PROOF>/LEAN2/opus/B56/B56Below.lean:53:0: warning: automatically included section variable(s) unused in theorem `InsB56.Tc_density`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:142:24: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/B56/B56Below.lean:220:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/opus/B56/B56Below.lean:225:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/opus/B56/B56Below.lean:218:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:223:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:248:9: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:270:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:278:12: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:327:69: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/B56/B56Below.lean:372:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/opus/B56/B56Below.lean:377:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/opus/B56/B56Below.lean:406:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/B56/B56Below.lean:370:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:375:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/opus/B56/B56Below.lean:392:10: warning: Unused tactic linter: `dsimp only` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'InsB56.I0_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.below_core' depends on axioms: [propext, Classical.choice, Quot.sound]

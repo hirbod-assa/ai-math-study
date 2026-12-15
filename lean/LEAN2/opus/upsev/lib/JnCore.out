@@ -1,0 +1,3 @@
+'JnCore.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JnCore.V_le_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JnCore.Jn_third' depends on axioms: [propext, Classical.choice, Quot.sound]

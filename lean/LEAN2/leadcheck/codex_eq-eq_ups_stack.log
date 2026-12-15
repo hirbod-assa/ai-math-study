@@ -1,0 +1,2 @@
+'EqUpsStack.stacking_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsStack.optimum_of_stacking' depends on axioms: [propext, Classical.choice, Quot.sound]

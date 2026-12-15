@@ -1,0 +1,2 @@
+'DepGauss.checkTailLink_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepGauss.dep_gauss_iv_low' depends on axioms: [propext, Classical.choice, Quot.sound]

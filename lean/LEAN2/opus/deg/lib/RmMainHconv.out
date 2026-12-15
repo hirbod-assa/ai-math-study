@@ -1,0 +1,6 @@
+<PROOF>/LEAN2/opus/deg/RmMainHconv.lean:80:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'RmMain.floor_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.H_convex' depends on axioms: [propext, Classical.choice, Quot.sound]

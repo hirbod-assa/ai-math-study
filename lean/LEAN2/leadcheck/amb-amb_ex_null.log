@@ -1,0 +1,6 @@
+'LPF.Idx.ExNull.null0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExNull.with3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExNull.with4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExNull.with5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExNull.others' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExNull.exist' depends on axioms: [propext, Classical.choice, Quot.sound]

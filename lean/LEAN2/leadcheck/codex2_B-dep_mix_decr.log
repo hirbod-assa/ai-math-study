@@ -1,0 +1,2 @@
+'dep_decr_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_decr_additive_of_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

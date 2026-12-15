@@ -1,0 +1,14 @@
+<PROOF>/LEAN2/opus/rm_main/RmMainOnlyIf.lean:41:18: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/rm_main/RmMainOnlyIf.lean:171:58: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/rm_main/RmMainOnlyIf.lean:218:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RmMain.onlyif_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.cons_to_C' depends on axioms: [propext, Classical.choice, Quot.sound]

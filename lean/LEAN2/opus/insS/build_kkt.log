@@ -1,0 +1,7 @@
+'InsSF.exists_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.foc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.budget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.exists_KKT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.ins_thm_S_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsSF.T_i_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'RMWass.exp_quantile_identity_outside_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMWass.no_largest_cdf_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMWass.no_largest_exp_ball' depends on axioms: [propext, Classical.choice, Quot.sound]

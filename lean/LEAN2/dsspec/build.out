@@ -1,0 +1,54 @@
+'RMSpec.backtest_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.no_open_horizontal_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.mean_backtest_zero_reports' depends on axioms: [propext, Classical.choice, Quot.sound]
+<scratch>/spec_ax.lean:164:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<scratch>/spec_ax.lean:178:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'RMSpec.ratio_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.strict_midpoint_of_unique_minimizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+<scratch>/spec_ax.lean:516:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<scratch>/spec_ax.lean:526:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<scratch>/spec_ax.lean:634:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<scratch>/spec_ax.lean:644:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'RMSpec.lower_bound_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.ebacktest_lower_bound_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.convex_lower_bound_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.spectral_upper_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.spectral_upper_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.spectral_count_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.spectral_count_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.not_backtestable_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.not_convex_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.is_mean_or_one_es_iff_finite_spectrum_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.one_backtestable_iff_mean_or_one_es' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.spectral_count_backtest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RMSpec.one_backtestable_iff_mean_or_one_es' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'RmSubmod2.Hyp.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmod2.Hyp.convexOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmSubmod2.Hyp.submodular' depends on axioms: [propext, Classical.choice, Quot.sound]

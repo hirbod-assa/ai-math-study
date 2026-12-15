@@ -1,0 +1,5 @@
+'WassA.wass_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassA.Dfun_eq_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassExp.qexp_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassExp.qexp_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassUL.D_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

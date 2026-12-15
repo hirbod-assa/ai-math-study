@@ -1,0 +1,13 @@
+dep_cxmin_strong (src <PROOF>/LEAN2/wave5/B) exit=0 t=22s
+EqAtomless (src <PROOF>/LEAN2/wave5/B) exit=0 t=2s
+AtomlessFinite (src <PROOF>/LEAN2/wave5/B) exit=0 t=1s
+dep_cxmin_strong_atomless (src <PROOF>/LEAN2/wave5/B) exit=0 t=15s
+EqUniformLaw (src <PROOF>/LEAN2/wave5/B) exit=0 t=2s
+AtomlessUniform (src <PROOF>/LEAN2/wave5/B) exit=0 t=3s
+W1Comonotone (src <PROOF>/LEAN2/wave5/B) exit=0 t=2s
+CdfTransform (src <PROOF>/LEAN2/wave5/B) exit=0 t=2s
+dep_cxmin_strong_ii (src <PROOF>/LEAN2/wave5/B) exit=0 t=5s
+CxNested (src <PROOF>/LEAN2/cxstrong) exit=0 t=3s
+dep_cxmin_strong_ii_atoms (src <PROOF>/LEAN2/cxstrong) exit=0 t=4s
+dep_cxmin_strong_example (src <PROOF>/LEAN2/cxstrong) exit=0 t=4s
+dep_cxmin_strong_example (src <PROOF>/LEAN2/cxstrong) exit=0 t=5s

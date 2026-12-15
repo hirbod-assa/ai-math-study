@@ -1,0 +1,3 @@
+'InsB56.B56a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.B56a_eps_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.B56a_epsilon_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2049 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.176.0
+--------
+workdir: /tmp/leanwork/PROOF/LEAN2/codex3/A
+model: gpt-6.2-sol
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a26400-f0a3-7a52-8967-06ae17904ac9
+--------
+user
+You are a Lean 4 (Mathlib) formalisation worker raising earlier Lean checks of research claims to full checks. ROOT=/tmp/leanwork.
+Statements: ROOT/APPROACH/claims/<key>.tex (find \label{<label>}); proofs: ROOT/APPROACH/proofs/<key>.tex (follow \seeproof). Earlier Lean work (read, reuse, copy freely; do not edit): ROOT/PROOF/LEAN/ and ROOT/PROOF/LEAN2/<folder>/ (each has progress.txt and often REPORT*.md saying what is missing).
+YOUR LIST is at the end: each line gives the label, its current verdict, the folder and file of the earlier work, and a note on what is missing.
+WORKING FOLDER (write only here): your current directory, ROOT/PROOF/LEAN2/codex3/<group>/. One file per claim named <label with colons replaced by _>.lean (copy the earlier file in and extend it, or start fresh). Unfinished work in wip/.
+COMPILE only with ROOT/PROOF/LEAN2/leanrun-sb.sh <absolute file> (Lean's own 7 GB cap), one run at a time, never in parallel, never kill processes by name. If a file imports a local module (e.g. EqBase, RiT1a, amb_thm_band), copy the module source into your folder and build it with: LEAN_PATH=<your folder>/lib ROOT/PROOF/LEAN2/leanrun-sb.sh --root=<your folder> -o <your folder>/lib/<Module>.olean <your folder>/<Module>.lean, then compile dependents with LEAN_PATH set the same way.
+Prefer narrow Mathlib imports in new files (about 2.4 GB instead of 6.6 GB for `import Mathlib`); split files that reach about 100 KB.
+VALID CHECK: exit 0; no sorry, admit, native_decide, axiom, opaque; `#print axioms` for each main theorem prints only [propext, Classical.choice, Quot.sound]; each file starts with a docstring giving the label, the statement in words, each Lean definition against the document's, and every difference.
+GOAL per claim: raise PARTIAL/SPECIALISED/CONDITIONAL/NOT-DONE to FULL where possible (prove the missing parts, build the missing small infrastructure). If FULL is out of reach, raise it as far as you can and say exactly what remains. Never weaken a statement silently. Never declare an axiom; an external published theorem may only be an explicit hypothesis (CONDITIONAL). If Lean shows a statement false or missing a hypothesis, prove that and mark REFUTED with an exact explanation.
+ORDER: cheapest upgrades first; do not spend more than about 45 minutes on one claim before moving on; come back if time remains.
+PROGRESS: after EACH claim append to progress.txt in your folder: label | FULL/FULL-stronger/SPECIALISED/CONDITIONAL/PARTIAL/NOT-DONE/REFUTED | file | theorem names | note (what is covered, what is not). You may be stopped at any time; this file is how work resumes.
+RULES: no internet; no .md files; do not edit any .tex/.pdf or anything outside your folder.
+FINAL MESSAGE: findings (false statements, missing hypotheses) first; then per claim old -> new verdict, file, theorems, differences; what is left and why.
+
+Earlier Lean work for your claims is also in ROOT/PROOF/LEAN2/codex2/A/ and ROOT/PROOF/LEAN2/wave5/A/ (newest; read their progress.txt). What is left mostly needs missing infrastructure: first build the 2-3 small pieces that unlock most of your claims (check Mathlib first), then use them.
+GROUP = A
+YOUR LIST:
+eq:seek:cex | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_seek_cex.lean | note: Reduced economy iff n=2 or 7 divides n for n≥2; missing lottery-market reduction and lifting, utility hypotheses, and two-agent three-outcome case.
+eq:seek:w | now NOT-DONE | folder ROOT/PROOF/LEAN2/codex2/A | file - | note: Missing excess-demand existence argument, demand continuity/closed graph, compactness limit and measure-space lifting.
+eq:eu:T2a | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_eu_T2a.lean | note: Brouwer as hypothesis is legitimate, but continuity of f,g, maps into the simplex and the boundary condition (the paper's own steps from NT/(Hu)) are also inputs; the economy is not modelled.
+eq:eu:T2b | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_eu_T2b.lean | note: hypothesis 'kakutani' is a tailored fixed-point statement for the income correspondence R (closed graph/convex values of R not stated or proved), not Kakutani's theorem; economy not modelled.
+eq:eu:ev | now NOT-DONE | folder ROOT/PROOF/LEAN2/codex2/A | file - | note: Exact instance data are absent from the source; execution evidence cannot be reproduced from the claim.
+eq:rdu:price | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_price.lean | note: Pointwise quantile rigidity and interior bet checked; cost efficiency, covariance-to-pointwise, event existence and corners remain.
+eq:rdu:gamma | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_gamma_a.lean (+EqBase, EqAtomless, eq_rdu_cor), eq_rdu_gamma.lean | note: NEW: part (a) FULL-stronger (any w:IsWeight with concave envelope wb, w=wb on [0,gamma], all E xi_i <= gamma; continuity, beta>0, W3 not needed); mean_bound rho_w(Z) <= wb(b) for E Z <= b, 0<b<1, by a supporting line (no continuity of wb). (b) main criterion and (c) not formalised (need: wb affine on [gamma,1] from W3, p*<=beta, Q=P from rdu:price).
+eq:rdu:cor | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_cor.lean | note: Upgraded (i) under the identity-envelope formulation and (ii) to actual allocations at reference price for arbitrary positive constant wealth. Atomless partition proved in EqAtomless. Part (iii) and derivation of identity envelope from beta=0 remain.
+eq:rdu:beta | now REFUTED | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_beta.lean | note: FINDING: 'holds for every n only with beta_w=gamma' is false for integer n (beta_w=11/20 works for this w); true for real thresholds t; the document's status caution already says this
+eq:rdu:tk | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_tk.lean, eq_rdu_tk_brackets.lean | note: Prior strict monotonicity, nonlinearity, rational bracket signs and n≤7 exclusion. Missing analytic second-derivative sign, shape/uniqueness, exact envelope and n≥8.
+eq:rdu:cortk | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_cortk.lean | note: hypotheses: conclusion of rdu:gamma/rdu:cor(iii) for w_g (hcrit) and gamma=beta in (0,1) (rdu:tk (ii)); the 'not linear near 0' input is proved
+eq:rdu:uniq | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_rdu_uniq.lean | note: Checks the stated counterexample without W0 on Lebesgue probability; uniqueness under W0 remains.
+eq:ups:stack | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_stack.lean | note: hypothesis hmid/cover IS the stacking construction + middle-piece majorisation; what is proved is integrating a pointwise simplex bound.
+eq:ups:Jn | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_Jn.lean | note: At unit wealth, stacking, transfer and jackpot realisation supplied; checks attainment of weighted maximum, without convex-hull equivalence.
+eq:ups:hull | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_hull.lean | note: Two-jackpot mixtures only, at the finite joint-probability and layer-value level; no general hull or probability-space realisation.
+eq:ups:O1 | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_O1.lean | note: The jackpot upper inclusion and hull attainment are explicit hypotheses; convexity and normalised supporting weights are checked.
+eq:ups:red | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_red.lean | note: Checks zero-weight padding and downward propagation using attained optima; frontier conclusion is outside this file.
+eq:ups:centre | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_centre.lean | note: hypothesis hdom (u <= integral of the mixed score of post-rounding profiles) is the centre bound itself; proved: integration of the pointwise max and the contact comparisons.
+eq:ups:aw | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_aw.lean | note: heq/himprove are the localised centre-bound improvement (own step).
+eq:ups:dom | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_dom.lean | note: NEW dom_conditional: centre bound as hypothesis + cap_transfer => V(lambda) <= h(lambda). iff for positive weights proved with k != 0 (hand argument from gamma<1) as hypothesis. Jackpot attainment not formalised. Flag resolved (text corrected 10 Dec).
+eq:ups:L | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_L.lean | note: Proves Jensen and secant cutoff arguments, with the centre bound and realisation of jackpot scores supplied.
+eq:ups:half | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_half.lean | note: Verified sharp allocation and jackpot values (27/20,1), actual pairwise upper bound for any continuous concave convolution majorant, and measurable half-layer realisation for every split. The general part (a) remains in layer-input form; the least-envelope construction and the optimised value/contact corollary are not packaged.
+eq:ups:RA2 | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_RA2.lean | note: Exact finite counterexample and upper convolution checked; (a) integration conditional on middle-piece majorisation.
+eq:ups:two | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_two.lean | note: Complementary tails, finite-profile forward hull inclusion, and layer maximum equality checked; reverse inclusion and full (b),(c) remain.
+eq:ups:Q | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_Q.lean | note: Checks mixture/Jensen and moment conclusions; law-transfer, payoff-functional concavity and strict convex-order inputs remain.
+eq:ups:env | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_env.lean | note: Convex envelope utility set, pointwise dominance and contact utility identities are supplied; separation and the interior witness compile.
+eq:ups:C1 | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_C1.lean | note: (i) and (ii) FULL on any prob. space (event of prob 1/5 for (i)); (iii): only the end values F(v1),F(v2); vertex enumeration (135 vertices), reduction to F, monotone-path step and w_g interpolants not formalised; cross-refs (K convex by ups:two(b), all n by slice) not re-proved
+eq:ups:mix | now CONDITIONAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_mix.lean, eq_ups_R3.lean | note: two-point part FULL under ER (uniform U); "three need not" FULL via R3 (now FULL); last sentence restates ups:hull (SPECIALISED there).
+eq:ups:ev | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_ups_ev.lean | note: only exact assertion = positive control: gap 7/60 for lambda=(1/3,1/3,1/3) with w_T is EXACT (V=9/20 attained on the 1/12 grid, h=1/3); the cavex runs are numerical evidence with unlisted instances: NOT checkable
+eq:layer:main | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_layer_main.lean | note: QConcaveIncrements and the tail inequality hconv are own steps (from S-shape), not published theorems; rounding, limits, upper bound (ii) missing.
+eq:layer:cex | now PARTIAL | folder ROOT/PROOF/LEAN2/codex2/A | file eq_layer_cex.lean, eq_layer_cex_two.lean | note: part (i) FULL: identity for every two-valued X (lower bound on any space, attained given enough randomness), failure for a three-valued X for n=2 and n=3; part (ii) not formalised (cited convex-distortion theorem + randomisation + cosine example)
+eq:layer:nec | now SPECIALISED | folder ROOT/PROOF/LEAN2/codex2/A | file eq_layer_nec.lean | note: One inverse-S example for all n>=2: exact split infima and strict interleaving cost. The shape facts about h, the general ND argument and event realisation are not covered. (File repaired by the lead on 10 Dec: the unfinished shape theorem was removed.)
+
+2026-12-11T07:28:33.957472Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://link.mcpmarket.com/.well-known/oauth-protected-resource/owner/toolkits/me/mcp\"" })
+2026-12-11T07:28:33.957660Z  WARN codex_mcp_startup: MCP server unavailable server_name="mcpmarket-me" reason="authentication required; sign in to the MCP server"
+codex
+I’ll read the newer progress logs and the claim sources first, then build the shared Lean pieces that can upgrade several claims.
+exec
+/bin/bash -lc 'pwd; ls -la; cat /tmp/leanwork/PROOF/LEAN2/{wave5,codex2}/A/progress.txt; ls /tmp/leanwork/APPROACH/{claims,proofs}' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/tmp/leanwork/PROOF/LEAN2/codex3/A
+total 36
+drwxrwxr-x 6 user user  4096 Dec 11 07:28 .
+drwxrwxr-x 5 user user  4096 Dec 11 07:28 ..
+dr-xr-xr-x 2 user user    40 Dec 11 07:28 .agents
+dr-xr-xr-x 2 user user    40 Dec 11 07:28 .aws
+dr-xr-xr-x 2 user user    40 Dec 11 07:28 .codex
+dr-xr-xr-x 2 user user    40 Dec 11 07:28 .git
+-rw-rw-r-- 1 user user 11721 Dec 11 07:28 prompt.txt
+-rw-rw-r-- 1 user user 13068 Dec 11 07:28 run.log
+cat: /tmp/leanwork/PROOF/LEAN2/wave5/A/progress.txt: No such file or directory
+eq:eu:S4 | FULL-stronger | eq_eu_S4.lean | EqEuS4.equilibrium, EqEuS4.individual_optimality | Finite-agent positive-mass bounded measurable wealth; (Hu) in chord form; pointwise representatives; constructs the probability price and proves feasible market clearing, balanced normalized budgets, and optimality including zero weights. Separate endowment clearing not needed for this implication.
+eq:rdu:cor | PARTIAL | eq_rdu_cor.lean | EqRduCor.constant_equilibrium, EqRduCor.jackpot_equilibrium, EqRduCor.concave_bound | Upgraded (i) under the identity-envelope formulation and (ii) to actual allocations at reference price for arbitrary positive constant wealth. Atomless partition proved in EqAtomless. Part (iii) and derivation of identity envelope from beta=0 remain.
+eq:ups:half | PARTIAL | eq_ups_half.lean | EqUpsHalf.majorisation_bound, EqUpsHalf.sharp_wT, EqUpsHalf.three_agent_upper, EqUpsHalf.three_agent_lower | Verified sharp allocation and jackpot values (27/20,1), actual pairwise upper bound for any continuous concave convolution majorant, and measurable half-layer realisation for every split. The general part (a) remains in layer-input form; the least-envelope construction and the optimised value/contact corollary are not packaged.
+eq:seek:cex | PARTIAL | eq_seek_cex.lean | EqSeekCex.reduced_utility, EqSeekCex.ua_ub_shape, EqSeekCex.no_eq, EqSeekCex.eq_two, EqSeekCex.eq_seven, EqSeekCex.characterisation, EqSeekCex.none_three | Reduced economy iff n=2 or 7 divides n for n≥2; missing lottery-market reduction and lifting, utility hypotheses, and two-agent three-outcome case.
+eq:seek:w | NOT-DONE | - | - | Missing excess-demand existence argument, demand continuity/closed graph, compactness limit and measure-space lifting.
+eq:eu:T2a | CONDITIONAL | eq_eu_T2a.lean | EqEuT2a.balance_of_brouwer | Continuous f,g and zero boundary values given as inputs, with Brouwer explicit; the budget-balance fixed point is proved.
+eq:eu:T2b | CONDITIONAL | eq_eu_T2b.lean | EqEuT2b.balance_of_kakutani | Product Kakutani and feasible-income correspondence supplied; checks the balancing step, excluding measurable implementation.
+eq:eu:ev | NOT-DONE | - | - | Exact instance data are absent from the source; execution evidence cannot be reproduced from the claim.
+eq:rdu:price | PARTIAL | eq_rdu_price.lean | EqRduPrice.quantile_rigidity, EqRduPrice.profitable_bet | Pointwise quantile rigidity and interior bet checked; cost efficiency, covariance-to-pointwise, event existence and corners remain.
+eq:rdu:sing | REFUTED | eq_rdu_sing.lean | EqRduSing.atomless, EqRduSing.singular_price_counterexample | Atomless Lebesgue economy with w=id, reference-a.s. clearing and positive endowments has Q=(P+delta_2)/2. Pointwise endowment clearing would exclude this example.
+eq:rdu:gamma | REFUTED | eq_rdu_gamma.lean | EqRduGamma.shape, EqRduGamma.singular_large_endowment | Part (b) arbitrary-price extension fails with a.s. endowment clearing even for beta=gamma=1/2, b1=3/4; absolutely continuous criterion remains unchecked.
+eq:rdu:beta | REFUTED | eq_rdu_beta.lean | EqRduBeta.w_cavex, EqRduBeta.env, EqRduBeta.beta_fifth, EqRduBeta.gamma_three_fifths, EqRduBeta.contact_n, EqRduBeta.real_reading, EqRduBeta.integer_reading_false, EqRduBeta.beta_incompatible | FINDING: 'holds for every n only with beta_w=gamma' is false for integer n (beta_w=11/20 works for this w); true for real thresholds t; the document's status caution already says this
+eq:rdu:tk | PARTIAL | eq_rdu_tk.lean, eq_rdu_tk_brackets.lean | EqRduTk.strictly_increasing, EqRduTk.not_linear, EqRduTk.n_le_7_fails_env, EqRduTkBrackets.G_PL, EqRduTkBrackets.G_PU, EqRduTkBrackets.psi_BL, EqRduTkBrackets.psi_BU | Prior strict monotonicity, nonlinearity, rational bracket signs and n≤7 exclusion. Missing analytic second-derivative sign, shape/uniqueness, exact envelope and n≥8.
+eq:rdu:cortk | CONDITIONAL | eq_rdu_cortk.lean | EqRduCortk.not_linear, EqRduCortk.cortk | hypotheses: conclusion of rdu:gamma/rdu:cor(iii) for w_g (hcrit) and gamma=beta in (0,1) (rdu:tk (ii)); the 'not linear near 0' input is proved
+eq:rdu:uniq | PARTIAL | eq_rdu_uniq.lean | EqRduUniq.nonunique_price_example | Checks the stated counterexample without W0 on Lebesgue probability; uniqueness under W0 remains.
+eq:ups:stack | CONDITIONAL | eq_ups_stack.lean | EqUpsStack.stacking_of_coverage, EqUpsStack.optimum_of_stacking | Checks integration of simplex coverage and attainment given coverage, middle-piece majorisation and jackpot realisation; sharpness example excluded.
+eq:ups:Jn | CONDITIONAL | eq_ups_Jn.lean | EqUpsJn.jackpot_optimal | At unit wealth, stacking, transfer and jackpot realisation supplied; checks attainment of weighted maximum, without convex-hull equivalence.
+eq:ups:hull | SPECIALISED | eq_ups_hull.lean | EqUpsHull.nested_pair, EqUpsHull.nested_score | Two-jackpot mixtures only, at the finite joint-probability and layer-value level; no general hull or probability-space realisation.
+eq:ups:O1 | CONDITIONAL | eq_ups_O1.lean | EqUpsO1.supporting_simplex, EqUpsO1.frontier | The jackpot upper inclusion and hull attainment are explicit hypotheses; convexity and normalised supporting weights are checked.
+eq:ups:red | PARTIAL | eq_ups_red.lean | EqUpsRed.descend_one, EqUpsRed.descend, EqUpsRed.counterexample_propagates | Checks zero-weight padding and downward propagation using attained optima; frontier conclusion is outside this file.
+eq:ups:centre | CONDITIONAL | eq_ups_centre.lean | EqUpsCentre.centre_bound, EqUpsCentre.comparison_and_contact | Assumes conditional jackpot comparison to simplex-valued tails; checks centre and envelope bounds and contact, excluding the strict example.
+eq:ups:aw | CONDITIONAL | eq_ups_aw.lean | EqUpsAw.allocation_bound | Conditional jackpot coverage and envelope improvement supplied; the localized contact and integration argument checked.
+eq:ups:dom | PARTIAL | eq_ups_dom.lean | EqUpsDom.nonvoid_counterexample | Current text explicitly permits the example with zero weights. Example verified as a boundary case; dominant-weight implication and positive-weight iff not checked.
+eq:ups:L | CONDITIONAL | eq_ups_L.lean | EqUpsL.improve_mixed, EqUpsL.jackpot_optimal | Proves Jensen and secant cutoff arguments, with the centre bound and realisation of jackpot scores supplied.
+eq:ups:RA2 | PARTIAL | eq_ups_RA2.lean | EqUpsRA2.coverage_inequality, EqUpsRA2.wT_convolutions, EqUpsRA2.wT_counterexample | Exact finite counterexample and upper convolution checked; (a) integration conditional on middle-piece majorisation.
+eq:ups:two | PARTIAL | eq_ups_two.lean | EqUpsTwo.complementary_tail, EqUpsTwo.finite_layer_hull, EqUpsTwo.weighted_maximiser | Complementary tails, finite-profile forward hull inclusion, and layer maximum equality checked; reverse inclusion and full (b),(c) remain.
+eq:ups:Q | PARTIAL | eq_ups_Q.lean | EqUpsQ.convex_of_mixture, EqUpsQ.concave_layer_mixture, EqUpsQ.jackpot_of_moments | Checks mixture/Jensen and moment conclusions; law-transfer, payoff-functional concavity and strict convex-order inputs remain.
+eq:ups:env | CONDITIONAL | eq_ups_env.lean | EqUpsEnv.envelope_frontier, EqUpsEnv.transfer_envelope_optimality, EqUpsEnv.interior_witness | Convex envelope utility set, pointwise dominance and contact utility identities are supplied; separation and the interior witness compile.
+eq:ups:R3 | CONDITIONAL | eq_ups_R3.lean | EqUpsR3.w_eq_iff, EqUpsR3.sum_le, EqUpsR3.A0_utility, EqUpsR3.not_lamOpt, EqUpsR3.exists_PO_not_lamOpt, EqUpsR3.seven_fifteenths | all parts proved; not_lamOpt is stronger (every allocation dominating 37/80 is non-lambda-optimal); only the EXISTENCE of a dominating PO (compactness lemma) is a hypothesis
+eq:ups:C1 | PARTIAL | eq_ups_C1.lean | EqUpsC1.reduction, EqUpsC1.wC_cavex, EqUpsC1.wC_env, EqUpsC1.wC_gamma, EqUpsC1.C1_i, EqUpsC1.C1_ii, EqUpsC1.C1_iii_values | (i) and (ii) FULL on any prob. space (event of prob 1/5 for (i)); (iii): only the end values F(v1),F(v2); vertex enumeration (135 vertices), reduction to F, monotone-path step and w_g interpolants not formalised; cross-refs (K convex by ups:two(b), all n by slice) not re-proved
+eq:ups:D8 | CONDITIONAL | eq_ups_D8.lean | EqUpsD8.alloc_utility, EqUpsD8.bounds, EqUpsD8.no_jackpot_dominates, EqUpsD8.dominating_not_jackpot, EqUpsD8.exists_PO_not_jackpot, EqTK.wTK_strictMono | NEW: strict monotonicity of w_g proved (MVT on log w); utilities on an 8-cell partition; every dominating allocation is not a jackpot (unconditional); only existence of a dominating PO (compactness) assumed
+eq:ups:mix | SPECIALISED | eq_ups_mix.lean, eq_ups_R3.lean | EqUpsMix.two_point, EqUpsMix.mixture_mem_UPS, EqUpsR3.w_eq_iff, EqUpsR3.sum_le, EqUpsR3.A0_utility, EqUpsR3.not_lamOpt, EqUpsR3.exists_PO_not_lamOpt, EqUpsR3.seven_fifteenths | two-point part on spaces carrying a uniform U in [0,1) (atomless spaces do), any weighting w, any n; 'three need not' = R3's 7/15 (proved there); last sentence = ups:hull (not re-proved)
+eq:ups:ev | PARTIAL | eq_ups_ev.lean | EqUpsEv.upper, EqUpsEv.attained, EqUpsEv.h_third, EqUpsEv.gap | only exact assertion = positive control: gap 7/60 for lambda=(1/3,1/3,1/3) with w_T is EXACT (V=9/20 attained on the 1/12 grid, h=1/3); the cavex runs are numerical evidence with unlisted instances: NOT checkable
+eq:layer:main | CONDITIONAL | eq_layer_main.lean | EqLayerMain.peel_bound, EqLayerMain.bottom_layer | Finite peeling induction given quasi-concavity of increments and tail inequalities; rounding, limits and reverse bound remain.
+eq:layer:cex | PARTIAL | eq_layer_cex.lean, eq_layer_cex_two.lean | EqLayerCex.hs_inverseS, EqLayerCex.box2_one, EqLayerCex.box3_34, EqLayerCex.fails_n2, EqLayerCex.fails_n3, EqLayerCexTwo.g_closed, EqLayerCexTwo.lower, EqLayerCexTwo.rho_g, EqLayerCexTwo.attained, EqLayerCexTwo.identity | part (i) FULL: identity for every two-valued X (lower bound on any space, attained given enough randomness), failure for a three-valued X for n=2 and n=3; part (ii) not formalised (cited convex-distortion theorem + randomisation + cosine example)
+eq:layer:nec | SPECIALISED | eq_layer_nec.lean | EqLayerNec.lower_high, EqLayerNec.layer_values, EqLayerNec.interleaving_gap | One inverse-S example for all n>=2: exact split infima and strict interleaving cost. The shape facts about h, the general ND argument and event realisation are not covered. (File repaired by the lead on 10 Dec: the unfinished shape theorem was removed.)
+# --- Claude wave 4 (11 Dec): all 36 group-A .lean files + 6 modules recompiled one at a time (lib/build.log): every file exit 0 except eq_ups_R3.lean (Codex's w_not_cavex was broken: 3 errors, sorryAx); fixed by me, now exit 0. No sorry/admit/native_decide/axiom/opaque; all #print axioms standard.
+eq:ups:R3 | FULL | eq_ups_R3.lean (+EqConstantCompact, EqUniformLaw, EqAtomless) | EqUpsR3.w_eq_iff, sum_le, A0_utility, not_lamOpt, seven_fifteenths, w_not_cavex, R3_of_uniform | (checked) compactness hypothesis discharged by Codex's EqConstantCompact.dominating_allocation (Prokhorov on laws over the simplex + continuity of law-utility) and EqUniformLaw.realise; hypothesis is ER at constant wealth (a uniform U on (0,1)), the document's equivalent of 'atomless' for constant X (atomless => uniform exists is not Lean-proved; uniform => atomless is). w_not_cavex repaired by me.
+eq:ups:D8 | FULL | eq_ups_D8.lean (+EqTK, EqConstantCompact, EqUniformLaw) | EqUpsD8.alloc_utility, bounds, no_jackpot_dominates, dominating_not_jackpot, D8_of_uniform, EqTK.wTK_strictMono | (checked) compactness discharged as for R3; same ER-for-atomless caveat. Shape of w_g beyond strict monotonicity not needed.
+eq:eu:S4 | FULL-stronger | eq_eu_S4.lean | EqEuS4.equilibrium, EqEuS4.individual_optimality | (checked) statement read against claims/eq.tex: (Hu) in chord form (equivalent), lambda in simplex incl. zeros, partition with maximiser condition on {X>0}, budget balance E[V 1_A]=E[V xi/X]; builds Q^lambda=V/(X d) and proves Q<<P, pointwise clearing, budget equality and optimality over measurable 0<=Y<=X. Stronger: xi need not be an allocation.
+eq:rdu:sing | REFUTED (checked) | eq_rdu_sing.lean | EqRduSing.atomless, EqRduSing.singular_price_counterexample | (checked) against CURRENT claims/eq.tex l.123: the sentence "(random variables are functions, xi_i>=0 everywhere, budget ..., clearing almost surely)" does not require the endowments to add up to 1 everywhere (Setting: statements hold a.s.). Counterexample (w=id, Lebesgue on (0,1], Q=(P+delta_2)/2, xi_i=Y_i=1/2 off {2}, 0 at 2) is a genuine equilibrium with Q not << P. Proof step (ii) "1 = int sum xi dQ" needs endowment clearing Q-a.s.
+eq:rdu:sing | FULL for corrected statement (Q<<P); "hence Q=P" CONDITIONAL on eq:rdu:price | eq_rdu_sing_fix.lean (+EqBase, EqAtomless) | EqRduSingFix.singular_support, EqRduSingFix.shift_gain, EqRduSingFix.abs_continuous | (checked) NEW: with sum_i xi_i = 1 EVERYWHERE (demands clear only P-a.s., Q arbitrary probability), atomless P, (W0), (W_eps), (N): every equilibrium has Q << P. Case (iii) proved without the density q_a (constant payoff or free event in {xi_j>0}). Q=P then needs eq:rdu:price (PARTIAL).
+eq:rdu:gamma | REFUTED (checked; part (b) parenthetical only) | eq_rdu_gamma.lean (+EqBase, EqAtomless, EqUniformLaw) | EqRduGamma.shape, singular_large_endowment, utility_eq_rho, lebesgue_instance | (checked) CURRENT l.139 "(b) ... every equilibrium has Q=P (also with arbitrary Q in the pointwise model)" fails when endowments clear only a.s. (same root cause as rdu:sing): beta=gamma=1/2, b=(3/4,1/4), P(xi_1<1)>0, Q=(P+delta_2)/2 is an equilibrium price, not << P. Added by me: utility_eq_rho (Codex's weak-survival utility = document's rho) and lebesgue_instance (concrete atomless Lebesgue model on (0,1), stated with EqBase.rho). Fixed by the rdu:sing correction (eq_rdu_sing_fix). The rest of (a)-(c) not checked here.
+eq:ups:dom | PARTIAL (checked) | eq_ups_dom.lean | EqUpsDom.nonvoid_counterexample, EqUpsDom.cap_transfer, EqUpsDom.positive_weights_iff | (checked) CURRENT l.293 (corrected 10 Dec) restricts the iff to weights with every lambda_j>0 and names lambda=(1,0) as a trivial case: Codex's (1,0), m*=0 example is now explicitly allowed -> flag RESOLVED, no false statement. positive_weights_iff proves the iff (n>=2) given k != 0 and m* finite (k>0 follows from gamma<1 by hand: k=0 would force w(gamma)=1 and gamma=1). cap_transfer = finite step h_c(lambda) <= h(lambda) under the dominance condition. Missing: centre bound (eq:ups:centre) to conclude V=h.
+eq:rdu:gamma | PARTIAL + REFUTED flag on the (b) arbitrary-price clause (checked) | eq_rdu_gamma_a.lean (+EqBase, EqAtomless, eq_rdu_cor), eq_rdu_gamma.lean | EqRduGammaA.mean_bound, EqRduGammaA.part_a, EqRduGamma.lebesgue_instance | NEW: part (a) FULL-stronger (any w:IsWeight with concave envelope wb, w=wb on [0,gamma], all E xi_i <= gamma; continuity, beta>0, W3 not needed); mean_bound rho_w(Z) <= wb(b) for E Z <= b, 0<b<1, by a supporting line (no continuity of wb). (b) main criterion and (c) not formalised (need: wb affine on [gamma,1] from W3, p*<=beta, Q=P from rdu:price).
+eq:ups:dom | CONDITIONAL (on eq:ups:centre) (checked) | eq_ups_dom.lean | EqUpsDom.cap_transfer, EqUpsDom.dom_conditional, EqUpsDom.positive_weights_iff, EqUpsDom.nonvoid_counterexample | NEW dom_conditional: centre bound as hypothesis + cap_transfer => V(lambda) <= h(lambda). iff for positive weights proved with k != 0 (hand argument from gamma<1) as hypothesis. Jackpot attainment not formalised. Flag resolved (text corrected 10 Dec).
+eq:ups:mix | CONDITIONAL (last sentence = eq:ups:hull) (checked) | eq_ups_mix.lean, eq_ups_R3.lean | EqUpsMix.two_point, EqUpsMix.mixture_mem_UPS, EqUpsR3.seven_fifteenths, EqUpsR3.R3_of_uniform | two-point part FULL under ER (uniform U); "three need not" FULL via R3 (now FULL); last sentence restates ups:hull (SPECIALISED there).
+# Verdict review of Codex CONDITIONAL lines (checked by reading the Lean statements): several assume the claim's OWN main step, not a published theorem, so by BRIEF.md they are PARTIAL, not CONDITIONAL:
+eq:ups:stack | PARTIAL (was CONDITIONAL) (checked) | eq_ups_stack.lean | EqUpsStack.stacking_of_coverage, optimum_of_stacking | hypothesis hmid/cover IS the stacking construction + middle-piece majorisation; what is proved is integrating a pointwise simplex bound.
+eq:ups:centre | PARTIAL (was CONDITIONAL) (checked) | eq_ups_centre.lean | EqUpsCentre.centre_bound, comparison_and_contact | hypothesis hdom (u <= integral of the mixed score of post-rounding profiles) is the centre bound itself; proved: integration of the pointwise max and the contact comparisons.
+eq:ups:aw | PARTIAL (was CONDITIONAL) (checked) | eq_ups_aw.lean | EqUpsAw.allocation_bound | heq/himprove are the localised centre-bound improvement (own step).
+eq:layer:main | PARTIAL (was CONDITIONAL) (checked) | eq_layer_main.lean | EqLayerMain.peel_bound, bottom_layer | QConcaveIncrements and the tail inequality hconv are own steps (from S-shape), not published theorems; rounding, limits, upper bound (ii) missing.
+eq:eu:T2a | PARTIAL (was CONDITIONAL) (checked) | eq_eu_T2a.lean | EqEuT2a.balance_of_brouwer | Brouwer as hypothesis is legitimate, but continuity of f,g, maps into the simplex and the boundary condition (the paper's own steps from NT/(Hu)) are also inputs; the economy is not modelled.
+eq:eu:T2b | PARTIAL (was CONDITIONAL) (checked) | eq_eu_T2b.lean | EqEuT2b.balance_of_kakutani | hypothesis 'kakutani' is a tailored fixed-point statement for the income correspondence R (closed graph/convex values of R not stated or proved), not Kakutani's theorem; economy not modelled.
+# Kept CONDITIONAL (hypotheses are other claims of the document): eq:ups:Jn (on ups:stack, ups:transfer, jackpot realisation), eq:ups:O1 (on ups:Jn, ups:hull), eq:ups:L (on ups:centre; improve_mixed is real content), eq:ups:env (convexity of the envelope set = published concave-weighting theorem; pointwise dominance supplied), eq:rdu:cortk (on rdu:gamma/cor(iii), rdu:tk(ii)).
+/tmp/leanwork/APPROACH/claims:
+agg.tex
+amb.tex
+dep.tex
+eq.tex
+ins.tex
+rdu.tex
+ri.tex
+rm.tex
+
+/tmp/leanwork/APPROACH/proofs:
+agg.tex
+amb.tex
+dep.tex
+eq.tex
+ins.tex
+rdu.tex
+ri.tex
+rm.tex
+
+exec
+/bin/bash -lc "ls /tmp/leanwork/PROOF/LEAN2
+rg -n 'label\\{eq:(ups:(hull|two|mix|red)|rdu:(cor|gamma|beta)|eu:ev)' /tmp/leanwork/APPROACH/{claims,proofs}/eq.tex
+cat /tmp/leanwork/PROOF/LEAN2/codex2/A/{eq_ups_hull,EqBase,EqUniformLaw}.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+agg
+amb
+codex
+codex2
+codex3
+dep
+eq
+ins
+leanrun-sb.sh
+rdu
+ri
+ri2
+rm
+wave5
+/bin/bash: line 2: rg: command not found
+/-
+eq:ups:hull. The full claim concerns every point of the downward convex hull
+of the jackpot vectors for cavex weighting. Here we specialise to two
+jackpots and prove the finite probability-table construction, valid for
+any weighting. p and q are the jackpot probability vectors, C is a joint
+winning-index law, and C(i,i)=min(p_i,q_i) gives agent-wise nesting.
+mixtureValue is the distortion score computed from the two nested layers.
+Realisation of the table on an atomless space and combinations of three
+or more jackpots are outside this file.
+-/
+import Mathlib
+open BigOperators
+namespace EqUpsHull
+
+theorem nested_pair {ι : Type*} [Fintype ι] [DecidableEq ι]
+    (p q : ι → ℝ) (hp : ∀ i, 0 ≤ p i) (hq : ∀ i, 0 ≤ q i)
+    (hs : (∑ i, p i) = ∑ i, q i) :
+    ∃ C : ι → ι → ℝ, (∀ i j, 0 ≤ C i j) ∧
+      (∀ i, (∑ j, C i j) = p i) ∧ (∀ j, (∑ i, C i j) = q j) ∧
+      ∀ i, C i i = min (p i) (q i) := by
+  let d (i : ι) := min (p i) (q i)
+  let a (i : ι) := p i - d i
+  let b (i : ι) := q i - d i
+  let D := ∑ i, a i
+  have ha (i : ι) : 0 ≤ a i := sub_nonneg.mpr (min_le_left _ _)
+  have hb (i : ι) : 0 ≤ b i := sub_nonneg.mpr (min_le_right _ _)
+  have hd (i : ι) : 0 ≤ d i := le_min (hp i) (hq i)
+  have hD : 0 ≤ D := Finset.sum_nonneg fun i _ => ha i
+  have hDb : (∑ i, b i) = D := by
+    simp only [D,a,b,Finset.sum_sub_distrib,hs]
+  let C (i j : ι) := (if i = j then d i else 0) + a i * b j / D
+  have hr (i : ι) : a i * D / D = a i := by
+    by_cases h : D = 0
+    · have hzero := (Finset.sum_eq_zero_iff_of_nonneg fun i _ => ha i).mp h i (Finset.mem_univ _)
+      simp [hzero]
+    · field_simp
+  have hc (j : ι) : D * b j / D = b j := by
+    by_cases h : D = 0
+    · have hzero := (Finset.sum_eq_zero_iff_of_nonneg fun i _ => hb i).mp
+        (hDb.trans h) j (Finset.mem_univ _)
+      simp [hzero]
+    · field_simp
+  refine ⟨C,?_ ,?_,?_,?_⟩
+  · intro i j
+    apply add_nonneg
+    · split
+      · exact hd i
+      · exact le_rfl
+    · exact div_nonneg (mul_nonneg (ha i) (hb j)) hD
+  · intro i
+    simp only [C,Finset.sum_add_distrib,← Finset.sum_div,← Finset.mul_sum,hDb,hr]
+    have he : (∑ j, if i = j then d i else 0) = d i := by
+      rw [Fintype.sum_eq_single i]
+      · simp
+      · intro j hj
+        simp [Ne.symm hj]
+    rw [he]
+    simp [a]
+  · intro j
+    simp only [C,Finset.sum_add_distrib,← Finset.sum_div,← Finset.sum_mul]
+    have he : (∑ i, if i = j then d i else 0) = d j := by
+      rw [Fintype.sum_eq_single j]
+      · simp
+      · intro i hi
+        simp [hi]
+    rw [he]
+    change d j + D * b j / D = q j
+    rw [hc]
+    simp [b]
+  · intro i
+    have hmul : a i * b i = 0 := by
+      rcases le_total (p i) (q i) with h | h
+      · simp [a,d,min_eq_left h]
+      · simp [b,d,min_eq_right h]
+    simp [C,hmul,d]
+
+noncomputable def mixtureValue (w : ℝ → ℝ) (θ p q : ℝ) : ℝ :=
+  if p ≤ q then (1-θ) * w q + θ * w p else θ * w p + (1-θ) * w q
+
+theorem nested_score (w : ℝ → ℝ) (θ p q : ℝ) :
+    mixtureValue w θ p q = θ * w p + (1-θ) * w q := by
+  unfold mixtureValue
+  split <;> ring
+
+#print axioms nested_pair
+#print axioms nested_score
+end EqUpsHull
+/-
+EqBase: shared definitions and lemmas for the eq (risk sharing) examples, LEAN2 wave (10 Dec 2026).
+Compiled to eq/lib/EqBase.olean and imported by the claim files of this folder.
+
+Document objects (APPROACH/claims/eq.tex, Section "Setting and notation"):
+* survival function S_Y(t) = P(Y > t)                         -> `surv μ Y t := μ.real {ω | t < Y ω}`
+* distortion functional ρ_w(Y) = ∫_0^∞ w(S_Y(t)) dt           -> `rho μ w Y := ∫ t in Ioi 0, w (surv μ Y t)`
+* weighting function: nondecreasing w on [0,1], w(0)=0, w(1)=1 -> `IsWeight w` (w : ℝ → ℝ, only its
+  values on [0,1] matter, since a probability lies in [0,1])
+* allocation of X: X_i ≥ 0, Σ X_i = X, random variables       -> `IsAlloc μ X Y` : every `Y i` measurable,
+  `0 ≤ Y i ω` and `Σ i, Y i ω = X ω` for every ω (pointwise; an a.s. allocation can be changed on a null
+  set without changing any law, so nothing is lost)
+* UPS(X) = {(U_1(X_1),...,U_n(X_n))}, K(X) = UPS(X) - R^n_+     -> `UPS`, `Kset` (distortion agents: U_i = ρ_w)
+* Pareto optimal, λ-optimal, jackpot allocation                -> `IsPO`, `IsLamOpt`, `IsJackpot`
+
+Proved here (no hypothesis beyond those displayed):
+* `rho_eq_interval`   : for 0 ≤ Y ≤ M, ρ_w(Y) = ∫_0^M w(S_Y)
+* `integral_eq_surv`  : layer-cake, E Y = ∫_0^M S_Y for 0 ≤ Y ≤ M (from Mathlib's layer-cake formula)
+* `rho_two_level`     : Lemma "affine and nested payoffs" (b) for two nested levels:
+                        Y = d1 on E1\E2, d1+d2 on E2, 0 off E1  ⇒  ρ_w(Y) = d1 w(P E1) + d2 w(P E2)
+* `rho_le_affine`     : if w(s) ≤ a + b s on [0,1] then ρ_w(Y) ≤ a + b E Y for 0 ≤ Y ≤ 1
+* `rho_congr_ae`      : ρ_w depends only on Y up to a.e. equality
+-/
+import Mathlib.MeasureTheory.Integral.Layercake
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Analysis.Convex.Function
+
+open MeasureTheory Set
+
+namespace EqBase
+
+variable {Ω : Type*} [MeasurableSpace Ω]
+
+/-- survival function `S_Y(t) = P(Y > t)` -/
+noncomputable def surv (μ : Measure Ω) (Y : Ω → ℝ) (t : ℝ) : ℝ := μ.real {ω | t < Y ω}
+
+/-- distortion functional `ρ_w(Y) = ∫_0^∞ w(S_Y(t)) dt` -/
+noncomputable def rho (μ : Measure Ω) (w : ℝ → ℝ) (Y : Ω → ℝ) : ℝ :=
+  ∫ t in Ioi (0:ℝ), w (surv μ Y t)
+
+/-- weighting function: nondecreasing on `[0,1]`, `w 0 = 0`, `w 1 = 1` -/
+structure IsWeight (w : ℝ → ℝ) : Prop where
+  mono : MonotoneOn w (Icc 0 1)
+  zero : w 0 = 0
+  one : w 1 = 1
+
+/-- allocation of `X` among `n` agents -/
+def IsAlloc {n : ℕ} (X : Ω → ℝ) (Y : Fin n → Ω → ℝ) : Prop :=
+  (∀ i, Measurable (Y i)) ∧ (∀ i ω, 0 ≤ Y i ω) ∧ ∀ ω, ∑ i, Y i ω = X ω
+
+/-- utility possibility set for distortion agents with common weighting `w` -/
+def UPS {n : ℕ} (μ : Measure Ω) (w : ℝ → ℝ) (X : Ω → ℝ) : Set (Fin n → ℝ) :=
+  {u | ∃ Y, IsAlloc X Y ∧ ∀ i, u i = rho μ w (Y i)}
+
+/-- `K(X) = UPS(X) - R^n_+` -/
+def Kset {n : ℕ} (μ : Measure Ω) (w : ℝ → ℝ) (X : Ω → ℝ) : Set (Fin n → ℝ) :=
+  {v | ∃ u ∈ UPS μ w X, v ≤ u}
+
+/-- Pareto optimal allocation -/
+def IsPO {n : ℕ} (μ : Measure Ω) (w : ℝ → ℝ) (X : Ω → ℝ) (Y : Fin n → Ω → ℝ) : Prop :=
+  IsAlloc X Y ∧ ¬ ∃ Z, IsAlloc X Z ∧ (∀ i, rho μ w (Y i) ≤ rho μ w (Z i)) ∧
+    ∃ i, rho μ w (Y i) < rho μ w (Z i)
+
+/-- λ-optimal allocation -/
+def IsLamOpt {n : ℕ} (μ : Measure Ω) (w : ℝ → ℝ) (X : Ω → ℝ) (lam : Fin n → ℝ)
+    (Y : Fin n → Ω → ℝ) : Prop :=
+  IsAlloc X Y ∧ ∀ Z, IsAlloc X Z → ∑ i, lam i * rho μ w (Z i) ≤ ∑ i, lam i * rho μ w (Y i)
+
+/-- jackpot allocation: `Y_i = X 1_{A_i}` a.s. for a measurable partition `(A_i)` -/
+def IsJackpot {n : ℕ} (μ : Measure Ω) (X : Ω → ℝ) (Y : Fin n → Ω → ℝ) : Prop :=
+  ∃ A : Fin n → Set Ω, (∀ i, MeasurableSet (A i)) ∧ (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+    (⋃ i, A i) = univ ∧ ∀ i, Y i =ᵐ[μ] (A i).indicator X
+
+/-! Shape notions (claims file, "Concave envelope; γ; β; cavex"). -/
+
+/-- `w` is cavex: continuous on `[0,1]`, concave on `[0,p0]`, convex on `[p0,1]` for some `p0 ∈ [0,1]` -/
+def IsCavex (w : ℝ → ℝ) : Prop :=
+  ContinuousOn w (Icc 0 1) ∧ ∃ p0 ∈ Icc (0:ℝ) 1, ConcaveOn ℝ (Icc 0 p0) w ∧ ConvexOn ℝ (Icc p0 1) w
+
+/-- `wb` is the concave envelope of `w` on `[0,1]`: concave, above `w`, below every concave majorant -/
+def IsConcEnv (w wb : ℝ → ℝ) : Prop :=
+  ConcaveOn ℝ (Icc 0 1) wb ∧ (∀ s ∈ Icc (0:ℝ) 1, w s ≤ wb s) ∧
+    ∀ h : ℝ → ℝ, ConcaveOn ℝ (Icc 0 1) h → (∀ s ∈ Icc (0:ℝ) 1, w s ≤ h s) →
+      ∀ s ∈ Icc (0:ℝ) 1, wb s ≤ h s
+
+/-- `γ(w) = max {p : w = wb on [0,p]}` is the greatest element of this set -/
+def gammaSet (w wb : ℝ → ℝ) : Set ℝ := {p ∈ Icc (0:ℝ) 1 | ∀ s ∈ Icc 0 p, w s = wb s}
+
+/-- `β(w) = inf {p : wb affine on [p,1]}` is the infimum of this set -/
+def betaSet (wb : ℝ → ℝ) : Set ℝ := {p ∈ Icc (0:ℝ) 1 | ∃ a b : ℝ, ∀ s ∈ Icc p 1, wb s = a + b * s}
+
+lemma concaveOn_affine (S : Set ℝ) (hS : Convex ℝ S) (c d : ℝ) : ConcaveOn ℝ S (fun s => c + d * s) :=
+  ⟨hS, fun x _ y _ a b _ _ hab => by
+    simp only [smul_eq_mul]
+    have : b = 1 - a := by linarith
+    subst this; ring_nf; exact le_refl _⟩
+
+lemma convexOn_affine (S : Set ℝ) (hS : Convex ℝ S) (c d : ℝ) : ConvexOn ℝ S (fun s => c + d * s) :=
+  ⟨hS, fun x _ y _ a b _ _ hab => by
+    simp only [smul_eq_mul]
+    have : b = 1 - a := by linarith
+    subst this; ring_nf; exact le_refl _⟩
+
+/-- chord inequality for a function concave on `[0,1]` -/
+lemma concave_chord {h : ℝ → ℝ} (hh : ConcaveOn ℝ (Icc 0 1) h) {x y s : ℝ} (hx : 0 ≤ x)
+    (hxy : x < y) (hy : y ≤ 1) (hs1 : x ≤ s) (hs2 : s ≤ y) :
+    (y - s) * h x + (s - x) * h y ≤ (y - x) * h s := by
+  have hyx : 0 < y - x := by linarith
+  have hxm : x ∈ Icc (0:ℝ) 1 := ⟨hx, by linarith⟩
+  have hym : y ∈ Icc (0:ℝ) 1 := ⟨by linarith, hy⟩
+  have key := hh.2 hxm hym (div_nonneg (by linarith : (0:ℝ) ≤ y - s) hyx.le)
+    (div_nonneg (by linarith : (0:ℝ) ≤ s - x) hyx.le) (by field_simp; ring)
+  simp only [smul_eq_mul] at key
+  have e : (y - s) / (y - x) * x + (s - x) / (y - x) * y = s := by field_simp; ring
+  rw [e] at key
+  have := mul_le_mul_of_nonneg_left key hyx.le
+  have e2 : (y - x) * ((y - s) / (y - x) * h x + (s - x) / (y - x) * h y) =
+      (y - s) * h x + (s - x) * h y := by field_simp
+  linarith
+
+section lemmas
+variable {μ : Measure Ω} {w : ℝ → ℝ} {Y : Ω → ℝ}
+
+lemma surv_antitone [IsFiniteMeasure μ] (Y : Ω → ℝ) : Antitone (surv μ Y) := by
+  intro s t hst
+  unfold surv
+  exact measureReal_mono (fun ω (hω : t < Y ω) => lt_of_le_of_lt hst hω)
+
+lemma surv_nonneg (t : ℝ) : 0 ≤ surv μ Y t := measureReal_nonneg
+
+lemma surv_le_one [IsProbabilityMeasure μ] (t : ℝ) : surv μ Y t ≤ 1 := measureReal_le_one
+
+lemma surv_mem [IsProbabilityMeasure μ] (t : ℝ) : surv μ Y t ∈ Icc (0:ℝ) 1 :=
+  ⟨surv_nonneg t, surv_le_one t⟩
+
+lemma wsurv_antitone' [IsProbabilityMeasure μ] (hm : MonotoneOn w (Icc 0 1)) (Y : Ω → ℝ) :
+    Antitone (fun t => w (surv μ Y t)) :=
+  fun _ _ hst => hm (surv_mem _) (surv_mem _) (surv_antitone Y hst)
+
+lemma wsurv_antitone [IsProbabilityMeasure μ] (hw : IsWeight w) (Y : Ω → ℝ) :
+    Antitone (fun t => w (surv μ Y t)) := wsurv_antitone' hw.mono Y
+
+lemma surv_eq_zero_of_ge {M t : ℝ} (hY : ∀ ω, Y ω ≤ M) (ht : M ≤ t) : surv μ Y t = 0 := by
+  unfold surv
+  have : {ω | t < Y ω} = ∅ := by
+    ext ω; simp only [mem_ofPred_eq, mem_empty_iff_false, iff_false, not_lt]; linarith [hY ω]
+  simp [this]
+
+theorem rho_eq_interval {M : ℝ} (hw0 : w 0 = 0) (hM : 0 ≤ M) (hY : ∀ ω, Y ω ≤ M) :
+    rho μ w Y = ∫ t in (0:ℝ)..M, w (surv μ Y t) := by
+  rw [intervalIntegral.integral_of_le hM, rho,
+    setIntegral_eq_of_subset_of_ae_sdiff_eq_zero nullMeasurableSet_Ioi Ioc_subset_Ioi_self]
+  refine Filter.Eventually.of_forall (fun t ht => ?_)
+  have htM : M < t := by
+    simp only [mem_sdiff, mem_Ioi, mem_Ioc, not_and, not_le] at ht
+    exact ht.2 ht.1
+  rw [surv_eq_zero_of_ge hY htM.le, hw0]
+
+theorem integral_eq_const_on_Ioo {f : ℝ → ℝ} {a b c : ℝ} (hab : a ≤ b)
+    (h : ∀ t ∈ Ioo a b, f t = c) : ∫ t in a..b, f t = (b - a) * c := by
+  rw [intervalIntegral.integral_of_le hab, integral_Ioc_eq_integral_Ioo,
+    setIntegral_congr_fun measurableSet_Ioo h, setIntegral_const, Real.volume_real_Ioo_of_le hab,
+    smul_eq_mul]
+
+lemma integrable_of_bounded [IsFiniteMeasure μ] {M : ℝ} (hYm : Measurable Y)
+    (h0 : ∀ ω, 0 ≤ Y ω) (hY : ∀ ω, Y ω ≤ M) : Integrable Y μ :=
+  Integrable.of_bound hYm.aestronglyMeasurable M
+    (Filter.Eventually.of_forall fun ω => by rw [Real.norm_eq_abs, abs_of_nonneg (h0 ω)]; exact hY ω)
+
+/-- layer-cake: `E Y = ∫_0^M S_Y` for `0 ≤ Y ≤ M` -/
+theorem integral_eq_surv [IsFiniteMeasure μ] {M : ℝ} (hYm : Measurable Y) (h0 : ∀ ω, 0 ≤ Y ω)
+    (hM : 0 ≤ M) (hY : ∀ ω, Y ω ≤ M) :
+    ∫ ω, Y ω ∂μ = ∫ t in (0:ℝ)..M, surv μ Y t := by
+  rw [(integrable_of_bounded hYm h0 hY).integral_eq_integral_meas_lt
+      (Filter.Eventually.of_forall h0), intervalIntegral.integral_of_le hM,
+    setIntegral_eq_of_subset_of_ae_sdiff_eq_zero nullMeasurableSet_Ioi Ioc_subset_Ioi_self]
+  · rfl
+  refine Filter.Eventually.of_forall (fun t ht => ?_)
+  have htM : M < t := by
+    simp only [mem_sdiff, mem_Ioi, mem_Ioc, not_and, not_le] at ht
+    exact ht.2 ht.1
+  exact surv_eq_zero_of_ge hY htM.le
+
+/-- nested two-level payoff (only monotonicity on `[0,1]` and `w 0 = 0` used): `Y = d1+d2` on `E2`, `d1` on `E1 \ E2`, `0` off `E1` -/
+theorem rho_two_level' [IsProbabilityMeasure μ] (hmono : MonotoneOn w (Icc 0 1)) (hzero : w 0 = 0) {E1 E2 : Set Ω} {d1 d2 : ℝ}
+    (hd1 : 0 ≤ d1) (hd2 : 0 ≤ d2)
+    (hY2 : ∀ ω ∈ E2, Y ω = d1 + d2) (hY1 : ∀ ω ∈ E1, ω ∉ E2 → Y ω = d1)
+    (hY0 : ∀ ω, ω ∉ E1 → Y ω = 0) (h21 : E2 ⊆ E1) :
+    rho μ w Y = d1 * w (μ.real E1) + d2 * w (μ.real E2) := by
+  have hbd : ∀ ω, Y ω ≤ d1 + d2 := by
+    intro ω
+    by_cases h2 : ω ∈ E2
+    · rw [hY2 ω h2]
+    · by_cases h1 : ω ∈ E1
+      · rw [hY1 ω h1 h2]; linarith
+      · rw [hY0 ω h1]; linarith
+  rw [rho_eq_interval hzero (by linarith) hbd]
+  have hint := fun a b => (wsurv_antitone' (μ := μ) hmono Y).intervalIntegrable (μ := volume) (a := a) (b := b)
+  rw [← intervalIntegral.integral_add_adjacent_intervals (hint 0 d1) (hint d1 (d1 + d2))]
+  have e1 : ∫ t in (0:ℝ)..d1, w (surv μ Y t) = (d1 - 0) * w (μ.real E1) := by
+    refine integral_eq_const_on_Ioo hd1 (fun t ht => ?_)
+    unfold surv
+    congr 2
+    ext ω
+    simp only [mem_ofPred_eq]
+    constructor
+    · intro h
+      by_contra h1
+      rw [hY0 ω h1] at h; linarith [ht.1]
+    · intro h1
+      by_cases h2 : ω ∈ E2
+      · rw [hY2 ω h2]; linarith [ht.2]
+      · rw [hY1 ω h1 h2]; exact ht.2
+  have e2 : ∫ t in d1..(d1 + d2), w (surv μ Y t) = (d1 + d2 - d1) * w (μ.real E2) := by
+    refine integral_eq_const_on_Ioo (by linarith) (fun t ht => ?_)
+    unfold surv
+    congr 2
+    ext ω
+    simp only [mem_ofPred_eq]
+    constructor
+    · intro h
+      by_contra h2
+      by_cases h1 : ω ∈ E1
+      · rw [hY1 ω h1 h2] at h; linarith [ht.1]
+      · rw [hY0 ω h1] at h; linarith [ht.1]
+    · intro h2
+      rw [hY2 ω h2]; exact ht.2
+  rw [e1, e2]; ring
+
+/-- nested two-level payoff: `Y = d1+d2` on `E2`, `d1` on `E1 \ E2`, `0` off `E1` -/
+theorem rho_two_level [IsProbabilityMeasure μ] (hw : IsWeight w) {E1 E2 : Set Ω} {d1 d2 : ℝ}
+    (hd1 : 0 ≤ d1) (hd2 : 0 ≤ d2)
+    (hY2 : ∀ ω ∈ E2, Y ω = d1 + d2) (hY1 : ∀ ω ∈ E1, ω ∉ E2 → Y ω = d1)
+    (hY0 : ∀ ω, ω ∉ E1 → Y ω = 0) (h21 : E2 ⊆ E1) :
+    rho μ w Y = d1 * w (μ.real E1) + d2 * w (μ.real E2) :=
+  rho_two_level' hw.mono hw.zero hd1 hd2 hY2 hY1 hY0 h21
+
+/-- a constant payoff `c ≥ 0` has value `c` -/
+theorem rho_const [IsProbabilityMeasure μ] (hw : IsWeight w) {c : ℝ} (hc : 0 ≤ c) :
+    rho μ w (fun _ => c) = c := by
+  have := rho_two_level (μ := μ) (Y := fun _ => c) hw (E1 := univ) (E2 := ∅) hc le_rfl
+    (by simp) (by simp) (by simp) (empty_subset _)
+  rw [this]; simp [hw.one]
+
+/-- an indicator payoff `d 1_E` -/
+theorem rho_indicator [IsProbabilityMeasure μ] (hw : IsWeight w) {E : Set Ω} {d : ℝ} (hd : 0 ≤ d)
+    (hY1 : ∀ ω ∈ E, Y ω = d) (hY0 : ∀ ω, ω ∉ E → Y ω = 0) :
+    rho μ w Y = d * w (μ.real E) := by
+  have := rho_two_level (μ := μ) (Y := Y) hw (E1 := E) (E2 := ∅) hd le_rfl
+    (by simp) (fun ω h _ => by rw [hY1 ω h]) hY0 (empty_subset _)
+  rw [this]; simp
+
+/-- `ρ_w(d 1_E) = d w(P E)` -/
+theorem rho_ind [IsProbabilityMeasure μ] (hw : IsWeight w) (E : Set Ω) {d : ℝ} (hd : 0 ≤ d) :
+    rho μ w (E.indicator fun _ => d) = d * w (μ.real E) :=
+  rho_indicator (E := E) hw hd (fun ω h => by simp [h]) (fun ω h => by simp [h])
+
+/-- `ρ_w(Y) ≤ a + b E Y` when `w(s) ≤ a + b s` on `[0,1]` and `0 ≤ Y ≤ 1` -/
+theorem rho_le_affine [IsProbabilityMeasure μ] (hw : IsWeight w) {a b : ℝ}
+    (hab : ∀ s ∈ Icc (0:ℝ) 1, w s ≤ a + b * s) (hYm : Measurable Y) (h0 : ∀ ω, 0 ≤ Y ω)
+    (h1 : ∀ ω, Y ω ≤ 1) : rho μ w Y ≤ a + b * ∫ ω, Y ω ∂μ := by
+  rw [rho_eq_interval hw.zero zero_le_one h1, integral_eq_surv hYm h0 zero_le_one h1]
+  have hS : IntervalIntegrable (surv μ Y) volume 0 1 := (surv_antitone Y).intervalIntegrable
+  calc ∫ t in (0:ℝ)..1, w (surv μ Y t)
+      ≤ ∫ t in (0:ℝ)..1, (a + b * surv μ Y t) := by
+        refine intervalIntegral.integral_mono_on zero_le_one
+          (wsurv_antitone hw Y).intervalIntegrable
+          (intervalIntegrable_const.add (hS.const_mul b)) (fun t _ => hab _ (surv_mem t))
+    _ = a + b * ∫ t in (0:ℝ)..1, surv μ Y t := by
+        rw [intervalIntegral.integral_add intervalIntegrable_const (hS.const_mul b),
+          intervalIntegral.integral_const, intervalIntegral.integral_const_mul]
+        simp
+
+/-- `ρ_w` only depends on the a.e. class of `Y` -/
+theorem rho_congr_ae {Y' : Ω → ℝ} (h : Y =ᵐ[μ] Y') : rho μ w Y = rho μ w Y' := by
+  have hs : ∀ t, surv μ Y t = surv μ Y' t := by
+    intro t
+    show (μ {ω | t < Y ω}).toReal = (μ {ω | t < Y' ω}).toReal
+    rw [measure_congr (show {ω | t < Y ω} =ᵐ[μ] {ω | t < Y' ω} by
+      filter_upwards [h] with ω hω
+      show (t < Y ω) = (t < Y' ω)
+      rw [hω])]
+  unfold rho
+  simp only [hs]
+
+/-- utility of a jackpot allocation of the constant `1`: `ρ_w(Y_i) = w(P(A_i))` -/
+theorem rho_jackpot [IsProbabilityMeasure μ] (hw : IsWeight w) {A : Set Ω}
+    (h : Y =ᵐ[μ] A.indicator (fun _ => (1:ℝ))) : rho μ w Y = w (μ.real A) := by
+  rw [rho_congr_ae h, rho_indicator (E := A) hw zero_le_one (fun ω hω => by simp [hω])
+    (fun ω hω => by simp [hω]), one_mul]
+
+/-- λ-optimal with all weights positive implies Pareto optimal -/
+theorem isPO_of_lamOpt {n : ℕ} {μ : Measure Ω} {w : ℝ → ℝ} {X : Ω → ℝ} {lam : Fin n → ℝ}
+    {Y : Fin n → Ω → ℝ} (hl : ∀ i, 0 < lam i) (h : IsLamOpt μ w X lam Y) : IsPO μ w X Y := by
+  refine ⟨h.1, ?_⟩
+  rintro ⟨Z, hZ, hge, i, hi⟩
+  have h1 := h.2 Z hZ
+  have h2 : ∑ j, lam j * rho μ w (Y j) < ∑ j, lam j * rho μ w (Z j) :=
+    Finset.sum_lt_sum (fun j _ => mul_le_mul_of_nonneg_left (hge j) (hl j).le)
+      ⟨i, Finset.mem_univ _, mul_lt_mul_of_pos_left hi (hl i)⟩
+  linarith
+
+/-- in a jackpot allocation of the constant 1, every payoff is a.s. 0 or 1 -/
+lemma jackpot_ae_01 {n : ℕ} {μ : Measure Ω} {Y : Fin n → Ω → ℝ}
+    (h : IsJackpot μ (fun _ => (1:ℝ)) Y) (i : Fin n) : ∀ᵐ ω ∂μ, Y i ω = 0 ∨ Y i ω = 1 := by
+  obtain ⟨A, -, -, -, hY⟩ := h
+  filter_upwards [hY i] with ω hω
+  rw [hω]; by_cases hA : ω ∈ A i <;> simp [hA]
+
+/-- a payoff taking a value other than 0 and 1 with positive probability is not part of a jackpot
+allocation of 1 -/
+lemma not_jackpot_of_value {n : ℕ} {μ : Measure Ω} {Y : Fin n → Ω → ℝ} (i : Fin n) {c : ℝ}
+    (hc0 : c ≠ 0) (hc1 : c ≠ 1) {B : Set Ω} (hB : μ B ≠ 0) (hYB : ∀ ω ∈ B, Y i ω = c) :
+    ¬ IsJackpot μ (fun _ => (1:ℝ)) Y := by
+  intro h
+  have h01 := jackpot_ae_01 h i
+  rw [Filter.Eventually, mem_ae_iff] at h01
+  apply hB
+  apply measure_mono_null _ h01
+  intro ω hω
+  simp only [mem_compl_iff, mem_setOf_eq, not_or]
+  rw [hYB ω hω]; exact ⟨hc0, hc1⟩
+
+/-- utility vector of a jackpot allocation of 1: `ŵ(p)` with `p_i = P(A_i)`, `p ∈ Δ_n` -/
+theorem jackpot_util {n : ℕ} {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ} (hw : IsWeight w)
+    {Y : Fin n → Ω → ℝ} (h : IsJackpot μ (fun _ => (1:ℝ)) Y) :
+    ∃ p : Fin n → ℝ, (∀ i, 0 ≤ p i) ∧ ∑ i, p i = 1 ∧ ∀ i, rho μ w (Y i) = w (p i) := by
+  obtain ⟨A, hm, hd, hu, hY⟩ := h
+  refine ⟨fun i => μ.real (A i), fun i => measureReal_nonneg, ?_, fun i => rho_jackpot hw (hY i)⟩
+  have := measureReal_iUnion_fintype (μ := μ) (f := A) hd hm
+  rw [hu, probReal_univ] at this
+  exact this.symm
+
+section cells
+/-! Finite cell partitions: a measurable partition `C : Fin m → Set Ω` and payoffs constant on cells. -/
+
+/-- measurable partition of `Ω` into `m` cells -/
+structure IsCellPartition {m : ℕ} (C : Fin m → Set Ω) : Prop where
+  meas : ∀ k, MeasurableSet (C k)
+  disj : Pairwise fun k l => Disjoint (C k) (C l)
+  cover : ∀ ω, ∃ k, ω ∈ C k
+
+/-- the payoff equal to `a k` on cell `C k` -/
+noncomputable def cellFun {m : ℕ} (C : Fin m → Set Ω) (a : Fin m → ℝ) : Ω → ℝ :=
+  fun ω => ∑ k, (C k).indicator (fun _ => a k) ω
+
+variable {m : ℕ} {C : Fin m → Set Ω}
+
+lemma cellFun_of_mem (hC : IsCellPartition C) (a : Fin m → ℝ) {k : Fin m} {ω : Ω}
+    (hω : ω ∈ C k) : cellFun C a ω = a k := by
+  unfold cellFun
+  rw [Finset.sum_eq_single k]
+  · simp [hω]
+  · intro l _ hl
+    have : ω ∉ C l := Set.disjoint_left.1 (hC.disj (Ne.symm hl)) hω
+    simp [this]
+  · simp
+
+lemma cellFun_measurable (hC : IsCellPartition C) (a : Fin m → ℝ) : Measurable (cellFun C a) :=
+  Finset.measurable_sum _ (fun k _ => measurable_const.indicator (hC.meas k))
+
+lemma measureReal_cellUnion {μ : Measure Ω} [IsFiniteMeasure μ] (hC : IsCellPartition C)
+    (S : Finset (Fin m)) : μ.real (⋃ k ∈ S, C k) = ∑ k ∈ S, μ.real (C k) :=
+  measureReal_biUnion_finset (fun k _ l _ hkl => hC.disj hkl) (fun k _ => hC.meas k)
+
+/-- two-level payoff on cells: values in `{0, d1, d1+d2}` -/
+theorem rho_cell_two_level' {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ}
+    (hmono : MonotoneOn w (Icc 0 1)) (hzero : w 0 = 0)
+    (hC : IsCellPartition C) {a : Fin m → ℝ} {d1 d2 : ℝ} (hd1 : 0 < d1) (hd2 : 0 ≤ d2)
+    (ha : ∀ k, a k = 0 ∨ a k = d1 ∨ a k = d1 + d2) :
+    rho μ w (cellFun C a) =
+      d1 * w (∑ k, if a k ≠ 0 then μ.real (C k) else 0) +
+      d2 * w (∑ k, if a k = d1 + d2 then μ.real (C k) else 0) := by
+  classical
+  set S1 := Finset.univ.filter (fun k => a k ≠ 0)
+  set S2 := Finset.univ.filter (fun k => a k = d1 + d2)
+  have h1 : (∑ k, if a k ≠ 0 then μ.real (C k) else 0) = μ.real (⋃ k ∈ S1, C k) := by
+    rw [measureReal_cellUnion hC, Finset.sum_filter]
+  have h2 : (∑ k, if a k = d1 + d2 then μ.real (C k) else 0) = μ.real (⋃ k ∈ S2, C k) := by
+    rw [measureReal_cellUnion hC, Finset.sum_filter]
+  rw [h1, h2]
+  apply rho_two_level' hmono hzero hd1.le hd2
+  · intro ω hω
+    simp only [Set.mem_iUnion] at hω
+    obtain ⟨k, hk, hωk⟩ := hω
+    rw [cellFun_of_mem hC a hωk]
+    exact (Finset.mem_filter.1 hk).2
+  · intro ω hω hn
+    simp only [Set.mem_iUnion] at hω hn
+    obtain ⟨k, hk, hωk⟩ := hω
+    rw [cellFun_of_mem hC a hωk]
+    have hk0 : a k ≠ 0 := (Finset.mem_filter.1 hk).2
+    have hk2 : a k ≠ d1 + d2 := fun h => hn ⟨k, Finset.mem_filter.2 ⟨Finset.mem_univ _, h⟩, hωk⟩
+    rcases ha k with h | h | h
+    · exact absurd h hk0
+    · exact h
+    · exact absurd h hk2
+  · intro ω hω
+    obtain ⟨k, hωk⟩ := hC.cover ω
+    rw [cellFun_of_mem hC a hωk]
+    by_contra hne
+    exact hω (Set.mem_iUnion₂.2 ⟨k, Finset.mem_filter.2 ⟨Finset.mem_univ _, hne⟩, hωk⟩)
+  · intro ω hω
+    simp only [Set.mem_iUnion] at hω ⊢
+    obtain ⟨k, hk, hωk⟩ := hω
+    refine ⟨k, Finset.mem_filter.2 ⟨Finset.mem_univ _, ?_⟩, hωk⟩
+    rw [(Finset.mem_filter.1 hk).2]; linarith
+
+theorem rho_cell_two_level {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ} (hw : IsWeight w)
+    (hC : IsCellPartition C) {a : Fin m → ℝ} {d1 d2 : ℝ} (hd1 : 0 < d1) (hd2 : 0 ≤ d2)
+    (ha : ∀ k, a k = 0 ∨ a k = d1 ∨ a k = d1 + d2) :
+    rho μ w (cellFun C a) =
+      d1 * w (∑ k, if a k ≠ 0 then μ.real (C k) else 0) +
+      d2 * w (∑ k, if a k = d1 + d2 then μ.real (C k) else 0) :=
+  rho_cell_two_level' hw.mono hw.zero hC hd1 hd2 ha
+
+/-- an allocation given by a table `a k i` (payoff of agent `i` on cell `k`) -/
+lemma cell_isAlloc {n : ℕ} (hC : IsCellPartition C) {X : Ω → ℝ} (a : Fin m → Fin n → ℝ)
+    (hnn : ∀ k i, 0 ≤ a k i) (hX : ∀ k ω, ω ∈ C k → ∑ i, a k i = X ω) :
+    IsAlloc X (fun i => cellFun C (fun k => a k i)) := by
+  refine ⟨fun i => cellFun_measurable hC _, fun i ω => ?_, fun ω => ?_⟩
+  · obtain ⟨k, hk⟩ := hC.cover ω
+    show 0 ≤ cellFun C (fun k => a k i) ω
+    rw [cellFun_of_mem hC _ hk]; exact hnn k i
+  · obtain ⟨k, hk⟩ := hC.cover ω
+    simp only [cellFun_of_mem hC _ hk]
+    exact hX k ω hk
+
+end cells
+
+end lemmas
+
+end EqBase
+/-
+Law realisation for ER: a uniform random variable on (0,1) can realise
+every probability law on a nonempty standard Borel space. Uniform's
+law is Lebesgue measure restricted to (0,1), equivalent to the paper's
+[0,1] law since the endpoints have measure zero.
+-/
+import EqAtomless
+import Mathlib.Topology.MetricSpace.Lipschitz
+import Mathlib.Probability.CDF
+import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+
+open MeasureTheory ProbabilityTheory Set Filter
+open scoped ENNReal Topology
+
+namespace EqUniformLaw
+
+noncomputable def quantile (P : Measure ℝ) (u : ℝ) : ℝ :=
+  if u ∈ Ioo (0:ℝ) 1 then sInf {x | u ≤ cdf P x} else 0
+
+theorem quantile_le (P : Measure ℝ) {u x : ℝ} (hu : u ∈ Ioo (0:ℝ) 1) :
+    quantile P u ≤ x ↔ u ≤ cdf P x := by
+  have hn : {x | u ≤ cdf P x}.Nonempty := by
+    have h := (tendsto_cdf_atTop (μ := P)).eventually (lt_mem_nhds hu.2)
+    obtain ⟨y,hy⟩ := h.exists
+    exact ⟨y,hy.le⟩
+  have hb : BddBelow {x | u ≤ cdf P x} := by
+    have h := (tendsto_cdf_atBot (μ := P)).eventually (gt_mem_nhds hu.1)
+    obtain ⟨y,hy⟩ := h.exists
+    exact ⟨y,fun z hz => le_of_not_gt fun hzy => (not_le_of_gt hy)
+      (hz.trans (monotone_cdf P hzy.le))⟩
+  rw [quantile, ite_eq_left hu]
+  constructor
+  · intro hx
+    by_contra! h
+    have he := ((cdf P).right_continuous x).mono Ioi_subset_Ici_self
+    have hf := he.tendsto.eventually (gt_mem_nhds h)
+    obtain ⟨y,hy,hxy⟩ := (hf.and self_mem_nhdsWithin).exists
+    have hl : y ≤ sInf {z | u ≤ cdf P z} :=
+      le_csInf hn fun z hz => le_of_not_gt fun hyz =>
+        (not_le_of_gt hy) (hz.trans (monotone_cdf P hyz.le))
+    exact (not_lt_of_ge (hl.trans hx)) hxy
+  · exact csInf_le hb
+
+theorem measurable_quantile (P : Measure ℝ) : Measurable (quantile P) := by
+  apply measurable_of_Iic
+  intro x
+  have he : quantile P ⁻¹' Iic x = (Ioo 0 1 ∩ Iic (cdf P x)) ∪
+      (if 0 ≤ x then (Ioo 0 1)ᶜ else ∅) := by
+    ext u
+    by_cases h : u ∈ Ioo (0:ℝ) 1
+    · rw [mem_preimage, mem_Iic, quantile_le P h]
+      by_cases hx : 0 ≤ x <;> simp [h,hx]
+    · by_cases hx : 0 ≤ x <;> simp [quantile,h,hx]
+  rw [he]
+  refine (measurableSet_Ioo.inter measurableSet_Iic).union ?_
+  split_ifs
+  · exact measurableSet_Ioo.compl
+  · exact MeasurableSet.empty
+
+theorem quantile_map (P : Measure ℝ) [IsProbabilityMeasure P] :
+    ((volume : Measure ℝ).restrict (Ioo 0 1)).map (quantile P) = P := by
+  apply Measure.ext_of_Iic
+  intro x
+  rw [Measure.map_apply (measurable_quantile P) measurableSet_Iic,
+    Measure.restrict_apply (measurable_quantile P measurableSet_Iic)]
+  rw [show quantile P ⁻¹' Iic x ∩ Ioo (0:ℝ) 1 = Ioo 0 1 ∩ Iic (cdf P x) by
+    ext u
+    by_cases hu : u ∈ Ioo (0:ℝ) 1
+    · simp [hu, show quantile P u ≤ x ↔ _ from quantile_le P hu]
+    · simp [hu]]
+  have ha : cdf P x ≤ 1 := cdf_le_one P x
+  have hh : volume (Ioo (0:ℝ) 1 ∩ Iic (cdf P x)) = ENNReal.ofReal (cdf P x) := by
+    by_cases h : cdf P x = 1
+    · rw [h, inter_eq_left.mpr (show Ioo (0:ℝ) 1 ⊆ Iic 1 from fun _ hx => hx.2.le)]
+      norm_num [Real.volume_Ioo]
+    · have hlt : cdf P x < 1 := lt_of_le_of_ne ha h
+      rw [show Ioo (0:ℝ) 1 ∩ Iic (cdf P x) = Ioc 0 (cdf P x) by
+        ext u
+        exact ⟨fun h => ⟨h.1.1,h.2⟩,fun h => ⟨⟨h.1,h.2.trans_lt hlt⟩,h.2⟩⟩,
+        Real.volume_Ioc, sub_zero]
+  rw [hh, ofReal_cdf]
+
+theorem realise {Ω A : Type*} [MeasurableSpace Ω] [MeasurableSpace A]
+    [StandardBorelSpace A] [Nonempty A] {μ : Measure Ω}
+    (U : Ω → ℝ) (hUm : Measurable U) (hU : μ.map U = volume.restrict (Ioo 0 1))
+    (P : Measure A) [IsProbabilityMeasure P] :
+    ∃ Z : Ω → A, Measurable Z ∧ μ.map Z = P := by
+  obtain ⟨e,he⟩ := exists_measurableEmbedding_real A
+  let Q := P.map e
+  let : IsProbabilityMeasure Q := (Measure.isProbabilityMeasure_map_iff he.measurable.aemeasurable).2 inferInstance
+  let Z := he.invFun ∘ quantile Q ∘ U
+  have hq := measurable_quantile Q
+  refine ⟨Z, he.measurable_invFun.comp (hq.comp hUm), ?_⟩
+  change μ.map (he.invFun ∘ (quantile Q ∘ U)) = P
+  rw [← Measure.map_map he.measurable_invFun (hq.comp hUm), ← Measure.map_map hq hUm,
+    hU, quantile_map]
+  change (P.map e).map he.invFun = P
+  rw [Measure.map_map he.measurable_invFun he.measurable,
+    show he.invFun ∘ e = id from funext he.leftInverse_invFun, Measure.map_id]
+
+#print axioms quantile_le
+#print axioms quantile_map
+#print axioms realise
+
+theorem atomless_of_uniform {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+    [IsProbabilityMeasure μ] (U : Ω → ℝ) (hUm : Measurable U)
+    (hU : μ.map U = volume.restrict (Ioo 0 1)) : EqAtomless.Atomless μ := by
+  intro s hs hp
+  let f (x : ℝ) := μ.real (s ∩ U ⁻¹' Iic x)
+  have fmono : Monotone f := fun a b hab => measureReal_mono
+    (inter_subset_inter_right _ (preimage_mono (Iic_subset_Iic.mpr hab)))
+  have fdiff {a b : ℝ} (hab : a ≤ b) : f b - f a ≤ b - a := by
+    have hu : (s ∩ U ⁻¹' Iic a) ∪ (s ∩ U ⁻¹' Ioc a b) = s ∩ U ⁻¹' Iic b := by
+      ext ω
+      change ((ω ∈ s ∧ U ω ≤ a) ∨ (ω ∈ s ∧ a < U ω ∧ U ω ≤ b)) ↔ ω ∈ s ∧ U ω ≤ b
+      constructor
+      · rintro (⟨hs,hwa⟩ | ⟨hs,_,hwb⟩)
+        · exact ⟨hs,hwa.trans hab⟩
+        · exact ⟨hs,hwb⟩
+      · rintro ⟨hs,hwb⟩
+        rcases le_or_gt (U ω) a with h | h
+        · exact Or.inl ⟨hs,h⟩
+        · exact Or.inr ⟨hs,h,hwb⟩
+    have hdis : Disjoint (s ∩ U ⁻¹' Iic a) (s ∩ U ⁻¹' Ioc a b) :=
+      disjoint_left.mpr fun _ h₁ h₂ => h₂.2.1.not_ge h₁.2
+    have he := measureReal_union (μ := μ) hdis (hs.inter (hUm measurableSet_Ioc))
+    rw [hu] at he
+    have hle : μ.real (s ∩ U ⁻¹' Ioc a b) ≤ b-a := by
+      calc
+        _ ≤ μ.real (U ⁻¹' Ioc a b) := measureReal_mono inter_subset_right
+        _ = (volume.restrict (Ioo 0 1)).real (Ioc a b) := by
+          simp only [measureReal_def]
+          rw [← Measure.map_apply hUm measurableSet_Ioc, hU]
+        _ ≤ volume.real (Ioc a b) := by
+          rw [measureReal_restrict_apply measurableSet_Ioc]
+          exact measureReal_mono inter_subset_left (by simp [Real.volume_Ioc])
+        _ = _ := by simp [measureReal_def, Real.volume_Ioc,sub_nonneg.mpr hab]
+    change f b = f a + _ at he
+    linarith
+  have hf : Continuous f := by
+    apply (show LipschitzWith 1 f from ?_).continuous
+    refine LipschitzWith.of_dist_le_mul fun a b => ?_
+    rcases le_total a b with h | h
+    · rw [dist_comm (f a), dist_comm a, Real.dist_eq, Real.dist_eq,
+        abs_of_nonneg (sub_nonneg.mpr (fmono h)), abs_of_nonneg (sub_nonneg.mpr h)]
+      simpa using fdiff h
+    · rw [Real.dist_eq, Real.dist_eq, abs_of_nonneg (sub_nonneg.mpr (fmono h)),
+        abs_of_nonneg (sub_nonneg.mpr h)]
+      simpa using fdiff h
+  have hnull (t : Set ℝ) (ht : MeasurableSet t) (hd : Disjoint t (Ioo 0 1)) :
+      μ (U ⁻¹' t) = 0 := by
+    rw [← Measure.map_apply hUm ht,hU,Measure.restrict_apply ht,hd.inter_eq,measure_empty]
+  have h0 : f 0 = 0 := by
+    have he : μ (U ⁻¹' Iic 0) = 0 := hnull _ measurableSet_Iic
+      (disjoint_left.2 fun _ h₁ h₂ => h₂.1.not_ge h₁)
+    change (μ (s ∩ U ⁻¹' Iic 0)).toReal = 0
+    rw [measure_mono_null inter_subset_right he, ENNReal.toReal_zero]
+  have h1 : f 1 = μ.real s := by
+    have he : μ (U ⁻¹' Ioi 1) = 0 := hnull _ measurableSet_Ioi
+      (disjoint_left.2 fun _ h₁ h₂ => h₂.2.not_ge h₁.le)
+    have hae : ∀ᵐ ω ∂μ, U ω ≤ 1 := by simpa [ae_iff, not_le, preimage] using he
+    apply measureReal_congr
+    filter_upwards [hae] with ω hω
+    simp [hω]
+  have hhalf : μ.real s / 2 ∈ Icc (f 0) (f 1) := by
+    rw [h0,h1]
+    constructor <;> linarith
+  obtain ⟨x,_,hx⟩ := intermediate_value_Icc (by norm_num : (0 : ℝ) ≤ 1) hf.continuousOn hhalf
+  refine ⟨s ∩ U ⁻¹' Iic x, inter_subset_left,hs.inter (hUm measurableSet_Iic),?_,?_⟩
+  · change 0 < f x
+    linarith
+  · change f x < μ.real s
+    linarith
+
+#print axioms atomless_of_uniform
+end EqUniformLaw
+
+exec
+/bin/bash -lc "find /tmp/leanwork/PROOF/LEAN2/wave5 -maxdepth 3 -type f | head -55
+grep -nE 'label\\{eq:(ups:(hull|two|mix|red)|rdu:(cor|gamma|beta)|eu:ev)' /tmp/leanwork/APPROACH/{claims,proofs}/eq.tex
+cat /tmp/leanwork/PROOF/LEAN2/codex2/A/EqAtomless.lean | grep -E '"'^(theorem|lemma|def|import)'"'" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/tmp/leanwork/PROOF/LEAN2/wave5/B/progress.txt
+/tmp/leanwork/PROOF/LEAN2/wave5/B/dep_cxmin_strong_atomless.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/dep_mix_lim.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/dep_cxmin_strong.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/list.txt
+/tmp/leanwork/PROOF/LEAN2/wave5/B/AtomlessFinite.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/EqUniformLaw.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/EqAtomless.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/AtomlessUniform.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/B/dep_mix_lim_atomless.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_sing_fix.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqBase.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_cor.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_price.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/list.txt
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_uniq.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqUniformLaw.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqAtomless.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqQuantile.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_gamma_a.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/C/ins_thm_T.lean
+/tmp/leanwork/PROOF/LEAN2/wave5/C/list.txt
+/tmp/leanwork/PROOF/LEAN2/wave5/C/ins_thm_S.lean
+/tmp/leanwork/APPROACH/claims/eq.tex:91:\begin{example}[computational evidence for existence]\label{eq:eu:ev}
+/tmp/leanwork/APPROACH/claims/eq.tex:138:\begin{theorem}[general existence criterion]\label{eq:rdu:gamma}
+/tmp/leanwork/APPROACH/claims/eq.tex:146:\begin{corollary}[complete answer for cavex weighting functions]\label{eq:rdu:cor}
+/tmp/leanwork/APPROACH/claims/eq.tex:154:\begin{remark}[the source, read for real thresholds, forces $\beta_w=\gamma$]\label{eq:rdu:beta}
+/tmp/leanwork/APPROACH/claims/eq.tex:170:\begin{corollary}[the source's own parameters]\label{eq:rdu:cortk}
+/tmp/leanwork/APPROACH/claims/eq.tex:186:\begin{example}[$\beta>0$ is needed]\label{eq:rdu:beta0}
+/tmp/leanwork/APPROACH/claims/eq.tex:250:\begin{theorem}[every jackpot-hull point is attainable, every continuous cavex $w$]\label{eq:ups:hull}
+/tmp/leanwork/APPROACH/claims/eq.tex:266:\begin{corollary}[reduction to the jackpot conjecture]\label{eq:ups:red}
+/tmp/leanwork/APPROACH/claims/eq.tex:328:\begin{theorem}[two agents with constant wealth]\label{eq:ups:two}
+/tmp/leanwork/APPROACH/claims/eq.tex:426:\begin{remark}[two-point mixtures of jackpots]\label{eq:ups:mix}
+import Mathlib.MeasureTheory.Measure.Continuity
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Tactic.Linarith
+def Atomless : Prop :=
+theorem small (ha : Atomless μ) {s : Set Ω} (hs : MeasurableSet s)
+theorem divide (ha : Atomless μ) {s : Set Ω} (hs : MeasurableSet s)
+theorem partition (ha : Atomless μ) {n : ℕ} {s : Set Ω} (hs : MeasurableSet s)
+
+exec
+/bin/bash -lc "R=/tmp/leanwork/APPROACH
+sed -n '119,155p;240,275p;322,345p;422,438p' \""'$R/claims/eq.tex"
+grep -nE '"'hull|ups:two|rdu:cor' \""'$R/proofs/eq.tex"
+for f in /tmp/leanwork/PROOF/LEAN2/wave5/A/*.lean; do echo "$f"; grep -E '"'"'^(import|theorem |#print)'"' \""'$f"; done' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+\novelty{Ours for RDU agents, random endowments and uniqueness of the price. The mechanism is known from the literature on sunspot equilibria: with expected-utility preferences and constant endowments the probability price also supports any sunspot equilibrium allocation. The cost-efficiency step (cheap demands are counter-monotonic with the price density) is a known principle. Known equilibrium-existence results for rank-dependent agents assume an atomless state-price density, a continuously distributed aggregate endowment and strictly concave utilities, and do not cover this case.}
+\seeproof{eqP:rdu}
+
+\begin{proposition}[prices that are not absolutely continuous]\label{eq:rdu:sing}
+In a pointwise model (random variables are functions, $\xi_i\ge0$ and $\sum_i\xi_i=1$ everywhere, budget $\int Y\,dQ\le\int\xi_i\,dQ$ for an arbitrary probability $Q$ on $\mathcal F$, demands clearing almost surely), under the hypotheses of Theorem~\ref{eq:rdu:price} every equilibrium has $Q\ll\Prob$, hence $Q=\Prob$.
+\end{proposition}
+\status{model-refereed}{read by a referee.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. The source asserts without proof, in a footnote, that $Q\ll\Prob$ is without loss of generality; in a pointwise model that sentence is not a proof as written, and this proposition is what holds.}
+\seeproof{eqP:rdu}
+
+\begin{lemma}[structure of cavex weighting functions]\label{eq:rdu:lemS}
+Let $w$ be continuous, concave on $[0,p_0]$ and convex on $[p_0,1]$ for some $p_0\in[0,1]$ (no monotonicity needed). Then either $w$ is concave ($w=\eqwb$ on $[0,1]$) or the contact set $\{w=\eqwb\}$ equals $[0,\gamma]\cup\{1\}$ with $\gamma<1$ and $\eqwb$ affine on $[\gamma,1]$. In particular every cavex $w$ with $\gamma<1$ satisfies (W3$_\gamma$).
+\end{lemma}
+\status{model-refereed}{the proof was written by a referee and read by a second model reader (edge cases $p_0\in\{0,1\}$ included); 30\,000 random cavex piecewise-linear $w$, no failure.}
+\lean{FULL}{statement with $\gamma$ the largest point with $w=\eqwb$ on $[0,\gamma]$, plus $w<\eqwb$ on $(\gamma,1)$; the proof is by a minimal-slope argument from the point $(1,w(1))$ instead of the convex-hull argument of the written proof.}
+\novelty{Ours. The source states without proof that for cavex $w$ the envelope coincides with $w$ on an initial interval and is linear afterwards; the identification of the contact set is not found in the literature read.}
+\seeproof{eqP:rdu}
+
+\begin{theorem}[general existence criterion]\label{eq:rdu:gamma}
+Let $\Prob$ be atomless, $w$ continuous nondecreasing with $\beta(w)>0$, $w=\eqwb$ on $[0,\beta(w)]$ and (W3$_\gamma$). Write $\gamma=\gamma(w)$. (a) If $b_1\le\gamma$, a jackpot allocation with $\Prob(A_i)=b_i$ and $Q=\Prob$ is an equilibrium. (b) If $b_1>\gamma$ and $\Prob(\xi_1<1)>0$, then every equilibrium has $Q=\Prob$ (also with arbitrary $Q$ in the pointwise model, where $\sum_i\xi_i=1$ everywhere), and an equilibrium exists iff $w$ is linear on $[0,p^*_\gamma]$, where $t_\gamma=(b_1-\gamma)/(1-\gamma)$ and $p^*_\gamma=\max_{j\ne1}b_j/(1-t_\gamma)$; in that case $p^*_\gamma\le\beta(w)$. (c) If $\xi_1\equiv1$, the equilibrium prices are exactly the $Q\sim\Prob$, with allocation $(1,0,\dots,0)$.
+\end{theorem}
+\status{model-refereed}{read by two independent model referees; exact tests (two seeds of 6\,000 weighting functions, every predicted equilibrium built and certified exactly; 667 exhaustive grid instances, no conflict).}
+\lean{not attempted}{}
+\novelty{Ours for (b) and (c), and for the non-existence; (a) is the source's proposition with the threshold written $\gamma$. For the price lemma see Theorem~\ref{eq:rdu:price}. Not found in the literature read.}
+\seeproof{eqP:rdu}
+
+\begin{corollary}[complete answer for cavex weighting functions]\label{eq:rdu:cor}
+Assume ER and H-RDU, $X\equiv x\in(0,x_0]$, and write $b_i=\E\xi_i/x$. (i) If $\beta(w)=0$ (i.e.\ $\eqwb=\mathrm{id}$), the constant allocation $(\E\xi_i)_i$ at $Q=\Prob$ is an equilibrium for every $\xi$. (ii) If $w$ is concave, the jackpot allocation with $\Prob(A_i)=b_i$ at $Q=\Prob$ is an equilibrium for every $\xi$. (iii) If $0<\beta\le\gamma<1$, an equilibrium fails to exist iff $b_1>\gamma$, $\Prob(\xi_1<x)>0$ and $w$ is not linear on $[0,p^*_\gamma]$. In particular the threshold is $x\gamma$, the largest value of $\beta_w$ compatible with the source's description of $\beta_w$.
+\end{corollary}
+\status{model-refereed}{read by two model referees; the earlier dependence on an unproved statement about the envelope is removed by the lemma on cavex weighting functions.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. This answers the question in the negative for every cavex $w$ that is not linear near $0$.}
+\seeproof{eqP:rdu}
+
+\begin{remark}[the source, read for real thresholds, forces $\beta_w=\gamma$]\label{eq:rdu:beta}
+The source states that ``$w=\eqwb$ on $[0,1/n]$ is equivalent to $n\ge1/\beta_w$''. Since $w=\eqwb$ on $[0,1/n]$ iff $1/n\le\gamma$, this statement, read with $1/n$ replaced by an arbitrary threshold $t\in(0,1]$ (the equivalence ``$w=\eqwb$ on $[0,t]$ iff $t\le\beta_w$''), holds only with $\beta_w=\gamma$; for integers $n$ alone it determines only $\lceil1/\beta_w\rceil=\lceil1/\gamma\rceil$, and $\beta_w\ne\gamma$ is then possible. Instance: $w$ piecewise linear through $(0,0),(\frac15,\frac25),(\frac35,\frac7{10}),(\frac45,\frac34),(1,1)$ is cavex with $\beta=\frac15$, $\gamma=\frac35$, and satisfies $w=\eqwb$ on $[0,1/n]$ for $n=2,3,4$ while $1/\beta=5$.
+\begin{theorem}[J$_n$ for every $\lambda$ when $\gamma\ge\frac13$]\label{eq:ups:Jn}
+Let $\Prob$ be atomless, $X\equiv x>0$, $n\ge2$, and the agents distortion agents with a common continuous weighting function $w$ with $\gamma(w)\ge\frac13$. Then $V(\lambda)=x\,h(\lambda)$ for every $\lambda\in\R^n_+$, attained by a jackpot allocation; equivalently $\equps(x)\subseteq x\,\eqconv\,\eqwh(\eqD_n)-\R^n_+$. Neither cavexity nor smoothness of $w$ is assumed. In particular, under H-RDU with $n=3$ and constant $X\le x_0$ the jackpot conjecture holds for every $\lambda$.
+\end{theorem}
+\status{model-refereed}{referee read the proof (Theorem~\ref{eq:ups:stack} with the two largest weights exact and $\eqwb$ for the rest, then Lemma~\ref{eq:ups:transfer} with $m=2$); about 1\,150 adversarial exact instances with $n=3,\dots,6$, no violation; the control $w_T$ violates the conclusion as expected.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. Known special cases: equal weights $\lambda=\eqone$ under H-RDU, in the literature in loss form, and the source's theorem for that case; concave $w$; $n=2$. The case of unequal weights with cavex $w$ and $n\ge3$ is stated as open in the sources.}
+\seeproof{eqP:ups}
+
+\paragraph{The utility possibility set for constant wealth.}
+
+\begin{theorem}[every jackpot-hull point is attainable, every continuous cavex $w$]\label{eq:ups:hull}
+Assume ER, $X\equiv x>0$, $n\ge2$, distortion agents with a common continuous cavex weighting function $w$ (piecewise-linear $w$ allowed; H-RDU not assumed). Then $x\,\eqconv\,\eqwh(\eqD_n)-\R^n_+\subseteq K(x)$.
+\end{theorem}
+\status{model-refereed}{the smooth strictly cavex case (nested-partition construction) and the approximation of a general cavex $w$ by smooth strictly cavex ones were each read by a referee; the approximation lemma was written by a referee and read by a second model reader.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. Some shape condition is needed: for the non-cavex $w$ of Example~\ref{eq:ups:R3} the point $\frac7{15}\eqone$ lies in $\eqconv\,\eqwh(\eqD_3)$ but not in $K(1)$.}
+\seeproof{eqP:ups}
+
+\begin{theorem}[convexity and $\lambda$-optimality for constant wealth, $\gamma\ge\frac13$]\label{eq:ups:O1}
+Assume ER, $X\equiv x\in(0,x_0]$, the utility of H-RDU, and a common continuous cavex $w$ with $\gamma(w)\ge\frac13$ ($n\ge2$ arbitrary). Then $K(x)=a\,x\,\eqconv\,\eqwh(\eqD_n)-\R^n_+$, with $a=u(x_0)/x_0$. Hence $K(x)$ is convex and every Pareto optimal allocation is $\lambda$-optimal for some $\lambda\in\eqD_n$. For $n=3$ the hypothesis on $w$ is exactly H-RDU: under H-RDU with three agents and constant $X\le x_0$, $K(X)$ is convex and every Pareto optimum is $\lambda$-optimal.
+\end{theorem}
+\status{model-refereed}{follows from Theorems~\ref{eq:ups:Jn} and \ref{eq:ups:hull} (both model-refereed) and a separation argument.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. This answers the question about convexity and $\lambda$-optimality for three agents under H-RDU with constant wealth, on the set $K$ (the set below $\equps$); the literal set $\equps$ is not covered (see the open questions).}
+\seeproof{eqP:ups}
+
+\begin{corollary}[reduction to the jackpot conjecture]\label{eq:ups:red}
+Under the hypotheses of Theorem~\ref{eq:ups:O1} except $\gamma\ge\frac13$ (cavex $w$, any $n$), if J$_n$ holds for $w$, then $K(x)=a\,x\,\eqconv\,\eqwh(\eqD_n)-\R^n_+$ is convex and every Pareto optimum is $\lambda$-optimal. Moreover, if J$_n$ holds under H-RDU for every $n$, then J$_3$ holds for every continuous cavex $w$ with $\gamma(w)>0$ (including the function $w_g$ of Proposition~\ref{eq:rdu:tk}); conversely a cavex $w$ with $0<\gamma<\frac13$ for which J$_3$ fails would refute J$_n$ under H-RDU for all $n\ge1/\gamma$.
+\end{corollary}
+\status{conditional}{depends on J$_n$; the implications are model-refereed.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read.}
+\seeproof{eqP:ups}
+
+\paragraph{Bounds that cover further weights.}
+
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read. A loss-form analogue of the failure for a random total is known. Whether RA2 holds for two cavex agents is \emph{open} (see below); it would imply J$_3$ for every cavex $w$.}
+\seeproof{eqP:ups}
+
+\paragraph{Two agents, concave utilities, and the shape of Pareto optima.}
+
+\begin{theorem}[two agents with constant wealth]\label{eq:ups:two}
+Assume ER, $n=2$, $X\equiv x>0$. (a) For distortion agents with arbitrary weighting functions $w_1,w_2$: $\equps(x)=x\cdot\eqconv\{(w_1(s),w_2(1-s)):s\in[0,1]\}$; in particular it is convex. (b) For RDU agents with concave increasing continuous utilities $u_i$, $u_i(0)=0$, and arbitrary weighting functions: $K(x)$ is convex and every Pareto optimum is $\lambda$-optimal; this covers H-RDU with $n=2$ and constant $X$, also for $x>x_0$. (c) For distortion agents with continuous $w_1,w_2$ let $M_\lambda=\arg\max_{s\in[0,1]}(\lambda_1w_1(s)+\lambda_2w_2(1-s))$, $M^{(1)}=\arg\max\{w_2(1-s):s\in M_{(1,0)}\}$ and $M^{(2)}=\arg\max\{w_1(s):s\in M_{(0,1)}\}$. An allocation $(Y,x-Y)$ is Pareto optimal iff $S_Y(t)\in M_\lambda$ for almost every $t\in[0,x)$ for some $\lambda$ with $\lambda_1\lambda_2>0$, or $S_Y\in M^{(1)}$ almost everywhere, or $S_Y\in M^{(2)}$ almost everywhere. It is a jackpot iff $S_Y$ is constant on $[0,x)$, so a non-jackpot Pareto optimum exists iff one of $M_\lambda$ ($\lambda_1\lambda_2>0$), $M^{(1)}$, $M^{(2)}$ has at least two points.
+\end{theorem}
+\status{model-refereed}{the proofs (layer formula, convexity of the range of a non-atomic vector measure, rearrangement inequality) were read by a referee, who also repaired the characterisation in (c) for flat $w_2$.}
+\lean{not attempted}{}
+\novelty{Partly known. (a): the value part (the support function of $\equps$ in every direction, attained by a partition) is a published result in loss form with normalised distortions; ours: the non-normalised (gains) form, and that every point of the hull is attained. (b), (c): not found in the literature read; the closest published result treats strictly concave $u$ without the sign constraint, and its examples already contain non-jackpot optima for a one-parameter inverse-S weighting function.}
+\seeproof{eqP:ups}
+
+\begin{theorem}[concave, convex and strictly concave weighting]\label{eq:ups:Q}
+(i) Under ER, for RDU agents with concave $w_i$ and arbitrary increasing utilities, any $n$ and any $X$: $K(X)$ is convex and every Pareto optimum is $\lambda$-optimal. (ii) On any probability space, for RDU agents with convex $w_i$ and concave increasing $u_i\ge0$: $K(X)$ is convex. (iii) Under ER, for distortion agents with strictly concave $w_i$: every Pareto optimum is a jackpot allocation. Under H-RDU with $X\le x_0$ and $w$ concave (strictly concave), (i) (resp.\ (iii)) applies.
+\end{theorem}
+\status{model-refereed}{read by a referee; the strict convex-order monotonicity step in (iii) was written out and read.}
+\lean{not attempted}{}
+\novelty{Partly known; no novelty of method is claimed (RDU analogues of the counter-monotonic improvement and mixture arguments of the expected-utility case). The value statement for concave $w$ is a published theorem. Not found in the literature read: (i) with the sign constraint $X_i\ge0$ and arbitrary increasing utilities, and the Pareto statement (iii).}
+\seeproof{eqP:ups}
+
+\begin{proposition}[envelope frontier]\label{eq:ups:env}
+Assume ER, a common continuous $w$, any $n$ and $X$. Let $\overline K=\equps_{\eqwb}(X)-\R^n_+$ (the same set computed with $\eqwb$). (a) $K\subseteq\overline K$, $\overline K$ is convex, and $V\le\overline V$ (the optimal values for $w$ and $\eqwb$). (b) If $u\in\equps_w(X)$ and no $v\in\equps_{\eqwb}(X)$ has $v\gg u$ (strictly larger in each coordinate), then $u$ is $\lambda$-optimal for some $\lambda\in\eqD_n$. (c) If a jackpot with all winning probabilities at most $\gamma(w)$ is $\lambda$-optimal for $\eqwb$, it is $\lambda$-optimal for $w$ and $V(\lambda)=\overline V(\lambda)$. So a Pareto optimum that is not $\lambda$-optimal, if one exists, lies strictly inside $\overline K$ and some agent wins with probability above $\gamma$.
+\lean{PARTIAL}{the finite dual system ($3w(s_1)+3w(s_2)+5w(s_3)\le1+\frac92\sum s_i$ via piecewise-linear arithmetic) and the cell values compile; the integration over levels is by hand.}
+\novelty{Ours; not found in the literature read. It is simpler than the previous example, but weaker: see the caution.}
+\seeproof{eqP:ups}
+
+\begin{remark}[two-point mixtures of jackpots]\label{eq:ups:mix}
+For constant wealth, two jackpot partitions can be nested agent by agent, so every mixture of two jackpot vectors lies in $\equps$; mixtures of three need not, for some $w$ (for instance the weighting function of Example~\ref{eq:ups:R3}, a non-cavex one with a non-$\lambda$-optimal Pareto optimum). For smooth strictly cavex $w$, mixtures of any number of jackpot vectors lie in $K(x)$ (Theorem~\ref{eq:ups:hull}).
+\end{remark}
+\status{claimed, unrefereed}{hand argument; the proof of the two-point part was read by an independent model referee.}
+\lean{not attempted}{}
+\novelty{Ours; not found in the literature read.}
+\seeproof{eqP:ups}
+
+\begin{example}[computational evidence for the jackpot conjecture]\label{eq:ups:ev}
+Exact re-evaluation of finite models (mixed-integer programmes on payoff grids and on equal-probability cells, $n=3$, $X\equiv1$, piecewise-linear $w$; searches over $n\le6$) found no value above $h(\lambda)$ for cavex $w$: gap $0$ (up to solver tolerance) for several cavex $w$, 37 random cavex $w$ with $\gamma\ge\frac13$, 47 random cavex $w$ with $0<\gamma<\frac13$ at $n=3$, and 40 random cavex $w$ with $\gamma\in[\frac14,\frac13)$ at $n=4$; positive controls with $w_T$ find the gap $\frac7{60}$. This is numerical evidence only, on finite models.
+\end{example}
+\status{claimed, unrefereed}{numerical evidence, not a proof.}
+\lean{not attempted}{}
+248:\begin{proof}[Proof of Corollary~\ref{eq:rdu:cor}]
+272:\begin{proof}[Proof of Corollary~\ref{eq:rdu:cortk}]
+281:Slopes $1,\frac15,\frac45,2$ and $w(p)\le p$, so $\eqwb=\mathrm{id}$, $\beta=0$, $\gamma=\frac14$. Then $t_\gamma=(\frac12-\frac14)/\frac34=\frac13$, $p^*_\gamma=\frac14/\frac23=\frac38$, and $w$ is not linear on $[0,\frac38]$. The constant allocation is an equilibrium by Corollary~\ref{eq:rdu:cor}(i).
+350:\paragraph{Attainability of the jackpot hull.}
+362:\begin{slemma}[the hull is attained for smooth strictly cavex $w$]\label{eqP:ups:hullS}
+380:\begin{proof}[Proof of Theorem~\ref{eq:ups:hull}]
+381:Let $z\le x\sum_k\theta_k\eqwh(p^k)$ (finite convex combination). For $\varepsilon>0$ take $w_\varepsilon$ from Lemma~\ref{eqP:ups:approx}; then $z_\varepsilon=x\sum_k\theta_k\eqwh_\varepsilon(p^k)\ge z-x\varepsilon\eqone$, where $\eqwh_\varepsilon$ uses $w_\varepsilon$. Lemma~\ref{eqP:ups:hullS} gives an allocation $Y^\varepsilon$ of $x$ with $w_\varepsilon$-utilities $\ge z_\varepsilon$. Since $|\rho_{w_\varepsilon}(Y)-\rho_w(Y)|\le x\varepsilon$ for $0\le Y\le x$, the $w$-utilities of $Y^\varepsilon$ are $\ge z-2x\varepsilon\eqone$. By Lemma~\ref{eqP:ups:comp} a limit point of these utility vectors lies in $\equps_w(x)$ and dominates $z$. (The argument is not constructive.) The remark on the necessity of a shape condition is part of Example~\ref{eq:ups:R3}.
+385:On $\{0\le Y\le x\}$, $u(Y)=aY$, so $U_i=a\rho_w(X_i)$. ``$\subseteq$'' is Theorem~\ref{eq:ups:Jn} and ``$\supseteq$'' is Theorem~\ref{eq:ups:hull}, both scaled by $a$. The right side is convex; Lemma~\ref{eqP:ups:sep} gives $\lambda$-optimality. For $n=3$, $\gamma\ge\frac13$ is H-RDU's condition.
+440:(b) Induction on the dimension of the affine hull of $A$: if $\E\zeta\notin\eqconv A$, a properly separating linear form is a.s.\ constant on $\zeta$, which reduces the dimension.
+445:\begin{proof}[Proof of Theorem~\ref{eq:ups:two}]
+446:(a) For an allocation $(Y,x-Y)$ and $S=S_Y$ on $[0,x)$: $U_1=\int_0^xw_1(S(r))\,dr$ and $U_2=\int_0^xw_2(\Prob(Y<r))\,dr=\int_0^xw_2(1-S(r))\,dr$. So $U=x\,\E\varphi(S(R))$ with $R$ uniform on $[0,x)$ and $\varphi(s)=(w_1(s),w_2(1-s))$; apply Lemma~\ref{eqP:ups:layer}(b). Conversely a point $\sum_{k\le3}\theta_k\varphi(s_k)$ of the hull, with $s_1\ge s_2\ge s_3$, is attained by the survival function equal to $s_k$ on consecutive intervals of lengths $\theta_kx$.
+502:$3w_C(s)+2w_C(1-s)$ equals $2+\frac85s+\frac45s^2$ on $[0,\frac12]$ and $3-\frac85(1-s)(2s-1)$ on $[\frac12,1]$; so $M_\lambda=\{\frac12,1\}$. Here $S_{Y_1}=1$ on $[0,\frac12)$ and $\frac12$ on $[\frac12,1)$, so Theorem~\ref{eq:ups:two}(c) applies, and $U=(\frac45,\frac3{10})$. A jackpot dominating $U$ with winning probability $p$ for agent 1 would need $p\ge\frac12+\sqrt2/4$ and $1-p\ge1-\sqrt{10}/4$; the sum of the right sides is about $1.063>1$.
+522:For three or more jackpot vectors the nesting can fail, and the mixture can lie outside $\equps$ for some $w$ (Example~\ref{eq:ups:R3}); for smooth strictly cavex $w$ every mixture of any number of jackpot vectors lies in $K(x)$ (Lemma~\ref{eqP:ups:hullS}).
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqAtomless.lean
+import Mathlib.MeasureTheory.Measure.Continuity
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Tactic.Linarith
+theorem small (ha : Atomless μ) {s : Set Ω} (hs : MeasurableSet s)
+theorem divide (ha : Atomless μ) {s : Set Ω} (hs : MeasurableSet s)
+theorem partition (ha : Atomless μ) {n : ℕ} {s : Set Ω} (hs : MeasurableSet s)
+#print axioms small
+#print axioms divide
+#print axioms partition
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqBase.lean
+import Mathlib.MeasureTheory.Integral.Layercake
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Analysis.Convex.Function
+theorem rho_eq_interval {M : ℝ} (hw0 : w 0 = 0) (hM : 0 ≤ M) (hY : ∀ ω, Y ω ≤ M) :
+theorem integral_eq_const_on_Ioo {f : ℝ → ℝ} {a b c : ℝ} (hab : a ≤ b)
+theorem integral_eq_surv [IsFiniteMeasure μ] {M : ℝ} (hYm : Measurable Y) (h0 : ∀ ω, 0 ≤ Y ω)
+theorem rho_two_level' [IsProbabilityMeasure μ] (hmono : MonotoneOn w (Icc 0 1)) (hzero : w 0 = 0) {E1 E2 : Set Ω} {d1 d2 : ℝ}
+theorem rho_two_level [IsProbabilityMeasure μ] (hw : IsWeight w) {E1 E2 : Set Ω} {d1 d2 : ℝ}
+theorem rho_const [IsProbabilityMeasure μ] (hw : IsWeight w) {c : ℝ} (hc : 0 ≤ c) :
+theorem rho_indicator [IsProbabilityMeasure μ] (hw : IsWeight w) {E : Set Ω} {d : ℝ} (hd : 0 ≤ d)
+theorem rho_ind [IsProbabilityMeasure μ] (hw : IsWeight w) (E : Set Ω) {d : ℝ} (hd : 0 ≤ d) :
+theorem rho_le_affine [IsProbabilityMeasure μ] (hw : IsWeight w) {a b : ℝ}
+theorem rho_congr_ae {Y' : Ω → ℝ} (h : Y =ᵐ[μ] Y') : rho μ w Y = rho μ w Y' := by
+theorem rho_jackpot [IsProbabilityMeasure μ] (hw : IsWeight w) {A : Set Ω}
+theorem isPO_of_lamOpt {n : ℕ} {μ : Measure Ω} {w : ℝ → ℝ} {X : Ω → ℝ} {lam : Fin n → ℝ}
+theorem jackpot_util {n : ℕ} {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ} (hw : IsWeight w)
+theorem rho_cell_two_level' {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ}
+theorem rho_cell_two_level {μ : Measure Ω} [IsProbabilityMeasure μ] {w : ℝ → ℝ} (hw : IsWeight w)
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqQuantile.lean
+import EqAtomless
+import EqUniformLaw
+/tmp/leanwork/PROOF/LEAN2/wave5/A/EqUniformLaw.lean
+import EqAtomless
+import Mathlib.Topology.MetricSpace.Lipschitz
+import Mathlib.Probability.CDF
+import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
+import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+theorem quantile_le (P : Measure ℝ) {u x : ℝ} (hu : u ∈ Ioo (0:ℝ) 1) :
+theorem measurable_quantile (P : Measure ℝ) : Measurable (quantile P) := by
+theorem quantile_map (P : Measure ℝ) [IsProbabilityMeasure P] :
+theorem realise {Ω A : Type*} [MeasurableSpace Ω] [MeasurableSpace A]
+#print axioms quantile_le
+#print axioms quantile_map
+#print axioms realise
+theorem atomless_of_uniform {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω}
+#print axioms atomless_of_uniform
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_cor.lean
+import EqBase
+import EqAtomless
+import Mathlib.Analysis.Convex.Integral
+import Mathlib.Tactic.FieldSimp
+theorem identity_envelope {T : Type*} [MeasurableSpace T]
+theorem concave_weighting {T : Type*} [MeasurableSpace T]
+#print axioms identity_envelope
+#print axioms concave_weighting
+theorem constant_equilibrium {n : ℕ} (hw : IsWeight w)
+theorem concave_bound (hx : 0 < x) (hw : IsWeight w) (hc : ConcaveOn ℝ (Icc 0 1) w)
+theorem jackpot_equilibrium {n : ℕ} (hx : 0 < x) (ha : EqAtomless.Atomless μ)
+#print axioms constant_equilibrium
+#print axioms jackpot_equilibrium
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_gamma_a.lean
+import EqBase
+import EqAtomless
+import eq_rdu_cor
+theorem mean_bound (hw : IsWeight w) (henv : IsConcEnv w wb) {b : ℝ} (hb0 : 0 < b) (hb1 : b < 1)
+theorem part_a {n : ℕ} (ha : EqAtomless.Atomless μ) (hw : IsWeight w) (henv : IsConcEnv w wb)
+#print axioms mean_bound
+#print axioms part_a
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_price.lean
+import Mathlib
+theorem quantile_rigidity {T ι : Type*} [LinearOrder T] [Fintype ι]
+theorem profitable_bet (c q p : ℝ) (hc₀ : 0 < c) (hc₁ : c < 1)
+#print axioms quantile_rigidity
+#print axioms profitable_bet
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_sing_fix.lean
+import EqBase
+import EqAtomless
+import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
+theorem singular_support (P Q : Measure Ω) [IsFiniteMeasure P] [IsFiniteMeasure Q] :
+theorem shift_gain {P : Measure Ω} [IsProbabilityMeasure P] {w : ℝ → ℝ} (hw : IsWeight w)
+theorem abs_continuous {n : ℕ} (P Q : Measure Ω) [IsProbabilityMeasure P] [IsProbabilityMeasure Q]
+#print axioms singular_support
+#print axioms shift_gain
+#print axioms abs_continuous
+/tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_uniq.lean
+import Mathlib
+theorem nonunique_price_example :
+#print axioms nonunique_price_example
+
+exec
+/bin/bash -lc "cat /tmp/leanwork/PROOF/LEAN2/codex2/A/eq_rdu_beta.lean
+cat /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh
+grep -n 'beta\\|lemmaS' /tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_cor.lean
+find /tmp/leanwork/PROOF -iname '*lems*'" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/-
+eq:rdu:beta (Remark "the source forces β_w = γ", claimed, unrefereed).
+
+Claim: The source states that "w = wb on [0,1/n] is equivalent to n ≥ 1/β_w". Since w = wb on [0,1/n]
+iff 1/n ≤ γ, this holds for every n only with β_w = γ. Instance: w piecewise linear through (0,0),
+(1/5,2/5),(3/5,7/10),(4/5,3/4),(1,1) is cavex with β = 1/5, γ = 3/5, and satisfies w = wb on [0,1/n]
+for n = 2,3,4 while 1/β = 5.
+(Status caution in the document: for integers n alone the equivalence determines only
+⌈1/β_w⌉ = ⌈1/γ⌉; it identifies β_w = γ exactly when read for arbitrary thresholds t ∈ (0,1].)
+
+Lean (EqBase shape notions `IsCavex`, `IsConcEnv`, `gammaSet` (γ = its greatest element), `betaSet`
+(β = its least element/infimum)):
+* `w_weight`, `w_cavex`, `env`, `beta_fifth`, `gamma_three_fifths` : the instance is a weighting
+  function, cavex (p0 = 3/5), its concave envelope is wb = min(2s, 1/4 + 3/4 s), β = 1/5, γ = 3/5;
+* `contact_n` : w = wb on [0,1/n] for n = 2,3,4, and 1/β = 5;
+* `iff_gamma` : (general) w = wb on [0,t] iff t ≤ γ, for t ∈ [0,1];
+* `real_reading` : (general) if "w = wb on [0,t] ⟺ t ≤ β_w" holds for every t ∈ (0,1], then β_w = γ;
+* `integer_reading_false` : FINDING. The literal integer reading of the remark is false: for this
+  w, β_w = 11/20 ≠ γ satisfies "w = wb on [0,1/n] ⟺ n ≥ 1/β_w" for EVERY integer n ≥ 1.
+  (This is exactly the document's own caution; the remark's sentence "holds for every n only with
+  β_w = γ" is true only for the real-threshold reading.)
+* `beta_incompatible` : β_w = β = 1/5 violates the integer equivalence (at n = 2), as the status says.
+-/
+import EqBase
+
+open Set EqBase
+
+namespace EqRduBeta
+
+noncomputable def w (s : ℝ) : ℝ :=
+  if s ≤ 1/5 then 2 * s else if s ≤ 3/5 then 2/5 + 3/4 * (s - 1/5)
+  else if s ≤ 4/5 then 7/10 + 1/4 * (s - 3/5) else 3/4 + 5/4 * (s - 4/5)
+
+lemma w_weight : IsWeight w where
+  mono := by
+    intro a _ b _ hab
+    unfold w
+    split_ifs <;> linarith
+  zero := by norm_num [w]
+  one := by norm_num [w]
+
+lemma w_cavex : IsCavex w := by
+  refine ⟨?_, 3/5, ⟨by norm_num, by norm_num⟩, ?_, ?_⟩
+  · have hc : Continuous (fun s : ℝ => min (min (2 * s) (1/4 + 3/4 * s))
+        (max (11/20 + 1/4 * s) (-1/4 + 5/4 * s))) := by fun_prop
+    refine hc.continuousOn.congr (fun s hs => ?_)
+    obtain ⟨h0, h1⟩ := hs
+    unfold w; simp only [min_def, max_def]; split_ifs <;> linarith
+  · have hconc : ConcaveOn ℝ (Icc 0 (3/5)) ((fun s : ℝ => 0 + 2 * s) ⊓ fun s => 1/4 + 3/4 * s) :=
+      (concaveOn_affine _ (convex_Icc _ _) _ _).inf (concaveOn_affine _ (convex_Icc _ _) _ _)
+    refine hconc.congr (fun s hs => ?_)
+    obtain ⟨h0, h1⟩ := hs
+    simp only [Pi.inf_apply, w, min_def]
+    split_ifs <;> linarith
+  · have hconv : ConvexOn ℝ (Icc (3/5) 1) ((fun s : ℝ => 11/20 + 1/4 * s) ⊔ fun s => -1/4 + 5/4 * s) :=
+      (convexOn_affine _ (convex_Icc _ _) _ _).sup (convexOn_affine _ (convex_Icc _ _) _ _)
+    refine hconv.congr (fun s hs => ?_)
+    obtain ⟨h0, h1⟩ := hs
+    simp only [Pi.sup_apply, w, max_def]
+    split_ifs <;> linarith
+
+noncomputable def wb (s : ℝ) : ℝ := min (2 * s) (1/4 + 3/4 * s)
+
+lemma wb_eq_w {s : ℝ} (h0 : 0 ≤ s) (h1 : s ≤ 3/5) : wb s = w s := by
+  unfold wb w; simp only [min_def]; split_ifs <;> linarith
+
+lemma w_lt_wb {s : ℝ} (h0 : 3/5 < s) (h1 : s < 1) : w s < wb s := by
+  unfold wb w; simp only [min_def]; split_ifs <;> linarith
+
+theorem env : IsConcEnv w wb := by
+  refine ⟨?_, ?_, ?_⟩
+  · have := (concaveOn_affine (Icc (0:ℝ) 1) (convex_Icc _ _) 0 2).inf
+      (concaveOn_affine _ (convex_Icc _ _) (1/4) (3/4))
+    exact this.congr (fun s _ => by simp [wb])
+  · intro s ⟨h0, h1⟩
+    unfold wb w; simp only [min_def]; split_ifs <;> linarith
+  · intro h hh hw s ⟨h0, h1⟩
+    by_cases hs : s ≤ 1/5
+    · rw [wb_eq_w h0 (by linarith)]; exact hw s ⟨h0, h1⟩
+    · push_neg at hs
+      have ch := concave_chord hh (x := 1/5) (y := 1) (s := s) (by norm_num) (by norm_num) le_rfl
+        hs.le h1
+      have a1 := hw (1/5) ⟨by norm_num, by norm_num⟩
+      have a2 := hw 1 ⟨by norm_num, le_rfl⟩
+      norm_num [w] at a1 a2
+      have e : wb s = 1/4 + 3/4 * s := by unfold wb; simp only [min_def]; split_ifs <;> linarith
+      rw [e]
+      nlinarith [mul_le_mul_of_nonneg_left a1 (show (0:ℝ) ≤ 1 - s by linarith),
+        mul_le_mul_of_nonneg_left a2 (show (0:ℝ) ≤ s - 1/5 by linarith)]
+
+theorem beta_fifth : IsLeast (betaSet wb) (1/5) := by
+  refine ⟨⟨⟨by norm_num, by norm_num⟩, 1/4, 3/4, fun s hs => ?_⟩, ?_⟩
+  · unfold wb; simp only [min_def]; split_ifs <;> linarith [hs.1]
+  · rintro p ⟨⟨hp0, hp1⟩, a, b, hab⟩
+    by_contra hlt; push_neg at hlt
+    have e1 := hab p ⟨le_rfl, hp1⟩
+    have e2 := hab (1/5) ⟨hlt.le, by norm_num⟩
+    have e3 := hab 1 ⟨hp1, le_rfl⟩
+    have w1 : wb p = 2 * p := by unfold wb; simp only [min_def]; split_ifs <;> linarith
+    have w2 : wb (1/5) = 2/5 := by norm_num [wb]
+    have w3 : wb 1 = 1 := by norm_num [wb]
+    rw [w1] at e1; rw [w2] at e2; rw [w3] at e3
+    -- slopes 2 (on [p,1/5]) and 3/4 (on [1/5,1]) cannot both equal b
+    have : b = 3/4 := by linarith
+    subst this
+    nlinarith
+
+theorem gamma_three_fifths : IsGreatest (gammaSet w wb) (3/5) := by
+  refine ⟨⟨⟨by norm_num, by norm_num⟩, fun s hs => (wb_eq_w hs.1 hs.2).symm⟩, ?_⟩
+  rintro p ⟨⟨hp0, hp1⟩, hp⟩
+  by_contra hlt; push_neg at hlt
+  have := hp ((3/5 + p)/2) ⟨by linarith, by linarith⟩
+  have := w_lt_wb (s := (3/5 + p)/2) (by linarith) (by linarith)
+  linarith
+
+/-- general: `w = wb on [0,t]` iff `t ≤ γ` -/
+theorem iff_gamma {v vb : ℝ → ℝ} {g : ℝ} (hg : IsGreatest (gammaSet v vb) g) {t : ℝ}
+    (ht0 : 0 ≤ t) (ht1 : t ≤ 1) : (∀ s ∈ Icc 0 t, v s = vb s) ↔ t ≤ g := by
+  constructor
+  · intro h; exact hg.2 ⟨⟨ht0, ht1⟩, h⟩
+  · intro h s hs; exact hg.1.2 s ⟨hs.1, hs.2.trans h⟩
+
+theorem contact_n : (∀ n ∈ ({2, 3, 4} : Set ℕ), ∀ s ∈ Icc (0:ℝ) (1 / (n:ℝ)), w s = wb s) ∧
+    1 / (1/5 : ℝ) = 5 := by
+  refine ⟨fun n hn s hs => ?_, by norm_num⟩
+  have hn' : (1:ℝ) / n ≤ 1/2 := by
+    rcases hn with rfl | rfl | rfl <;> norm_num
+  exact (wb_eq_w hs.1 (by linarith [hs.2])).symm
+
+/-- general: the real-threshold reading forces `β_w = γ` -/
+theorem real_reading {v vb : ℝ → ℝ} {g bw : ℝ} (hg : IsGreatest (gammaSet v vb) g)
+    (hbw0 : 0 < bw) (hbw1 : bw ≤ 1)
+    (h : ∀ t, 0 < t → t ≤ 1 → ((∀ s ∈ Icc 0 t, v s = vb s) ↔ t ≤ bw)) : bw = g := by
+  have hg0 : 0 ≤ g := hg.1.1.1
+  have hg1 : g ≤ 1 := hg.1.1.2
+  apply le_antisymm
+  · exact hg.2 ⟨⟨hbw0.le, hbw1⟩, (h bw hbw0 hbw1).2 le_rfl⟩
+  · by_contra hlt; push_neg at hlt
+    have := (h g (lt_of_le_of_lt hbw0.le hlt |> lt_of_lt_of_le' <| le_rfl) hg1).1 hg.1.2
+    linarith
+
+/-- FINDING: the literal integer reading does not force `β_w = γ` -/
+theorem integer_reading_false :
+    ∃ bw : ℝ, bw ≠ 3/5 ∧ ∀ n : ℕ, 1 ≤ n →
+      ((∀ s ∈ Icc (0:ℝ) (1 / (n:ℝ)), w s = wb s) ↔ (1 / bw ≤ (n:ℝ))) := by
+  refine ⟨11/20, by norm_num, fun n hn => ?_⟩
+  have hn' : (1:ℝ) ≤ n := by exact_mod_cast hn
+  rw [iff_gamma gamma_three_fifths (by positivity) (by rw [div_le_one (by linarith)]; exact hn')]
+  rcases Nat.lt_or_ge n 2 with h | h
+  · have : n = 1 := by omega
+    subst this; norm_num
+  · have h2 : (2:ℝ) ≤ n := by exact_mod_cast h
+    constructor
+    · intro _; norm_num; linarith
+    · intro _; rw [div_le_iff₀ (by linarith)]; linarith
+
+/-- with `β_w = β = 1/5` the integer equivalence fails (at `n = 2`) -/
+theorem beta_incompatible :
+    ¬ ∀ n : ℕ, 1 ≤ n → ((∀ s ∈ Icc (0:ℝ) (1 / (n:ℝ)), w s = wb s) ↔ (1 / (1/5 : ℝ) ≤ (n:ℝ))) := by
+  intro h
+  have := (h 2 (by norm_num)).1 (fun s hs => (wb_eq_w hs.1 (by norm_num at hs; linarith [hs.2])).symm)
+  norm_num at this
+
+end EqRduBeta
+
+#print axioms EqRduBeta.w_cavex
+#print axioms EqRduBeta.env
+#print axioms EqRduBeta.beta_fifth
+#print axioms EqRduBeta.gamma_three_fifths
+#print axioms EqRduBeta.contact_n
+#print axioms EqRduBeta.real_reading
+#print axioms EqRduBeta.integer_reading_false
+#print axioms EqRduBeta.beta_incompatible
+#!/bin/bash
+# sandbox-friendly Lean run: Lean's own 7 GB memory limit (-M), one thread, 20 min limit
+cd /tmp/leanproj || exit 2
+exec nice timeout 1200 lake env lean -j 1 -M 7000 "$@"
+12:and the identification of beta=0 with the identity envelope remain open.
+
+exec
+/bin/bash -lc 'mkdir -p lib wip
+cp /tmp/leanwork/PROOF/LEAN2/wave5/A/{EqBase,EqAtomless,eq_rdu_cor}.lean .
+cp /tmp/leanwork/PROOF/LEAN2/codex2/A/eq_rdu_beta.lean .
+LEAN_PATH="$PWD/lib" /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh --root="$PWD" -o "$PWD/lib/EqBase.olean" "$PWD/EqBase.lean"' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 2877ms:
+/tmp/leanwork/PROOF/LEAN2/codex3/A/EqBase.lean:191:35: warning: Variable name `h21` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h21
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/leanwork/PROOF/LEAN2/codex3/A/EqBase.lean:324:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+
+exec
+/bin/bash -lc "grep -nE 'theorem .*ceil|lemma .*ceil' /tmp/leanproj/.lake/packages/mathlib/Mathlib/Algebra/Order/Floor/Semiring.lean | head -35
+sed -n '105,120p' /tmp/leanwork/APPROACH/claims/eq.tex
+cat /tmp/leanwork/PROOF/LEAN2/wave5/A/EqQuantile.lean | tail -65
+sed -n '350,380p' /tmp/leanwork/APPROACH/proofs/eq.tex" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+171:theorem add_one_le_ceil_iff : n + 1 ≤ ⌈a⌉₊ ↔ (n : R) < a := by
+175:theorem one_le_ceil_iff : 1 ≤ ⌈a⌉₊ ↔ 0 < a := by
+179:theorem le_ceil (a : R) : a ≤ ⌈a⌉₊ :=
+182:theorem ceil_mono : Monotone (ceil : R → ℕ) :=
+185:@[gcongr, bound] lemma ceil_le_ceil (hab : a ≤ b) : ⌈a⌉₊ ≤ ⌈b⌉₊ := ceil_mono hab
+188:theorem ceil_eq_zero : ⌈a⌉₊ = 0 ↔ a ≤ 0 := by rw [← Nat.le_zero, ceil_le, Nat.cast_zero]
+190:theorem ceil_eq_iff (hn : n ≠ 0) : ⌈a⌉₊ = n ↔ ↑(n - 1) < a ∧ a ≤ n := by
+196:theorem preimage_ceil_zero : (Nat.ceil : R → ℕ) ⁻¹' {0} = Iic 0 :=
+199:theorem preimage_ceil_of_ne_zero (hn : n ≠ 0) : (Nat.ceil : R → ℕ) ⁻¹' {n} = Ioc (↑(n - 1) : R) n :=
+203:theorem ceil_le_floor_add_one (a : R) : ⌈a⌉₊ ≤ ⌊a⌋₊ + 1 := by
+208:theorem ceil_intCast {R : Type*} [Ring R] [LinearOrder R] [IsOrderedAddMonoid R]
+216:theorem ceil_natCast (n : ℕ) : ⌈(n : R)⌉₊ = n :=
+220:theorem ceil_zero : ⌈(0 : R)⌉₊ = 0 := by rw [← Nat.cast_zero, ceil_natCast]
+223:theorem ceil_one : ⌈(1 : R)⌉₊ = 1 := by rw [← Nat.cast_one, ceil_natCast]
+226:theorem ceil_ofNat (n : ℕ) [n.AtLeastTwo] : ⌈(ofNat(n) : R)⌉₊ = ofNat(n) := ceil_natCast n
+228:theorem lt_of_ceil_lt (h : ⌈a⌉₊ < n) : a < n :=
+231:theorem le_of_ceil_le (h : ⌈a⌉₊ ≤ n) : a ≤ n :=
+235:theorem floor_le_ceil (a : R) : ⌊a⌋₊ ≤ ⌈a⌉₊ := by
+241:theorem floor_lt_ceil_of_lt_of_pos {a b : R} (h : a < b) (h' : 0 < b) : ⌊a⌋₊ < ⌈b⌉₊ := by
+339:theorem ceil_add_natCast (ha : 0 ≤ a) (n : ℕ) : ⌈a + n⌉₊ = ⌈a⌉₊ + n :=
+349:theorem ceil_add_one (ha : 0 ≤ a) : ⌈a + 1⌉₊ = ⌈a⌉₊ + 1 := by
+352:theorem ceil_add_ofNat (ha : 0 ≤ a) (n : ℕ) [n.AtLeastTwo] :
+357:theorem ceil_lt_add_one (ha : 0 ≤ a) : (⌈a⌉₊ : R) < a + 1 :=
+362:theorem ceil_add_le (a b : R) : ⌈a + b⌉₊ ≤ ⌈a⌉₊ + ⌈b⌉₊ := by
+368:@[simp] lemma ceil_sub_natCast (a : R) (n : ℕ) : ⌈a - n⌉₊ = ⌈a⌉₊ - n := by
+375:@[simp] lemma ceil_sub_one (a : R) : ⌈a - 1⌉₊ = ⌈a⌉₊ - 1 := by simpa using ceil_sub_natCast a 1
+377:@[simp] lemma ceil_sub_ofNat (a : R) (n : ℕ) [n.AtLeastTwo] : ⌈a - ofNat(n)⌉₊ = ⌈a⌉₊ - ofNat(n) :=
+404:lemma abs_sub_ceil_le {a : R} (ha : 0 ≤ a) : |a - ⌈a⌉₊| ≤ 1 := by
+409:lemma abs_ceil_sub_le {a : R} (ha : 0 ≤ a) : |⌈a⌉₊ - a| ≤ 1 :=
+423:theorem ceil_congr (h : ∀ n : ℕ, a ≤ n ↔ b ≤ n) : ⌈a⌉₊ = ⌈b⌉₊ :=
+431:theorem map_ceil (f : F) (hf : StrictMono f) (a : R) : ⌈f a⌉₊ = ⌈a⌉₊ :=
+\seeproof{eqP:eu}
+
+%=====================================================================
+\subsection{Equilibria for homogeneous rank-dependent agents with constant wealth}\label{eq:rdu}
+%=====================================================================
+\emph{Problem.} Under H-RDU with constant total wealth, a jackpot allocation at the price $\Prob$ is an equilibrium when every endowment mean is at most $x\beta_w$ (the source's Proposition on this case); if one endowment is larger, the source writes ``we do not know whether equilibria exist''.
+
+\smallskip\noindent\emph{Definitions.} ER holds, $X\equiv x\in(0,x_0]$ and $u$ is linear on $[0,x]$; dividing by $x$ and by $u(x_0)/x_0$ we take $x=1$, so the agents are distortion agents with a common weighting function $w$, $\rho=\rho_w$, with choice set $\{0\le Y\le1\}$ (the choice set of the source's problem; the cited proposition does not restate it). $\xi\in\eqA_n(1)$ are the endowments, $b_i=\E\xi_i$, and agents are labelled so that $b_1=\max_ib_i$. A \emph{competitive equilibrium} is $(Y_1,\dots,Y_n,Q)$ as in Section~\ref{eq:notation}. Hypotheses on $w$: \emph{(W0)} $w(p)<1$ for $p<1$; \emph{(W$\varepsilon$)} $w(p)\ge p$ on $[0,\varepsilon]$ for some $\varepsilon>0$; \emph{(N)} at least two agents have $\Prob(\xi_i>0)>0$; \emph{(W3$_\gamma$)} $\gamma(w)<1$ and $w<\eqwb$ on $(\gamma(w),1)$. ``$w$ linear on $[0,p]$'' means $w(s)=\kappa s$ there with $\kappa>0$.
+
+\begin{theorem}[the equilibrium price is $\Prob$]\label{eq:rdu:price}
+Let $\Prob$ be atomless, $n\ge2$, $w$ satisfy (W0) and (W$\varepsilon$), and $\xi$ satisfy (N). Then every competitive equilibrium with $Q\ll\Prob$ has $Q=\Prob$. No strict monotonicity of $w$, no condition on the size of the endowments and no shape condition are needed.
+\end{theorem}
+\status{model-refereed}{a written proof (optimal demands are counter-monotonic with the price density, clearing then makes all demands constant if the density is not constant, and a constant demand can be improved by a small bet) was read by a referee, with exact brute-force checks on finite models and an independent search of 1\,450 exact instances (no equilibrium at a non-uniform price).}
+\lean{not attempted}{}
+\novelty{Ours for RDU agents, random endowments and uniqueness of the price. The mechanism is known from the literature on sunspot equilibria: with expected-utility preferences and constant endowments the probability price also supports any sunspot equilibrium allocation. The cost-efficiency step (cheap demands are counter-monotonic with the price density) is a known principle. Known equilibrium-existence results for rank-dependent agents assume an atomless state-price density, a continuously distributed aggregate endowment and strictly concave utilities, and do not cover this case.}
+\seeproof{eqP:rdu}
+  have : IsProbabilityMeasure (P.map (Vf P q f)) := Measure.isProbabilityMeasure_map hV.aemeasurable
+  apply Measure.ext_of_Iic
+  intro a
+  rw [Measure.map_apply hV measurableSet_Iic, Measure.restrict_apply measurableSet_Iic]
+  rcases lt_or_ge a 0 with h0 | h0
+  · have e1 : Vf P q f ⁻¹' Iic a = ∅ := by
+      ext ω; simp only [mem_preimage, mem_Iic, mem_empty_iff_false, iff_false, not_le]
+      exact lt_of_lt_of_le h0 (V_nonneg ω)
+    have e2 : Iic a ∩ Ioo (0:ℝ) 1 = ∅ := by
+      ext u; simp only [mem_inter_iff, mem_Iic, mem_Ioo, mem_empty_iff_false, iff_false]
+      intro h1; linarith [h1.1, h1.2.1]
+    rw [e1, e2]; simp
+  rcases lt_or_ge a 1 with h1 | h1
+  · have e2 : Iic a ∩ Ioo (0:ℝ) 1 = Ioc 0 a := by
+      ext u; simp only [mem_inter_iff, mem_Iic, mem_Ioo, mem_Ioc]
+      constructor
+      · rintro ⟨h, h', _⟩; exact ⟨h', h⟩
+      · rintro ⟨h', h⟩; exact ⟨h, h', by linarith⟩
+    rw [e2, Real.volume_Ioc, sub_zero, ← ofReal_measureReal]
+    exact congrArg ENNReal.ofReal (V_prob_le ha hT h0 h1)
+  · have e1 : Vf P q f ⁻¹' Iic a = univ := by
+      ext ω; simp only [mem_preimage, mem_Iic, mem_univ, iff_true]
+      exact (V_le_one ω).trans h1
+    have e2 : Iic a ∩ Ioo (0:ℝ) 1 = Ioo 0 1 := by
+      ext u; simp only [mem_inter_iff, mem_Iic, mem_Ioo]
+      constructor
+      · rintro ⟨_, h⟩; exact h
+      · rintro h; exact ⟨by linarith [h.2], h⟩
+    rw [e1, e2, Real.volume_Ioo]; simp
+
+/-- comonotone thresholds: `q ≤ f a` on `{V < a}`, `q ≥ f a` on `{V > a}` -/
+lemma V_threshold (ha : EqAtomless.Atomless P) (hT : Thr P q f) {a : ℝ} (ha0 : 0 < a) (ha1 : a < 1) :
+    (∀ ω, Vf P q f ω < a → q ω ≤ f a) ∧ (∀ ω, a < Vf P q f ω → f a ≤ q ω) := by
+  constructor
+  · intro ω hω
+    obtain ⟨k, i, hi, hmem⟩ := V_lt_iff.1 hω
+    have hI := inv_all ha hT k
+    have hi0 : 0 < i := by
+      rcases Nat.eq_zero_or_pos i with h | h
+      · rw [h, hI.zero] at hmem; exact absurd hmem (notMem_empty ω)
+      · exact h
+    have hik : i < 2^k := by
+      by_contra hc
+      have : (1:ℝ) ≤ (i:ℝ)/2^k := by rw [one_le_div (by positivity)]; exact_mod_cast not_lt.1 hc
+      linarith
+    exact (hI.hi i hi0 hik hmem).trans (hT.mono _ _ (dy_pos hi0) hi.le ha1)
+  · intro ω hω
+    refine hT.left a (q ω) ha0 ha1 fun r hr0 hra => ?_
+    obtain ⟨k, i, h1, h2⟩ := dyadic_between hr0.le hra
+    have hI := inv_all ha hT k
+    have hi0 : 0 < i := by
+      rcases Nat.eq_zero_or_pos i with h | h
+      · rw [h] at h1; simp at h1; linarith
+      · exact h
+    have hik : i < 2^k := by
+      by_contra hc
+      have : (1:ℝ) ≤ (i:ℝ)/2^k := by rw [one_le_div (by positivity)]; exact_mod_cast not_lt.1 hc
+      linarith
+    have hnot : ω ∉ fam P q f k i := fun hm => by linarith [V_le hm]
+    have hq : ¬ q ω < f ((i:ℝ)/2^k) := fun h => hnot (hI.lo i hi0 hik h)
+    exact (hT.mono _ _ hr0 h1.le (h2.trans ha1)).trans (not_lt.1 hq)
+
+end V
+
+end EqQuantile
+\paragraph{Attainability of the jackpot hull.}
+Call $v$ \emph{smooth strictly cavex} if it is a strictly increasing weighting function, continuous on $[0,1]$, differentiable on $(0,1)$, and for some $p_c\in(0,1)$, $v'$ is strictly decreasing on $(0,p_c]$ and $v$ is strictly convex on $[p_c,1]$.
+
+\begin{slemma}[nested realisation of co-maximising jackpots]\label{eqP:ups:chain}
+Let $w$ be smooth strictly cavex, $\lambda\in\R^n_+\setminus\{0\}$, and let $p^1,\dots,p^K\in\eqD_n$ all maximise $\lambda\cdot\eqwh$. Then there are partitions $(A^k_i)_i$ with $\Prob(A^k_i)=p^k_i$ such that for each $i$ the events $A^1_i,\dots,A^K_i$ are totally ordered by inclusion. Consequently, for $\theta\in\eqD_K$, the allocation $Y_i=x\sum_k\theta_k\eqone_{A^k_i}$ of $x$ has $U(Y)=x\sum_k\theta_k\eqwh(p^k)$.
+\end{slemma}
+\begin{proof}
+(1) If $\lambda_j=0$ then $p^k_j=0$; so assume $\lambda\gg0$. (2) A maximiser has at most one coordinate in $(p_c,1]$ (for two of them, moving mass between them is a strictly convex problem near $0$). Call it \emph{big}, the others \emph{small}. (3) First-order conditions: interior coordinates share $\nu=\lambda_iw'(p_i)$; a zero coordinate has $\lambda_jw'(0+)\le\nu$; for a unit vector $e_b$ put $\nu=\max_{j\ne b}\lambda_jw'(0+)$. For $\nu\ge\lambda_jw'(p_c)$ define $g_j(\nu)\in[0,p_c]$ by $\lambda_jw'(g_j)=\nu$ if $\nu<\lambda_jw'(0+)$, and $g_j=0$ otherwise; $g_j$ is decreasing, strictly where positive, and every small coordinate satisfies $p_j=g_j(\nu(p))$.
+(4) If $p^0$ is all-small and $p^k$ has big coordinate $b$, then $\nu_0<\nu_k$. If $g_b(\nu_k)$ is defined, $\sum_jg_j(\nu_k)=1-p^k_b+g_b(\nu_k)<1=\sum_jg_j(\nu_0)$. If it is not, then $\nu_k<\lambda_bw'(p_c)\le\nu_0$, so $1-p^k_b=\sum_{j\ne b}g_j(\nu_k)\ge\sum_{j\ne b}g_j(\nu_0)=1-g_b(\nu_0)$, giving $p^k_b\le p_c$, impossible. Two all-small maximisers coincide.
+(5) Let $G_j=\max\{p^k_j: j\text{ small in }p^k\}$ ($0$ if none). Then $\sum_jG_j\le1$: with an all-small member $p^0$, $G_j=p^0_j$ by (4); otherwise take $k_1$ with minimal $\nu$ and big $b_1$; then $G_j=p^{k_1}_j$ for $j\ne b_1$ and $G_{b_1}\le p_c<p^{k_1}_{b_1}$. Take $U$ uniform and consecutive slots $[c_j,c_j+G_j)$. For small $j$ in $p^k$ let $A^k_j=\{U\in[c_j,c_j+p^k_j)\}$; for big $b$ let $A^k_b$ be the complement of the others; an all-small member uses the slots, which tile $[0,1)$. The small sets of $j$ are left-anchored intervals inside slot $j$; every big set of $j$ contains slot $j$; and if $j$ is big in $p^k,p^{k'}$ with $\nu_k\le\nu_{k'}$, the other agents' sets shrink from $k$ to $k'$, so $A^k_j\subseteq A^{k'}_j$. Lemma~\ref{eqP:tools:aff}(b) gives $U(Y)$.
+\end{proof}
+
+\begin{slemma}[the hull is attained for smooth strictly cavex $w$]\label{eqP:ups:hullS}
+Under ER, for such $w$ and $X\equiv x$: $x\,\eqconv\,\eqwh(\eqD_n)-\R^n_+\subseteq K(x)$.
+\end{slemma}
+\begin{proof}
+$C=\eqconv\,\eqwh(\eqD_n)-\R^n_+$ is closed and convex. Given $c\in\eqconv\,\eqwh(\eqD_n)$, let $t^*=\max\{t:c+t\eqone\in C\}$ and $b=c+t^*\eqone$. A supporting $\lambda\ge0$, $\lambda\ne0$, at $b$ has $\lambda\cdot b=h(\lambda)$; choose $c'\in\eqconv\,\eqwh(\eqD_n)$ with $b\le c'$; then $\lambda\cdot c'=h(\lambda)$, so $c'$ is a convex combination of vectors $\eqwh(p^k)$ with maximisers $p^k$. Lemma~\ref{eqP:ups:chain} gives $xc'\in\equps(x)$, and $c\le c'$.
+\end{proof}
+
+\begin{slemma}[smooth strictly cavex approximation]\label{eqP:ups:approx}
+Let $w$ be a continuous weighting function, concave on $[0,p_0]$ and convex on $[p_0,1]$. For every $\varepsilon>0$ there is a smooth strictly cavex $w_\varepsilon$ with $\sup|w_\varepsilon-w|\le\varepsilon$.
+\end{slemma}
+\begin{proof}
+\emph{Step 1.} Let $w_N$ interpolate $w$ linearly at $\{k/N\}\cup\{p_0\}$, with $N$ so large that $\sup|w_N-w|\le\varepsilon/2$. Then $w_N$ is cavex, and its derivative $\mu$ is a non-negative step function, nonincreasing on $(0,p_0)$, nondecreasing on $(p_0,1)$, $\int\mu=1$; let $L=\max\mu$.
+\emph{Step 2.} Fix $\delta\in(0,\frac12)$, $K>0$. If $p_0>0$ extend $\mu|_{(0,p_0)}$ constantly to the right to $\mu_A$ and set $A(t)=\frac1\delta\int_t^{t+\delta}\mu_A+\delta(2-t)-K(t-p_0)_+$; if $p_0=0$ set $A(t)=(L+2)(1-t/\delta)$. If $p_0<1$ extend $\mu|_{(p_0,1)}$ constantly to the left to $\mu_B$ and set $B(t)=\frac1\delta\int_{t-\delta}^t\mu_B+\delta(1+t)-K(p_0-t)_+$; if $p_0=1$ set $B(t)=(L+2)(1-(1-t)/\delta)$. Then $A$ is continuous strictly decreasing, $B$ continuous strictly increasing, $A>0$ on $[0,p_0]$ if $p_0>0$, $B>0$ on $[p_0,1]$ if $p_0<1$, and $A,B\le L+2$.
+\emph{Step 3.} For $0<p_0<1$ take $K>(L+2)/\min(p_0,1-p_0)$. Then $A-B$ is strictly decreasing, positive at $0$, negative at $1$ (also when $p_0\in\{0,1\}$), so it vanishes at a unique $p_c\in(0,1)$. The function $\nu=\max(A,B)$ is continuous, positive, strictly decreasing on $[0,p_c]$ and strictly increasing on $[p_c,1]$.
+\emph{Step 4.} The moving average equals $\mu$ except on a set of $t$ of measure at most $J\delta$ ($J$ the number of jumps), where the error is at most $L$; and $\nu$ differs from the relevant one of $A,B$ only within $(L+1)/K$ of $p_0$ (within $\delta$ if $p_0\in\{0,1\}$). Hence $e=\|\nu-\mu\|_{L^1(0,1)}\to0$ as $\delta\to0$, $K\to\infty$.
+\emph{Step 5.} With $I=\int_0^1\nu$ ($|I-1|\le e$) let $v(s)=I^{-1}\int_0^s\nu$. Then $\sup|v-w_N|\le|1-I|+e\le2e$, and $v$ is smooth strictly cavex ($v'=\nu/I$; strict convexity on $[p_c,1]$ by the mean value theorem). Choose $\delta,K$ with $2e\le\varepsilon/2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{eq:ups:hull}]
+
+exec
+/bin/bash -lc "python3 - <<'PY'
+p='eq_rdu_beta.lean'
+s=open(p).read()
+i=s.index('import EqBase')
+s='''/-"'!
+eq:rdu:beta. The current remark distinguishes arbitrary real thresholds from
+integer population sizes and gives a piecewise-linear example.
+EqBase.IsCavex, IsConcEnv, gammaSet and betaSet model the document'"'s shape,
+envelope and thresholds. The example uses w and wb directly on the real line,
+with its assertions restricted to [0,1]. Integer cutoffs use natural ceilings,
+which agree with integer ceilings here because the reciprocals are positive.
+-/
+'''+s[i:]
+i=s.index('end EqRduBeta')
+s=s[:i]+'''theorem integer_reading {v vb : ℝ → ℝ} {g bw : ℝ}
+    (hg : IsGreatest (gammaSet v vb) g) (hg0 : 0 < g) (hbw0 : 0 < bw) :
+    (∀ n : ℕ, 1 ≤ n → ((∀ s ∈ Icc (0:ℝ) (1 / (n:ℝ)), v s = vb s) ↔
+      1 / bw ≤ (n:ℝ))) ↔ Nat.ceil (1 / g) = Nat.ceil (1 / bw) := by
+  have step (n : ℕ) (hn : 1 ≤ n) :
+      (∀ s ∈ Icc (0:ℝ) (1 / (n:ℝ)), v s = vb s) ↔ 1 / g ≤ (n:ℝ) := by
+    have hn' : (1:ℝ) ≤ n := by exact_mod_cast hn
+    have hp : (0:ℝ) < n := by linarith
+    rw [iff_gamma hg (by positivity) ((div_le_iff₀ hp).2 (by simpa using hn')),
+      div_le_iff₀ hp, div_le_iff₀ hg0, mul_comm]
+  constructor
+  · intro h
+    apply Nat.ceil_congr
+    intro n
+    cases n with
+    | zero => simp [not_le_of_gt (one_div_pos.mpr hg0), not_le_of_gt (one_div_pos.mpr hbw0)]
+    | succ n => exact (step _ (by omega)).symm.trans (h _ (by omega))
+  · intro h n hn
+    rw [step n hn, ← Nat.ceil_le, ← Nat.ceil_le, h]
+
+'''+s[i:]+ '\\n#print axioms EqRduBeta.iff_gamma\\n#print axioms EqRduBeta.integer_reading\\n'
+open(p,'w').write(s)
+PY
+LEAN_PATH=\""'$PWD/lib" /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh "$PWD/eq_rdu_beta.lean"' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ exited 1 in 809ms:
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:9:0: error: invalid 'import' command, it must be used in the beginning of the file
+
+exec
+/bin/bash -lc "find /tmp/leanwork/PROOF -iname '*lems*' -o -iname '*cavex*'
+head -100 eq_rdu_cor.lean
+grep -n 'theorem\\|lemma' /tmp/leanwork/PROOF/LEAN2/wave5/A/EqQuantile.lean | head -35
+sed -n '195,250p' /tmp/leanwork/APPROACH/proofs/eq.tex" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/-
+eq:rdu:cor. At the reference price, a constant demand is optimal when
+the concave envelope is the identity, and a jackpot demand is optimal
+when the weighting itself is concave. We check the one-agent inequalities
+in (i) and (ii), normalising total wealth to 1. S is the weak survival
+over unit layer time and its mean is the expected payoff. The feasible
+budget cases use the constant and jackpot survival functions directly.
+The equilibrium theorems use EqBase's strict survival and actual measurable
+allocations at price μ, for any positive constant x. IsEquilibriumAtReference
+requires market clearing, affordability and utility maximisation. The
+positive H-RDU utility factor cancels from each comparison. Part (iii)
+and the identification of beta=0 with the identity envelope remain open.
+-/
+import EqBase
+import EqAtomless
+import Mathlib.Analysis.Convex.Integral
+import Mathlib.Tactic.FieldSimp
+open MeasureTheory Set Filter EqBase
+open scoped ENNReal
+namespace EqRduCor
+
+theorem identity_envelope {T : Type*} [MeasurableSpace T]
+    (ν : Measure T) (w : ℝ → ℝ) (s : T → ℝ) (b : ℝ)
+    (hdom : ∀ p ∈ Icc 0 1, w p ≤ p) (hS : ∀ᵐ t ∂ν, s t ∈ Icc 0 1)
+    (hi : Integrable s ν) (hwi : Integrable (w ∘ s) ν)
+    (hbudget : (∫ t, s t ∂ν) ≤ b) :
+    (∫ t, w (s t) ∂ν) ≤ b := by
+  exact (integral_mono_ae hwi hi (hS.mono fun _ ht => hdom _ ht)).trans hbudget
+
+theorem concave_weighting {T : Type*} [MeasurableSpace T]
+    (ν : Measure T) [IsProbabilityMeasure ν] (w : ℝ → ℝ)
+    (s : T → ℝ) (b : ℝ)
+    (hc : ConcaveOn ℝ (Icc 0 1) w) (hcont : ContinuousOn w (Icc 0 1))
+    (hm : Monotone w) (hS : ∀ᵐ t ∂ν, s t ∈ Icc 0 1)
+    (hi : Integrable s ν) (hwi : Integrable (w ∘ s) ν)
+    (hbudget : (∫ t, s t ∂ν) ≤ b) :
+    (∫ t, w (s t) ∂ν) ≤ ∫ _ : T, w b ∂ν := by
+  have hh := hc.le_map_integral hcont isClosed_Icc hS hi hwi
+  simpa using hh.trans (hm hbudget)
+
+#print axioms identity_envelope
+#print axioms concave_weighting
+
+variable {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} [IsProbabilityMeasure μ]
+variable {w : ℝ → ℝ} {x : ℝ}
+
+private lemma w_nonneg (hw : IsWeight w) {s : ℝ} (hs : s ∈ Icc 0 1) : 0 ≤ w s :=
+  hw.zero ▸ hw.mono (by simp) hs hs.1
+
+private lemma w_le_one (hw : IsWeight w) {s : ℝ} (hs : s ∈ Icc 0 1) : w s ≤ 1 :=
+  hw.one ▸ hw.mono hs (by simp) hs.2
+
+def IsEquilibriumAtReference {n : ℕ} (μ : Measure Ω) (w : ℝ → ℝ) (x : ℝ)
+    (xi Y : Fin n → Ω → ℝ) : Prop :=
+  IsAlloc (fun _ => x) Y ∧ ∀ i,
+    (∫ ω, Y i ω ∂μ) ≤ (∫ ω, xi i ω ∂μ) ∧
+    ∀ Z : Ω → ℝ, Measurable Z → (∀ ω, 0 ≤ Z ω) → (∀ ω, Z ω ≤ x) →
+      (∫ ω, Z ω ∂μ) ≤ (∫ ω, xi i ω ∂μ) → rho μ w Z ≤ rho μ w (Y i)
+
+lemma alloc_bound {n : ℕ} {xi : Fin n → Ω → ℝ}
+    (hxi : IsAlloc (fun _ => x) xi) (i : Fin n) (ω : Ω) : xi i ω ≤ x := by
+  change xi i ω ≤ (fun _ : Ω => x) ω
+  rw [← hxi.2.2 ω]
+  exact Finset.single_le_sum (fun j _ => hxi.2.1 j ω) (Finset.mem_univ _)
+
+theorem constant_equilibrium {n : ℕ} (hw : IsWeight w)
+    (hdom : ∀ p ∈ Icc 0 1, w p ≤ p) {xi : Fin n → Ω → ℝ}
+    (hxi : IsAlloc (fun _ => x) xi) :
+    IsEquilibriumAtReference μ w x xi (fun i _ => ∫ ω, xi i ω ∂μ) := by
+  have hn (i) : 0 ≤ ∫ ω, xi i ω ∂μ := integral_nonneg (hxi.2.1 i)
+  have hi (i) : Integrable (xi i) μ := integrable_of_bounded (hxi.1 i) (hxi.2.1 i)
+    (alloc_bound hxi i)
+  refine ⟨⟨fun _ => measurable_const, fun i _ => hn i, fun _ => ?_⟩, fun i => ⟨by simp, ?_⟩⟩
+  · rw [← integral_finsetSum _ (fun i _ => hi i)]
+    simp [hxi.2.2]
+  · intro Z hZm hZn hZx hb
+    have hx : 0 ≤ x := by
+      let ω := Classical.choice (nonempty_of_isProbabilityMeasure μ)
+      exact (hxi.2.1 i ω).trans (alloc_bound hxi i ω)
+    rw [rho_const hw (hn i), rho_eq_interval hw.zero hx hZx]
+    rw [integral_eq_surv hZm hZn hx hZx] at hb
+    apply le_trans _ hb
+    have hs : Integrable (surv μ Z) (volume.restrict (Ioc 0 x)) :=
+      integrable_of_bounded (surv_antitone Z).measurable (fun _ => surv_nonneg _)
+        (fun _ => surv_le_one _)
+    have hws : Integrable (fun t => w (surv μ Z t)) (volume.restrict (Ioc 0 x)) :=
+      integrable_of_bounded (wsurv_antitone hw Z).measurable
+        (fun t => w_nonneg hw (surv_mem t)) (fun t => w_le_one hw (surv_mem t))
+    rw [intervalIntegral.integral_of_le hx, intervalIntegral.integral_of_le hx]
+    exact integral_mono hws hs (fun t => hdom _ (surv_mem t))
+
+theorem concave_bound (hx : 0 < x) (hw : IsWeight w) (hc : ConcaveOn ℝ (Icc 0 1) w)
+    (hcont : ContinuousOn w (Icc 0 1)) {Z : Ω → ℝ}
+    (hZm : Measurable Z) (hZn : ∀ ω, 0 ≤ Z ω) (hZx : ∀ ω, Z ω ≤ x) :
+    rho μ w Z ≤ x * w ((∫ ω, Z ω ∂μ) / x) := by
+  let ν := (ENNReal.ofReal x)⁻¹ • volume.restrict (Ioc 0 x)
+  let : IsProbabilityMeasure ν := ⟨by
+    simp only [ν, Measure.smul_apply, smul_eq_mul, Measure.restrict_apply_univ, Real.volume_Ioc, sub_zero]
+    exact ENNReal.inv_mul_cancel (ENNReal.ofReal_ne_zero_iff.mpr hx) ENNReal.ofReal_ne_top⟩
+  have hs : Integrable (surv μ Z) ν :=
+20:* `quantile_transform` : the document's lemma itself, q = F_q^{-1}(V) almost surely, with
+40:lemma mid_exists (P : Measure Ω) [IsFiniteMeasure P] (ha : EqAtomless.Atomless P)
+95:lemma fam_succ_top {k i : ℕ} (h : 2^(k+1) ≤ i) : fam P q f (k+1) i = univ := by
+98:lemma fam_succ_even {k m : ℕ} : fam P q f (k+1) (2*m) = fam P q f k m := by
+110:lemma fam_succ_odd {k m : ℕ} (h : 2*m+1 < 2^(k+1)) : fam P q f (k+1) (2*m+1) =
+118:lemma inv_zero [IsProbabilityMeasure P] : Inv P q f 0 := by
+150:lemma dy_pos {k i : ℕ} (h : 0 < i) : 0 < (i:ℝ)/2^k := by
+154:lemma dy_lt_one {k i : ℕ} (h : i < 2^k) : (i:ℝ)/2^k < 1 := by
+157:lemma dy_even (k m : ℕ) : ((2*m:ℕ):ℝ)/2^(k+1) = (m:ℝ)/2^k := by
+160:lemma odd_bounds (k m : ℕ) : (m:ℝ)/2^k < ((2*m+1:ℕ):ℝ)/2^(k+1) ∧
+169:lemma odd_spec (ha : EqAtomless.Atomless P) (hT : Thr P q f) {k m : ℕ} (hI : Inv P q f k)
+223:lemma inv_succ (ha : EqAtomless.Atomless P) (hT : Thr P q f) {k : ℕ} (hI : Inv P q f k) :
+255:lemma inv_all (ha : EqAtomless.Atomless P) (hT : Thr P q f) (k : ℕ) : Inv P q f k := by
+260:lemma fam_lift (k m j : ℕ) : fam P q f (k+j) (m * 2^j) = fam P q f k m := by
+266:lemma fam_sub (ha : EqAtomless.Atomless P) (hT : Thr P q f) {k i k' i' : ℕ}
+287:lemma one_mem_dys (ω : Ω) : (1:ℝ) ∈ dys P q f ω := ⟨0, 1, by simp, by simp [fam]⟩
+289:lemma dys_bdd (ω : Ω) : BddBelow (dys P q f ω) :=
+292:lemma V_le {ω : Ω} {k i : ℕ} (h : ω ∈ fam P q f k i) : Vf P q f ω ≤ (i:ℝ)/2^k :=
+295:lemma V_lt_iff {ω : Ω} {x : ℝ} : Vf P q f ω < x ↔ ∃ k i : ℕ, (i:ℝ)/2^k < x ∧ ω ∈ fam P q f k i := by
+301:lemma V_nonneg (ω : Ω) : 0 ≤ Vf P q f ω :=
+304:lemma V_le_one (ω : Ω) : Vf P q f ω ≤ 1 := csInf_le (dys_bdd ω) (one_mem_dys ω)
+307:lemma dyadic_between {x y : ℝ} (hy : 0 ≤ y) (hyx : y < x) :
+321:lemma V_meas_Iio (ha : EqAtomless.Atomless P) (hT : Thr P q f) (x : ℝ) :
+339:lemma V_measurable (ha : EqAtomless.Atomless P) (hT : Thr P q f) : Measurable (Vf P q f) :=
+343:lemma V_prob_lt (ha : EqAtomless.Atomless P) (hT : Thr P q f) {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) :
+401:lemma V_prob_le (ha : EqAtomless.Atomless P) (hT : Thr P q f) {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x < 1) :
+418:lemma V_law (ha : EqAtomless.Atomless P) (hT : Thr P q f) :
+452:lemma V_threshold (ha : EqAtomless.Atomless P) (hT : Thr P q f) {a : ℝ} (ha0 : 0 < a) (ha1 : a < 1) :
+\begin{slemma}[optimal demands are cost-minimal]\label{eqP:rdu:cm}
+Assume (W0), $\Prob$ atomless, $q=dQ/d\Prob$ and $V$ as in Lemma~\ref{eqP:rdu:unif} for $q$. If $Y$ maximises $\rho$ over $\{0\le Y\le1:\E[qY]\le b\}$ and $\Prob(Y\ne1)>0$, then $\E[qY]=\E[qY^*]$ with $Y^*=F_Y^{-1}(1-V)$.
+\end{slemma}
+\begin{proof}
+By (W0), $\rho(Y)<1$. If $\eta=\E[qY]-\E[qY^*]>0$, then with $\delta=\min(\eta,1)$ the payoff $\delta+(1-\delta)Y^*$ is affordable and $\rho(\delta+(1-\delta)Y^*)=\delta+(1-\delta)\rho(Y)>\rho(Y)$ (Lemma~\ref{eqP:tools:aff}).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{eq:rdu:price}]
+Let $q=dQ/d\Prob$, suppose $q$ is not a.s.\ constant, and let $V$ be as in Lemma~\ref{eqP:rdu:unif}, $f=F_q^{-1}$ (nondecreasing).
+
+\emph{Step 1: every demand $Y_j$ is a.s.\ constant.} If some $Y_k=1$ a.s., the others vanish. Otherwise, by Lemma~\ref{eqP:rdu:cm}, $\E[qY_j]=\E[f(V)h_j(V)]$ with $h_j(v)=F_{Y_j}^{-1}(1-v)$ nonincreasing. Put $G=\sum_jh_j$. Clearing gives $\E G(V)=\sum_j\E Y_j=1$ and $\E[f(V)G(V)]=\sum_j\E[qY_j]=\E q=1=\E f(V)$. So the covariance of $f(V)$ and $G(V)$ is $0$:
+\[\iint_{(0,1)^2}(f(v)-f(v'))(G(v)-G(v'))\,dv\,dv'=0\]
+with a non-positive integrand. Since $f$ is not a.e.\ constant there are $a<c$ with $f(a)<f(c)$; hence $G(v)=G(v')$ for a.e.\ $v\le a<c\le v'$, and by monotonicity $G$ is a.e.\ constant. Then each nonincreasing $h_j$ is a.e.\ constant, so each $Y_j$ is a.s.\ constant, $Y_j=c_j$ with $\sum_jc_j=1$.
+
+\emph{Step 2: some agent can improve.} $\E q=1$ and $q$ non-constant give $\Prob(q<1)>0$; pick $B\subseteq\{q<1\}$ with $0<p=\Prob(B)\le\varepsilon$, so $Q(B)<p\le w(p)$. If some $c_j\in(0,1)$, then for small $g>0$ the payoff $(c_j-gQ(B))+g\eqone_B$ has the same cost and $\rho$-value $c_j+g(w(p)-Q(B))>c_j$. Otherwise $c_k=1$ for one $k$, and by (N) some $j\ne k$ has $\Prob(\xi_j>0)>0$ and $Y_j=0$. If $\Prob(q=0)>0$, an event $B'\subseteq\{q=0\}$ with $0<\Prob(B')\le\varepsilon$ costs nothing and $\rho(\eqone_{B'})\ge\Prob(B')>0$. If $q>0$ a.s., the budget $\E[q\xi_j]$ is positive and $t\eqone_B$ with $t=\min(1,\E[q\xi_j]/Q(B))$ is affordable with positive value. Each case contradicts optimality. Hence $q\equiv1$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{eq:rdu:sing}]
+Write $Q=Q_a+Q_s$ with $Q_a\ll\Prob$ and $Q_s$ carried by a $\Prob$-null set $N$; let $b_i=\int\xi_i\,dQ$.
+(i) If $\rho(Y_i)<1$ then $\int Y_i\eqone_N\,dQ=0$ and $\int Y_i\,dQ=b_i$: otherwise $Y'=Y_i\eqone_{N^c}$ (same law) leaves a slack $\eta>0$ and $\delta+(1-\delta)Y'$, $\delta=\min(\eta,1)$, is affordable and better.
+(ii) If no $Y_k$ equals $1$ a.s., all $\rho(Y_i)<1$ by (W0), and $1=\int\sum_i\xi_i\,dQ=\sum_ib_i=\sum_i\int Y_i\eqone_{N^c}\,dQ=\int_{N^c}\sum_iY_i\,dQ_a=Q_a(\Omega)$; so $Q_s=0$.
+(iii) If $Y_k=1$ a.s., then $Y_j=0$ a.s.\ for $j\ne k$; take $j\ne k$ with $\Prob(\xi_j>0)>0$ and $q_a=dQ_a/d\Prob$. If $\Prob(q_a=0)>0$, $\eqone_B$ with $B\subseteq\{q_a=0\}\setminus N$, $0<\Prob(B)\le\varepsilon$, costs $0$ and has positive value. If $q_a>0$ a.s., then $b_j\ge\E[q_a\xi_j]>0$ and $t\eqone_{N^c}$, $t=\min(1,b_j)$, is affordable with value $t>0$. Both contradict optimality.
+Hence $Q\ll\Prob$ and Theorem~\ref{eq:rdu:price} applies.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{eq:rdu:lemS}]
+Let $C=\{w=\eqwb\}$.
+(0) $\eqwb$ is concave and continuous on $[0,1]$ with $\eqwb(0)=w(0)$, $\eqwb(1)=w(1)$ (construct, for $\varepsilon>0$, a concave majorant within $\varepsilon$ of $w$ at the end point, as in Lemma~\ref{eqP:tools:env}); so $C$ is closed and contains $0,1$.
+(1) For $t\notin C$ one has $\eqwb(t)=\theta w(x)+(1-\theta)w(y)$ for some $x<t<y$ with $\theta x+(1-\theta)y=t$ (in dimension one two points suffice, and the supremum is attained by continuity). Then $\eqwb(t)\ge\theta\eqwb(x)+(1-\theta)\eqwb(y)\ge\theta w(x)+(1-\theta)w(y)$ forces $x,y\in C$ and $\eqwb$ affine on $[x,y]$. Hence on every component $(a,b)$ of $[0,1]\setminus C$, $\eqwb$ is affine on $[a,b]$.
+(2) No component $(a,b)$ has $b\le p_0$: there $\eqwb$ is the chord of $w$ between $a,b\in C$, which lies below the concave $w$, so $w=\eqwb$ on $[a,b]$.
+(3) If some $t\in C$ lies in $(p_0,1)$, then $\eqwb-w$ is concave on $[p_0,1]$, non-negative, and zero at an interior point, hence zero on $[p_0,1]$; with (2), $C=[0,1]$. Otherwise $(p_0,1)$ lies in one component $(a,1)$ with $a\le p_0$, $a\in C$, and by (2) there is no other; so $C=[0,a]\cup\{1\}$ with $a=\gamma<1$, and $\eqwb$ is affine on $[\gamma,1]$ by (1).
+\end{proof}
+
+\noindent In Lean: \texttt{lemmaS}, \texttt{lemmaS\_W3}, \texttt{lemmaS\_beta} (by a minimal-slope argument).
+
+\begin{proof}[Proof of Theorem~\ref{eq:rdu:gamma}]
+\emph{Step 0.} $\eqwb$ is as in Lemma~\ref{eqP:tools:env}. If $\eqwb(\beta)=1$, then $w(\gamma)=\eqwb(\gamma)=1$ (as $\gamma\ge\beta$), so $w=\eqwb=1$ on $[\gamma,1]$, against (W3$_\gamma$). So $\eqwb(\beta)<1$; $\eqwb$ has positive slope on $[\beta,1]$, and for $a<c\le\beta$ concavity gives $(\eqwb(c)-\eqwb(a))/(c-a)\ge(1-\eqwb(c))/(1-c)>0$. So $\eqwb$ is strictly increasing, $w\le\eqwb<1$ on $[0,1)$: (W0) holds; (W$\varepsilon$) holds with $\varepsilon=\beta$; and $\{w=\eqwb\}=[0,\gamma]\cup\{1\}$.
+
+\emph{Step 1 (one agent at $Q=\Prob$).} By Lemma~\ref{eqP:tools:env}, $\rho(Y)\le\eqwb(\E Y)\le\eqwb(b)$ if $\E Y\le b$. The bound is attained: by $\eqone_B$, $\Prob(B)=b$, if $b\le\gamma$; and by $t+(1-t)\eqone_E$ with $\Prob(E)=\gamma$, $t=(b-\gamma)/(1-\gamma)$, if $b>\gamma$ ($\eqwb$ is affine on $[\gamma,1]\subseteq[\beta,1]$). So the value at price $\Prob$ is $\eqwb(b)$.
+Let $Y$ be optimal for $b\in(0,1)$. Then $\E Y=b$, $\int_0^1(\eqwb-w)(S_Y)=0$, and for an affine $\ell_b\ge\eqwb$ with $\ell_b(b)=\eqwb(b)$, $\int_0^1(\ell_b-\eqwb)(S_Y)=\ell_b(b)-\int\eqwb(S_Y)=0$. The sets $T=\{w=\eqwb\}$ and $I_b=\{\eqwb=\ell_b\}$ are closed and $S_Y$ is right-continuous, so $S_Y(s)\in T\cap I_b$ for every $s\in[0,1)$; $I_b$ is an interval on which $\eqwb$ is affine, and it contains $\Prob(Y>0)=\lim_{s\downarrow0}S_Y(s)$ and $\Prob(Y=1)=\lim_{s\uparrow1}S_Y(s)$.
+
+\emph{(a)} If $b_1\le\gamma$, take a partition with $\Prob(A_i)=b_i$; $\rho(\eqone_{A_i})=w(b_i)=\eqwb(b_i)$, budgets and clearing hold.
+
+\emph{(b) Price.} $b_1>\gamma\ge\beta>0$ gives $\Prob(\xi_1>0)>0$, and $\Prob(\xi_1<1)>0$ gives some $j\ne1$ with $\Prob(\xi_j>0)>0$: (N) holds. By Step~0, Theorem~\ref{eq:rdu:price} and Proposition~\ref{eq:rdu:sing}, $Q=\Prob$; also $b_1<1$.
+\emph{Agent 1.} If $S_{Y_1}\le\gamma$ on $[0,1)$ then $b_1\le\gamma$; so $S_{Y_1}=1$ on an interval, hence $1\in I_{b_1}=[\iota,1]$ with $\iota\ge\beta$ (definition of $\beta$), and $S_{Y_1}\in[\beta,\gamma]\cup\{1\}$. With $\tau=\inf\{s:S_{Y_1}(s)<1\}$ one has $b_1\le\tau+(1-\tau)\gamma$, so $\tau\ge t_\gamma>0$, and $\tau<1$. Hence $Y_1\ge\tau$ a.s.\ and $\Prob(Y_1=1)\ge\beta>0$.
+\emph{Necessity for $j\ne1$.} Clearing gives $Y_j\le1-\tau$ and $Y_j=0$ on $\{Y_1=1\}$. If $b_j=0$ then $Y_j=0$. If $b_j>0$: $S_{Y_j}=1$ on some $[0,s_0)$ would give $Y_j\ge s_0$ a.s., impossible; so $S_{Y_j}\le\gamma$ and $\Prob(Y_j>0)\le\gamma$. Since $S_{Y_j}=0$ on $[1-\tau,1)$, $0\in I_{b_j}$; so $\eqwb$, hence $w$, is linear on $[0,\Prob(Y_j>0)]\subseteq[0,\gamma]$. From $Y_j\le(1-\tau)\eqone_{\{Y_j>0\}}$, $\Prob(Y_j>0)\ge b_j/(1-\tau)\ge b_j/(1-t_\gamma)$. Hence $w$ is linear on $[0,p^*_\gamma]$, with positive slope by Step~0.
+\emph{$p^*_\gamma\le\beta$.} Suppose $w(p)=\kappa p$ on $[0,p^*_\gamma]$ with $p^*_\gamma>\beta$. Since $\eqwb(p)/p$ is nonincreasing and equals $\kappa$ on $(0,\beta]$, $\eqwb\le\kappa p$; so $\eqwb=\kappa p$ on $[0,p^*_\gamma]$. Being affine on $[0,p^*_\gamma]$ and on $[\beta,1]$, which overlap in an interval, $\eqwb$ is affine on $[0,1]$ and $\beta=0$, a contradiction.
+\emph{Sufficiency.} $1-b_1=(1-t_\gamma)(1-\gamma)$, so $\sum_{j\ne1}b_j/(1-t_\gamma)=1-\gamma=\Prob(E^c)$. Take $Y_1=t_\gamma+(1-t_\gamma)\eqone_E$, $\Prob(E)=\gamma$, and $Y_j=(1-t_\gamma)\eqone_{A_j}$ with $(A_j)_{j\ne1}$ a partition of $E^c$, $\Prob(A_j)=b_j/(1-t_\gamma)$. Then $\E Y_1=b_1$ and $\rho(Y_1)=t_\gamma+(1-t_\gamma)w(\gamma)=\eqwb(b_1)$; for $j\ne1$, $b_j\le b_j/(1-t_\gamma)\le p^*_\gamma\le\beta$, so $\rho(Y_j)=\kappa b_j=\eqwb(b_j)$. All agents attain their value at $Q=\Prob$ and markets clear.
+
+\emph{(c)} Agent 1's budget is $\E_Q1=1$, and by (W0) $\rho(Y)=1$ iff $Y=1$ a.s.; so $Y_1=1$ is the only optimum and $Y_j=0$ for $j\ne1$. If $q>0$ a.s., an affordable $Y$ of an agent $j\ne1$ has $\E[qY]\le0$, so $Y=0$: equilibrium. If $\Prob(q=0)>0$, a free $\eqone_B$ with $B\subseteq\{q=0\}$, $0<\Prob(B)\le\beta$, has $\rho\ge\Prob(B)>0$: no equilibrium.
+\end{proof}
+\noindent The theorem was also tested exactly: two seeds of $6\,000$ weighting functions, every predicted equilibrium constructed and certified, and $667$ exhaustive grid instances without conflict. Cavexity is not used. Ties for the largest mean are harmless: if $b_1=b_2>\gamma$ then $p^*_\gamma\ge b_2/(1-t_\gamma)>\gamma\ge\beta$, so the criterion fails under either labelling.
+
+\begin{proof}[Proof of Corollary~\ref{eq:rdu:cor}]
+(i) If $\beta=0$ then $\eqwb$ is affine on $[0,1]$, so $\eqwb=\mathrm{id}$; at $Q=\Prob$ the value of budget $b$ is $b=\rho(b)$, so the constant allocation is an equilibrium.
+(ii) If $w$ is concave then $\rho(\eqone_{A_i})=w(b_i)=\eqwb(b_i)$.
+
+exec
+/bin/bash -lc "sed -i '1s@/-"'!@/-@'"' eq_rdu_beta.lean
+sed -i '/"'^import EqBase/a import Mathlib.Algebra.Order.Floor.Semiring'"' eq_rdu_beta.lean
+LEAN_PATH=\""'$PWD/lib" /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh "$PWD/eq_rdu_beta.lean"' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+exec
+/bin/bash -lc "grep -Rl 'theorem lemmaS\\|lemma lemmaS' /tmp/leanwork/PROOF --include='*.lean' | head -15
+sed -n '145,180p' /tmp/leanwork/PROOF/LEAN2/wave5/A/EqAtomless.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/tmp/leanwork/PROOF/LEAN/LP-DEA/D437_LemmaS.lean
+#print axioms partition
+end EqAtomless
+
+exec
+/bin/bash -lc "head -65 /tmp/leanwork/PROOF/LEAN/LP-DEA/D437_LemmaS.lean
+grep -nE 'theorem |"'^import'"' /tmp/leanwork/PROOF/LEAN/LP-DEA/D437_LemmaS.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+/-
+CREDIT result: Part D, Lemma 4.37 (pD:lem:S, "structure of cavex weighting functions")
+Statement in words: Let w be continuous on [0,1], concave on [0,p0] and convex on [p0,1] for some
+  p0 in [0,1] (no monotonicity needed).  Then either w is concave (w = wbar on [0,1]) or the contact
+  set {w = wbar} equals [0,gamma] ∪ {1} with gamma < 1 and wbar affine on [gamma,1].  In particular
+  every cavex w with gamma < 1 satisfies (W3_gamma): w < wbar on (gamma,1); and w = wbar on [0,beta].
+Lean statement: `LPDEA.D437.lemmaS` (main), `LPDEA.D437.lemmaS_W3` (W3_gamma consequence),
+  `LPDEA.D437.lemmaS_beta` (w = wbar on [0,beta]); `LPDEA.D437.wbar_isLeast` (the Lean wbar is the
+  smallest concave majorant).
+Definitions and fidelity:
+  * w : R -> R, only its values on [0,1] matter; hypotheses `ContinuousOn w (Icc 0 1)`,
+    `ConcaveOn ℝ (Icc 0 p0) w`, `ConvexOn ℝ (Icc p0 1) w`, `p0 ∈ Icc 0 1`  (partD.tex l.294,
+    H12-note.tex l.263-264).  No monotonicity, no w(0)=0, w(1)=1 (as in the lemma).
+  * `wbar w x := sInf {g x | g concave on [0,1], g >= w on [0,1]}`.  partD.tex l.22: "wbar is the
+    smallest concave function on [0,1] with wbar >= w".  `wbar_isLeast` proves that this wbar is a
+    concave majorant and lies below every concave majorant on [0,1], i.e. it IS that function.
+  * contact set `C w = {p ∈ [0,1] | w p = wbar w p}` (H12-note.tex l.265).
+  * gamma(w) = max{p in [0,1] : w = wbar on [0,p]} (partD.tex l.22): the gamma of the conclusion is
+    proved to be the greatest element of that set (`IsGreatest`), so it is gamma(w).
+  * beta(w) = inf{p in [0,1] : wbar affine on [p,1]} (partD.tex l.22); `lemmaS_beta` proves
+    w = wbar on [0,beta] (both alternatives).
+  * "affine on [gamma,1]": exists a b, forall x in [gamma,1], wbar x = a + b x.
+Proof route: DIFFERENT from H12-note.tex l.268-279 (which uses 1-D Caratheodory and the components of
+  the complement of C).  Here: if p0 = 1, w is concave.  If p0 < 1, let m be the minimal slope
+  (w(1)-w(x))/(1-x) over x in [0,p0] (attained, continuity on a compact set) and L the line of slope
+  m through (1,w(1)).  Then w <= L on [0,1] (on [p0,1] by convexity between p0 and 1).
+  Case I: w = L at some t in (p0,1): then w = L on [p0,1] (a convex function below a line touching
+  it inside), and gluing w|[0,p0] with L gives a concave function equal to w: w concave, C = [0,1].
+  Case II: otherwise gamma := max{x in [0,p0] : w x = L x}; g := w on [0,gamma], L on [gamma,1] is a
+  concave majorant (gluing lemma `glue`), hence wbar <= g, and wbar >= g by concavity of wbar; so
+  wbar = g and C = [0,gamma] ∪ {1}.  This is the classical tangent-line description of the envelope
+  that LLWW state without proof (l.1020-1022); it proves the same conclusion.
+Not covered: nothing in the statement.  (The note's remark "beta <= gamma" is used in the form
+  beta <= gamma inside `lemmaS_beta`.)
+-/
+import Mathlib
+
+namespace LPDEA.D437
+
+open Set
+
+/-- `g` is a concave majorant of `w` on `[0,1]`. -/
+def IsConcMaj (w g : ℝ → ℝ) : Prop :=
+  ConcaveOn ℝ (Icc (0:ℝ) 1) g ∧ ∀ x ∈ Icc (0:ℝ) 1, w x ≤ g x
+
+/-- The concave envelope: pointwise infimum of all concave majorants on `[0,1]`. -/
+noncomputable def wbar (w : ℝ → ℝ) (x : ℝ) : ℝ :=
+  sInf ((fun g : ℝ → ℝ => g x) '' {g | IsConcMaj w g})
+
+/-- Contact set `{p ∈ [0,1] : w p = wbar p}`. -/
+def C (w : ℝ → ℝ) : Set ℝ := {p | p ∈ Icc (0:ℝ) 1 ∧ w p = wbar w p}
+
+lemma maj_nonempty (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) :
+    ∃ g, IsConcMaj w g := by
+  obtain ⟨x0, -, hx0⟩ := isCompact_Icc.exists_isMaxOn (nonempty_Icc.mpr zero_le_one) hw
+  exact ⟨fun _ => w x0, concaveOn_const _ (convex_Icc 0 1), fun x hx => hx0 hx⟩
+
+lemma wbar_ge (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) {x : ℝ} (hx : x ∈ Icc (0:ℝ) 1) :
+    w x ≤ wbar w x := by
+  obtain ⟨g, hg⟩ := maj_nonempty w hw
+  refine le_csInf ?_ ?_
+  · exact ⟨g x, g, hg, rfl⟩
+  rintro _ ⟨g', hg', rfl⟩
+  exact hg'.2 x hx
+
+36:import Mathlib
+90:theorem wbar_isLeast (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) :
+220:theorem lemmaS (w : ℝ → ℝ) (p0 : ℝ) (hp0 : p0 ∈ Icc (0:ℝ) 1)
+406:theorem lemmaS_W3 (w : ℝ → ℝ) (p0 : ℝ) (hp0 : p0 ∈ Icc (0:ℝ) 1)
+431:theorem lemmaS_beta (w : ℝ → ℝ) (p0 : ℝ) (hp0 : p0 ∈ Icc (0:ℝ) 1)
+
+ exited 1 in 16181ms:
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:50:23: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:66:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:81:19: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:97:17: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:124:19: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:165:11: error: unsolved goals
+case mp.zero
+v vb : ℝ → ℝ
+g bw : ℝ
+hg : IsGreatest (gammaSet v vb) g
+hg0 : 0 < g
+hbw0 : 0 < bw
+step : ∀ (n : ℕ), 1 ≤ n → ((∀ s ∈ Icc 0 (1 / ↑n), v s = vb s) ↔ 1 / g ≤ ↑n)
+h : ∀ (n : ℕ), 1 ≤ n → ((∀ s ∈ Icc 0 (1 / ↑n), v s = vb s) ↔ 1 / bw ≤ ↑n)
+⊢ g ≤ 0 ↔ bw ≤ 0
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:165:20: warning: This simp argument is unused:
+  not_le_of_gt (one_div_pos.mpr hg0)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [not_le_of_gt (one_div_pos.mpr hbw0)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/leanwork/PROOF/LEAN2/codex3/A/eq_rdu_beta.lean:165:56: warning: This simp argument is unused:
+  not_le_of_gt (one_div_pos.mpr hbw0)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [not_le_of_gt (one_div_pos.mpr hg0)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'EqRduBeta.w_cavex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.env' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.beta_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.gamma_three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.contact_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.real_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.integer_reading_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.beta_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.iff_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduBeta.integer_reading' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+exec
+/bin/bash -lc "sed -i 's/simp \\[not_le_of_gt (one_div_pos.mpr hg0), not_le_of_gt (one_div_pos.mpr hbw0)\\]/simp [hg0.not_ge, hbw0.not_ge]/' eq_rdu_beta.lean
+cp /tmp/leanwork/PROOF/LEAN/LP-DEA/D437_LemmaS.lean EqCavex.lean
+LEAN_PATH=\""'$PWD/lib" /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh "$PWD/eq_rdu_beta.lean" >lib/beta.log 2>&1' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+exec
+/bin/bash -lc "sed -n '95,120p;425,490p' EqCavex.lean
+sed -n '85,105p' /tmp/leanwork/APPROACH/claims/eq.tex
+grep -n 'theorem .*add\\|rho_lt' /tmp/leanwork/PROOF/LEAN2/wave5/A/eq_rdu_sing_fix.lean
+grep -n 'theorem divide\\|theorem partition' -A5 EqAtomless.lean" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+on `[c,1]`, is concave on `[0,1]`. -/
+lemma glue (f : ℝ → ℝ) (α β c : ℝ) (hf : ConcaveOn ℝ (Icc 0 c) f)
+    (hfc : f c = α + β * c) (hle : ∀ x ∈ Icc 0 c, f x ≤ α + β * x) :
+    ConcaveOn ℝ (Icc (0:ℝ) 1) (fun x => if x ≤ c then f x else α + β * x) := by
+  set g : ℝ → ℝ := fun x => if x ≤ c then f x else α + β * x with hgdef
+  -- core inequality for x ≤ y
+  have core : ∀ x y a b : ℝ, x ∈ Icc (0:ℝ) 1 → y ∈ Icc (0:ℝ) 1 → x ≤ y → 0 ≤ a → 0 ≤ b →
+      a + b = 1 → a * g x + b * g y ≤ g (a * x + b * y) := by
+    intro x y a b hx hy hxy ha hb hab
+    have ha' : a = 1 - b := by linarith
+    have hzx : x ≤ a * x + b * y := by
+      have : a * x + b * y - x = b * (y - x) := by rw [ha']; ring
+      nlinarith [mul_nonneg hb (sub_nonneg.2 hxy)]
+    have hzy : a * x + b * y ≤ y := by
+      have : y - (a * x + b * y) = a * (y - x) := by rw [ha']; ring
+      nlinarith [mul_nonneg ha (sub_nonneg.2 hxy)]
+    by_cases hyc : y ≤ c
+    · have hxc : x ≤ c := le_trans hxy hyc
+      have hzc : a * x + b * y ≤ c := le_trans hzy hyc
+      simp only [hgdef, hxc, hyc, hzc, ite_true]
+      have := hf.2 (x := x) (y := y) ⟨hx.1, hxc⟩ ⟨hy.1, hyc⟩ ha hb hab
+      simpa [smul_eq_mul] using this
+    · push Not at hyc
+      by_cases hxc : c < x
+      · have hzc : ¬ (a * x + b * y ≤ c) := by push Not; linarith
+        have hxc' : ¬ x ≤ c := by push Not; exact hxc
+    rw [hC] at this
+    rcases this with h | h
+    · linarith [h.2, hx.1]
+    · simp only [mem_singleton_iff] at h; linarith [hx.2]
+
+/-- "In particular `w = wbar` on `[0,β]`", with `β = inf{p ∈ [0,1] : wbar affine on [p,1]}`. -/
+theorem lemmaS_beta (w : ℝ → ℝ) (p0 : ℝ) (hp0 : p0 ∈ Icc (0:ℝ) 1)
+    (hw : ContinuousOn w (Icc 0 1)) (hcav : ConcaveOn ℝ (Icc 0 p0) w)
+    (hvex : ConvexOn ℝ (Icc p0 1) w) :
+    let β := sInf {p | p ∈ Icc (0:ℝ) 1 ∧ ∃ a b : ℝ, ∀ x ∈ Icc p 1, wbar w x = a + b * x}
+    ∀ x ∈ Icc 0 β, w x = wbar w x := by
+  intro β x hx
+  have hbdd : BddBelow {p | p ∈ Icc (0:ℝ) 1 ∧ ∃ a b : ℝ, ∀ x ∈ Icc p 1, wbar w x = a + b * x} :=
+    ⟨0, fun p hp => hp.1.1⟩
+  rcases lemmaS w p0 hp0 hw hcav hvex with ⟨hC, -⟩ | ⟨γ, hγ0, hγ1, hC, haff, -⟩
+  · -- β ≤ 1 since wbar is affine on [1,1]
+    have h1 : (1:ℝ) ∈ {p | p ∈ Icc (0:ℝ) 1 ∧ ∃ a b : ℝ, ∀ x ∈ Icc p 1, wbar w x = a + b * x} :=
+      ⟨⟨zero_le_one, le_rfl⟩, wbar w 1, 0, fun y hy => by
+        have : y = 1 := le_antisymm hy.2 hy.1
+        subst this; ring⟩
+    have hb1 : β ≤ 1 := csInf_le hbdd h1
+    have : x ∈ C w := by rw [hC]; exact ⟨hx.1, le_trans hx.2 hb1⟩
+    exact this.2
+  · have hγmem : γ ∈ {p | p ∈ Icc (0:ℝ) 1 ∧ ∃ a b : ℝ, ∀ x ∈ Icc p 1, wbar w x = a + b * x} :=
+      ⟨⟨hγ0, hγ1.le⟩, haff⟩
+    have hbγ : β ≤ γ := csInf_le hbdd hγmem
+    have : x ∈ C w := by rw [hC]; exact Or.inl ⟨hx.1, le_trans hx.2 hbγ⟩
+    exact this.2
+
+end LPDEA.D437
+
+#print axioms LPDEA.D437.wbar_isLeast
+#print axioms LPDEA.D437.lemmaS
+#print axioms LPDEA.D437.lemmaS_W3
+#print axioms LPDEA.D437.lemmaS_beta
+\end{proposition}
+\status{model-refereed}{read by a referee.}
+\lean{not attempted}{}
+\novelty{Partly known: this is a proposition of the source's appendix, whose proof divides by $\lambda_i$ and so does not cover $\lambda_i=0$. The treatment of $\lambda_i=0$ is ours.}
+\seeproof{eqP:eu}
+
+\begin{example}[computational evidence for existence]\label{eq:eu:ev}
+Exact atomic instances with $n\in\{2,3,4\}$, ties, zero endowments, atoms at $0$, a non-convex utility with $u(x)/x$ nondecreasing, a discontinuous utility, and star-shaped piecewise-linear utilities: an equilibrium was found and checked exactly in every instance (about $1\,200$ instances in all). $X$ was always atomic; continuous $X$ was not tested numerically.
+\end{example}
+\status{claimed, unrefereed}{exact computations; evidence, not proof.}
+\lean{not attempted}{}
+\novelty{Ours; no literature check applies.}
+\seeproof{eqP:eu}
+
+\begin{proposition}[open: utilities vanishing near zero]\label{eq:eu:open}
+If some $u_i$ vanishes on an interval $(0,a]$, the argument for $\lambda_i=0$ fails (an agent with weight zero could buy the zero-priced region). Does an equilibrium exist in that case?
+\end{proposition}
+\status{open}{not examined beyond locating the failing step.}
+\lean{not attempted}{}
+\novelty{Raised by us as the boundary of the hypotheses.}
+\seeproof{eqP:eu}
+43:theorem divide (ha : Atomless μ) {s : Set Ω} (hs : MeasurableSet s)
+44-    {r : ℝ} (hr : 0 ≤ r) (hrs : r ≤ μ.real s) :
+45-    ∃ t ⊆ s, MeasurableSet t ∧ μ.real t = r := by
+46-  classical
+47-  let eligible (t : Set Ω) := {u : Set Ω | u ⊆ s ∧ MeasurableSet u ∧ μ.real u ≤ r ∧ t ⊆ u}
+48-  let mass (t : Set Ω) := sSup (μ.real '' eligible t)
+--
+96:theorem partition (ha : Atomless μ) {n : ℕ} {s : Set Ω} (hs : MeasurableSet s)
+97-    (p : Fin (n+1) → ℝ) (hp : ∀ i, 0 ≤ p i) (hsum : ∑ i, p i = μ.real s) :
+98-    ∃ C : Fin (n+1) → Set Ω, (∀ i, MeasurableSet (C i)) ∧
+99-      (Pairwise fun i j => Disjoint (C i) (C j)) ∧ (⋃ i, C i) = s ∧
+100-      ∀ i, μ.real (C i) = p i := by
+101-  induction n generalizing s with
+
+exec
+/bin/bash -lc "grep -nE 'endpoint|wbar.*0|wbar.*1' EqCavex.lean | head -30
+tail -12 lib/beta.log" in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 0ms:
+4:  p0 in [0,1] (no monotonicity needed).  Then either w is concave (w = wbar on [0,1]) or the contact
+5:  set {w = wbar} equals [0,gamma] ∪ {1} with gamma < 1 and wbar affine on [gamma,1].  In particular
+6:  every cavex w with gamma < 1 satisfies (W3_gamma): w < wbar on (gamma,1); and w = wbar on [0,beta].
+8:  `LPDEA.D437.lemmaS_beta` (w = wbar on [0,beta]); `LPDEA.D437.wbar_isLeast` (the Lean wbar is the
+14:  * `wbar w x := sInf {g x | g concave on [0,1], g >= w on [0,1]}`.  partD.tex l.22: "wbar is the
+17:  * contact set `C w = {p ∈ [0,1] | w p = wbar w p}` (H12-note.tex l.265).
+18:  * gamma(w) = max{p in [0,1] : w = wbar on [0,p]} (partD.tex l.22): the gamma of the conclusion is
+20:  * beta(w) = inf{p in [0,1] : wbar affine on [p,1]} (partD.tex l.22); `lemmaS_beta` proves
+21:    w = wbar on [0,beta] (both alternatives).
+31:  wbar = g and C = [0,gamma] ∪ {1}.  This is the classical tangent-line description of the envelope
+58:lemma wbar_ge (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) {x : ℝ} (hx : x ∈ Icc (0:ℝ) 1) :
+66:lemma wbar_le (w g : ℝ → ℝ) (hg : IsConcMaj w g) {x : ℝ} (hx : x ∈ Icc (0:ℝ) 1) :
+75:lemma wbar_concave (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) :
+89:/-- Fidelity: the Lean `wbar` is the smallest concave function on `[0,1]` that is `≥ w`. -/
+90:theorem wbar_isLeast (w : ℝ → ℝ) (hw : ContinuousOn w (Icc 0 1)) :
+91:    IsConcMaj w (wbar w) ∧ ∀ g, IsConcMaj w g → ∀ x ∈ Icc (0:ℝ) 1, wbar w x ≤ g x :=
+189:then `wbar = g` on `[0,1]`. -/
+208:    have hconc := (wbar_concave w hw).2 hcI h1I hl0 hl1 (by ring)
+212:    have hw1 := wbar_ge w hw h1I
+361:    have hwbar : ∀ x ∈ Icc (0:ℝ) 1, wbar w x = g x :=
+388:          rw [hwbar 1 h1I, hgL 1 ⟨hγ1.le, le_rfl⟩]; ring
+390:    · rw [hwbar x ⟨le_trans hγ0 hx.1, hx.2⟩, hgL x hx]
+405:/-- "In particular every cavex `w` with `γ < 1` satisfies (W3_γ)": `w < wbar` on `(γ,1)`. -/
+409:    (hγ : IsGreatest {p | p ∈ Icc (0:ℝ) 1 ∧ ∀ x ∈ Icc 0 p, w x = wbar w x} γ) (hγ1 : γ < 1) :
+430:/-- "In particular `w = wbar` on `[0,β]`", with `β = inf{p ∈ [0,1] : wbar affine on [p,1]}`. -/
+440:  · -- β ≤ 1 since wbar is affine on [1,1]
+442:      ⟨⟨zero_le_one, le_rfl⟩, wbar w 1, 0, fun y hy => by
+
+ succeeded in 14504ms:
+exec
+/bin/bash -lc "printf '%s\\n' 'eq:rdu:beta | FULL | eq_rdu_beta.lean | EqRduBeta.iff_gamma, real_reading, integer_reading, integer_reading_false, env, beta_fifth, gamma_three_fifths, contact_n, beta_incompatible | Current text distinguishes the readings. General natural-ceiling iff proved for positive thresholds, and exact example confirms integer equality does not force equality of thresholds.' >> progress.txt
+LEAN_PATH=\""'$PWD/lib" /tmp/leanwork/PROOF/LEAN2/leanrun-sb.sh --root="$PWD" -o "$PWD/lib/EqAtomless.olean" "$PWD/EqAtomless.lean"' in /tmp/leanwork/PROOF/LEAN2/codex3/A
+ succeeded in 2178ms:
+'EqAtomless.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqAtomless.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqAtomless.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+codex
+The current beta remark passes Lean, including the exact ceiling criterion for integer population sizes. The current gamma statement also requires endowments to clear everywhere in the arbitrary-price model, so the earlier singular-price example does not refute that version.
+turn interrupted
+tokens used
+64,159

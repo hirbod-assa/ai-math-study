@@ -1,0 +1,22 @@
+{
+ "title": "Industrialising mathematical research with AI agents: a case study in mathematical decision theory (paper, supplements and Lean 4 record)",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "creators": [
+  {
+   "name": "Assa, Hirbod",
+   "affiliation": "School of Mathematics and Statistics, University College Dublin"
+  }
+ ],
+ "description": "<p>A study in which AI agents, organised by a lead agent and steered by one human, read a corpus of research papers in mathematical decision theory and quantitative risk management, formulated and attacked conjectures, and checked 225 claims in the Lean 4 proof assistant. The paper is about the process: the agent system and its harness, models, juries, prompting, the formal library's gaps, errors and how they were corrected, lessons, cost against accuracy, and what industrialisation would need. Results are in an appendix; proofs are in the supplements.</p><p>This record contains the paper (paper.pdf), supplement S1 (claims document), supplement S2 (proofs) and the Lean 4 record (1,439 files, Lean v4.35.0 and Mathlib v4.35.0). The results were obtained with heavy help of AI, as stated in the paper; no human domain expert has checked them. Compiled files, agent transcripts and two external MIT-licensed libraries are not included.</p>",
+ "version": "1.0.1",
+ "license": "mit",
+ "access_right": "open",
+ "language": "eng",
+ "keywords": [
+  "Lean 4",
+  "AI agents",
+  "formal verification",
+  "AI for mathematics"
+ ]
+}

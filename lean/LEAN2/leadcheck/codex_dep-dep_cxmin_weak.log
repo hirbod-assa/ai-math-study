@@ -1,0 +1,7 @@
+'dep_cxmin_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_cxmin_smoothing_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepWeakCertificate.primal_values' depends on axioms: [propext]
+'DepWeakCertificate.primal_marginals' depends on axioms: [propext]
+'DepWeakCertificate.continuous_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepWeakCertificate.dual_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepWeakCertificate.exact_certificate_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

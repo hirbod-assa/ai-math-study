@@ -1,0 +1,4 @@
+'WassStepA.Nfun_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassStepA.Ef_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassStepA.phi_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WassStepA.convex_fe_comp' depends on axioms: [propext, Classical.choice, Quot.sound]

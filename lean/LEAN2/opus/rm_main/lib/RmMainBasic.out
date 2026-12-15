@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/opus/rm_main/RmMainBasic.lean:166:23: warning: Variable name `ω` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ω
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/rm_main/RmMainBasic.lean:167:52: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RmMain.int_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.map_eq_of_masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.exists_label_ft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.prof_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.prof_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

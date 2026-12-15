@@ -1,0 +1,27 @@
+<PROOF>/LEAN2/mixweak/MixWeakA.lean:178:42: warning: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/mixweak/MixWeakA.lean:219:19: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/mixweak/MixWeakA.lean:235:47: warning: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/mixweak/MixWeakA.lean:300:4: warning: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'MixWeak.b_le_Delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.limsup_b_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.le_limsup_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.part_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixWeak.Kinf_lt_top_of_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]

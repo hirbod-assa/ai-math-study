@@ -1,0 +1,29 @@
+Building RmPrudExFull2
+Building RmMainBasic
+Building RmMainDisc
+Building RmMainSep
+Building RmMainOnlyIf
+Building RmMainHconv
+Building RmMainGrid
+Building RmMainStepA
+Building RmMainStepB
+Building RmMainPath
+Building RmMainReg
+Building RmMainIf
+Building DegDD
+Building DegU
+Building DegOnlyIf
+Building DegPower
+Building DegDisc
+Building DegStep
+Building DegPath
+Building DegShift
+Building DegReg
+Building DegIf
+Building DegIf2
+Building DegIf3
+Building DegSub
+Building DegCounter
+Building DegResult
+all modules built
+exit=0

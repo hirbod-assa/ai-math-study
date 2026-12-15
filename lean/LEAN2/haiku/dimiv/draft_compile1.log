@@ -1,0 +1,74 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_from_ds.lean:110:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * x (j + 1)
+in the target expression
+  y j < (fun j => 2 * x (j + 1)) j
+
+h : Tendsto (fun j => 2 * x (j + 1)) atTop (𝓝 0)
+j : ℕ
+⊢ y j < (fun j => 2 * x (j + 1)) j
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_iv_from_ds.lean:251:38: error: unsolved goals
+case «4»
+hA0 : ¬{ val := {2}, nodup := ⋯ } = ∅
+hA1 : { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } ≠ univ
+hA :
+  ∀ p ∈ (convexHull ℝ) ↑triV,
+    p ≠ qv →
+      qv ⬝ᵥ one { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } < p ⬝ᵥ one { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }
+hqr :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i < ∑ i ∈ { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, rv i
+hqs :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i < ∑ i ∈ { val := ↑[(fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, sv i
+⊢ False
+
+case «5»
+hA0 : ¬{ val := ↑[0, 2], nodup := ⋯ } = ∅
+hA1 : { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } ≠ univ
+hA :
+  ∀ p ∈ (convexHull ℝ) ↑triV,
+    p ≠ qv →
+      qv ⬝ᵥ one { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } <
+        p ⬝ᵥ one { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }
+hqr :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, rv i
+hqs :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, sv i
+⊢ False
+
+case «6»
+hA0 : ¬{ val := ↑[1, 2], nodup := ⋯ } = ∅
+hA1 : { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } ≠ univ
+hA :
+  ∀ p ∈ (convexHull ℝ) ↑triV,
+    p ≠ qv →
+      qv ⬝ᵥ one { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } <
+        p ⬝ᵥ one { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }
+hqr :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, rv i
+hqs :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, sv i
+⊢ False
+
+case «7»
+hA0 : ¬{ val := ↑[0, 1, 2], nodup := ⋯ } = ∅
+hA1 : { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } ≠ univ
+hA :
+  ∀ p ∈ (convexHull ℝ) ↑triV,
+    p ≠ qv →
+      qv ⬝ᵥ one { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ } <
+        p ⬝ᵥ one { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }
+hqr :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, rv i
+hqs :
+  ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, qv i <
+    ∑ i ∈ { val := ↑[(fun i => i) ⟨0, ⋯⟩, (fun i => i) ⟨1, ⋯⟩, (fun i => i) ⟨2, ⋯⟩], nodup := ⋯ }, sv i
+⊢ False
+'AmbDim.Stair.M_le_three_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.Stair.B_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.tri_nondeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbDim.qv_free' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbDim.qv_free_witness' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

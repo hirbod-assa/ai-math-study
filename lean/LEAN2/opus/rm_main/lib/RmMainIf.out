@@ -1,0 +1,12 @@
+<PROOF>/LEAN2/opus/rm_main/RmMainIf.lean:181:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+<PROOF>/LEAN2/opus/rm_main/RmMainIf.lean:197:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'RmMain.core_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.lattice_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.bdd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmMain.H_to_cons' depends on axioms: [propext, Classical.choice, Quot.sound]

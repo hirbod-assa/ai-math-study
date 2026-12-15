@@ -1,0 +1,1 @@
+ri:T4:supgrad | FULL | ri_T4_supgrad.lean | DeferredRI.RIT4.supgrad_interior, DeferredRI.RIT4.supgrad_euclid | version A only: finite-dim E, topological interior, g real-valued on C; NOT the relative-interior or -infinity-on-boundary form that riP:sub needs

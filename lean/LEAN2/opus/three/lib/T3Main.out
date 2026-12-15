@@ -1,0 +1,3 @@
+'AmbThreeG.three_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbThreeG.s2_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbThreeG.choquet_layer' depends on axioms: [propext, Classical.choice, Quot.sound]

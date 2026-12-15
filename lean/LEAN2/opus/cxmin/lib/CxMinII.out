@@ -1,0 +1,18 @@
+<PROOF>/LEAN2/opus/cxmin/CxMinII.lean:129:49: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/cxmin/CxMinII.lean:150:35: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CxMin.gap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.gap_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.gap_transport'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.cxMin_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.noCxMin_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CxMin.dep_cxmin_rest_ii' depends on axioms: [propext, Classical.choice, Quot.sound]

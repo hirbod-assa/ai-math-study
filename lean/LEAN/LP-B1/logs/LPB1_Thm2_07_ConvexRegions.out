@@ -1,0 +1,45 @@
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:142:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:594:33: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:618:28: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:734:22: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:1321:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:1395:6: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:1395:29: warning: `Fin.coe_castSucc` has been deprecated: Use `Fin.val_castSucc` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵c̵o̵e̵_̵c̵a̵s̵t̵S̵u̵c̵c̵F̲i̲n̲.̲v̲a̲l̲_̲c̲a̲s̲t̲S̲u̲c̲c̲
+<PROOF>/LEAN/LP-B1/LPB1_Thm2_07_ConvexRegions.lean:1396:6: warning: `Fin.lt_iff_val_lt_val` has been deprecated: Use `Fin.lt_def` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵.̵l̵t̵_̵i̵f̵f̵_̵v̵a̵l̵_̵l̵t̵_̵v̵a̵l̵F̲i̲n̲.̲l̲t̲_̲d̲e̲f̲
+'LPB1.V_eq_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.V_ofCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.coreA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.coreB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.thmA_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.thmA_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPB1.thmA_WRA_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

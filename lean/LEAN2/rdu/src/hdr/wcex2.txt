@@ -1,0 +1,10 @@
+/-
+rdu wave 2.  CLAIM rdu:wcex2 (Proposition, two further exact instances), full statement:
+(a) I=[0,8] gap 5092/211225, (b) I=[0,60] gap 669/730; u convex PL, h <= phi_u a right-continuous
+step weighting, gap_h(X) > 0.  Also proved: the four values of phi_u as infima.
+Main theorems: `LPB1.wcex2` (instance (a)), `LPB1.wcex3` (instance (b)).
+Definitions against the document: as in rduwcex.lean (`phi I u p` = infimum of R(y,x,p) over y<x in I,
+0 at 0, 1 at 1; `step3`, `max3`, `StrongForm`; V of LP-B1).  `u2,h2,X2` are instance (a), `u3,h3,X3`
+instance (b).
+Differences from the document: none.
+-/

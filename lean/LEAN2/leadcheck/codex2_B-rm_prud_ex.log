@@ -1,0 +1,32 @@
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:90:78: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:79:8: warning: Unused tactic linter: `simp only [Matrix.head_cons]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'RmPrudEx.rho_pc_not_consistent_c_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.iii_empty_subdifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPrudEx.rhoM_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:199:6: warning: Unused tactic linter: `nlinarith [mul_nonneg (show 0 ≤ t - 29 / 10 by linarith)
+    (show 0 ≤ 31 / 10 - t by linarith)]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:199:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'RmPrudEx.es_finite_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:316:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuous_finset_̵s̵S̲um
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:285:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/codex2/B/rm_prud_ex.lean:285:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'RmPrudEx.expectile_finite_violation' depends on axioms: [propext, Classical.choice, Quot.sound]

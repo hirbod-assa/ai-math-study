@@ -1,0 +1,7 @@
+<PROOF>/LEAN2/opus/wmain/WSplit2.lean:58:60: warning: This simp argument is unused:
+  hT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.Ico_self, Finset.sum_empty, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

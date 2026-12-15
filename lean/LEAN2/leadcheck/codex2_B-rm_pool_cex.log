@@ -1,0 +1,72 @@
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:75:16: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:78:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:136:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:137:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:144:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:148:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:180:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:181:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'RmPoolCex.pool_cex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.g_not_representable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.g_cstar' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:342:19: warning: This simp argument is unused:
+  max_eq_left measureReal_le_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [g, hpos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:351:20: warning: This simp argument is unused:
+  max_eq_right (measureReal_nonneg : 0 ≤ Q.real {ω | z < X ω})
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [g, hzero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'RmPoolCex.scenarioRisk_eq_integral_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.scenarioRisk_le_of_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.scenarioRisk_leave_one_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:564:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RmPoolCex.finiteExchangeable_of_product_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.scenarioRisk_pooling_exchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/codex2/B/rm_pool_cex.lean:644:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'RmPoolCex.ciid_finiteExchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RmPoolCex.scenarioRisk_pooling_ciid' depends on axioms: [propext, Classical.choice, Quot.sound]

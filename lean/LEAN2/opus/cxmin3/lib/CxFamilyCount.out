@@ -1,0 +1,3 @@
+'CxMin3.famCount_5' depends on axioms: [propext, Quot.sound]
+'CxMin3.famCount_6' depends on axioms: [propext, Quot.sound]
+'CxMin3.famCount_7' depends on axioms: [propext, Quot.sound]

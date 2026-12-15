@@ -1,0 +1,2 @@
+'EqRduSing.atomless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqRduSing.singular_price_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

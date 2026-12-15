@@ -1,0 +1,1 @@
+eq:eu:T2a | PARTIAL (checked) | eq_eu_T2a_brouwer.lean (+ EqEuT2a.lean) | EqEuT2aBrouwer.brouwer_Δ, EqEuT2aBrouwer.balance | Brouwer no longer assumed: proved from Gametheory.Brouwer (math-xmum/Brouwer, MIT; built from source in ext/). Still inputs: continuity of f,g, maps into the simplex, zero-weight boundary condition; economy not modelled.

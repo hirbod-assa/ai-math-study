@@ -1,0 +1,10 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:111:57: error: unsolved goals
+I : (Fin 3 → ℝ) → ℝ
+x ξ : Fin 3 → ℝ
+hd : DifferentiableAt ℝ I x
+κ : ℝ
+h : ∀ (t : ℝ), 0 < t → t < 1 → I (x + t • ξ) = I x + t * κ
+d : Tendsto (fun t => t⁻¹ • (I (x + (0 + t) • ξ) - I (x + 0 • ξ))) (𝓝[>] 0) (𝓝 (grad I x ⬝ᵥ ξ))
+t : ℝ
+ht : t ∈ Set.Ioo 0 1
+⊢ κ * t = I x + κ * t - I x

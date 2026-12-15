@@ -1,0 +1,17 @@
+<PROOF>/LEAN2/opus/mixdecr2/CMLattice.lean:56:30: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/mixdecr2/CMLattice.lean:68:30: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/opus/mixdecr2/CMLattice.lean:80:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/mixdecr2/CMLattice.lean:215:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'MixDecr2.cm_of_shift_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

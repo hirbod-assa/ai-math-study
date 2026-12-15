@@ -1,0 +1,18 @@
+<PROOF>/LEAN2/codex2/A/eq_ups_ev.lean:39:34: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/codex2/A/eq_ups_ev.lean:44:69: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/codex2/A/eq_ups_ev.lean:59:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+'EqUpsEv.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEv.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEv.h_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsEv.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

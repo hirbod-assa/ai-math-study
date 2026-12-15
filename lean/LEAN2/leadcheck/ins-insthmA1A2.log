@@ -1,0 +1,170 @@
+<PROOF>/LEAN2/ins/insthmA1A2.lean:63:48: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:237:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:372:38: warning: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:613:0: warning: automatically included section variable(s) unused in theorem `InsA.ae_mem_support`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:660:8: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/ins/insthmA1A2.lean:680:30: warning: `Filter.eventuallyEq_set` has been deprecated: Use `Filter.eventuallyEqSet_iff` instead
+
+Hint: Replace the deprecated name:
+  e̵v̵e̵n̵t̵u̵a̵l̵l̵y̵E̵q̵_̵s̵e̵t̵e̲v̲e̲n̲t̲u̲a̲l̲l̲y̲E̲q̲S̲e̲t̲_̲i̲f̲f̲
+<PROOF>/LEAN2/ins/insthmA1A2.lean:667:31: warning: Variable name `hco` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hco
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1022:0: warning: automatically included section variable(s) unused in theorem `InsA.qs_nonneg`:
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1069:0: warning: automatically included section variable(s) unused in theorem `InsA.S_pos`:
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1108:8: warning: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1112:78: warning: Variable name `hM0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1165:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'InsA.A1_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_iv_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_iv_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_iv_not_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1562:0: warning: automatically included section variable(s) unused in theorem `InsA.S_eq`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1562:6: warning: Overlapping instance parameters in `S_eq`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1574:0: warning: automatically included section variable(s) unused in theorem `InsA.one_sub_cdf_mem`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1615:0: warning: automatically included section variable(s) unused in theorem `InsA.nu_Ioi`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1615:6: warning: Overlapping instance parameters in `nu_Ioi`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1625:0: warning: automatically included section variable(s) unused in theorem `InsA.nu_Ici`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1625:6: warning: Overlapping instance parameters in `nu_Ici`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1662:0: warning: automatically included section variable(s) unused in theorem `InsA.nu_upper`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1662:6: warning: Overlapping instance parameters in `nu_upper`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1691:0: warning: automatically included section variable(s) unused in theorem `InsA.rho_eq_int`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1691:6: warning: Overlapping instance parameters in `rho_eq_int`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1723:4: warning: Overlapping instance parameters in `goodS`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ✝]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1752:0: warning: automatically included section variable(s) unused in theorem `InsA.good_null`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1752:6: warning: Overlapping instance parameters in `good_null`:
+
+⚠️ There are 2 `[IsProbabilityMeasure μ]` instances; one is sufficient.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:1975:30: warning: `Filter.eventuallyEq_set` has been deprecated: Use `Filter.eventuallyEqSet_iff` instead
+
+Hint: Replace the deprecated name:
+  e̵v̵e̵n̵t̵u̵a̵l̵l̵y̵E̵q̵_̵s̵e̵t̵e̲v̲e̲n̲t̲u̲a̲l̲l̲y̲E̲q̲S̲e̲t̲_̲i̲f̲f̲
+<PROOF>/LEAN2/ins/insthmA1A2.lean:2031:12: warning: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+<PROOF>/LEAN2/ins/insthmA1A2.lean:2379:10: warning: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  intervalIntegral.integral_finset_̵s̵S̲um
+<PROOF>/LEAN2/ins/insthmA1A2.lean:2320:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<PROOF>/LEAN2/ins/insthmA1A2.lean:2320:8: warning: Unused tactic linter: `(
+  congr 1; ext k
+  simp only [mem_ofPred_eq, mem_Ici, Fin.le_def, Fin.val_rev]; omega)` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'InsA.sign_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A2_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A2_a_sign_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A2_printed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A2_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsA.A1_ii'' depends on axioms: [propext, Classical.choice, Quot.sound]

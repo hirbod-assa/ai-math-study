@@ -1,0 +1,59 @@
+<PROOF>/LEAN2/opus/carry/CarryB.lean:81:0: warning: automatically included section variable(s) unused in theorem `RduCarry.lowR_1`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:85:0: warning: automatically included section variable(s) unused in theorem `RduCarry.lowR_2`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:89:0: warning: automatically included section variable(s) unused in theorem `RduCarry.upR_1`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:93:0: warning: automatically included section variable(s) unused in theorem `RduCarry.upR_2`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:98:0: warning: automatically included section variable(s) unused in theorem `RduCarry.str_of_sub`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:103:0: warning: automatically included section variable(s) unused in theorem `RduCarry.btw_sub`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:122:0: warning: automatically included section variable(s) unused in theorem `RduCarry.rr_btw_lo`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:124:0: warning: automatically included section variable(s) unused in theorem `RduCarry.rr_btw_hi`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/carry/CarryB.lean:204:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/opus/carry/CarryB.lean:379:0: warning: automatically included section variable(s) unused in theorem `RduCarry.eu_cst`:
+  [MixSpace C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MixSpace C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RduCarry.carry_b' depends on axioms: [propext, Classical.choice, Quot.sound]

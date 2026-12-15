@@ -1,0 +1,4 @@
+'LPF.Idx.ExT.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExT.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExT.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.Idx.ExT.not_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

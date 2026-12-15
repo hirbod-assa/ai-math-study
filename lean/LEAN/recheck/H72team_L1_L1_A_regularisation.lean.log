@@ -1,0 +1,8 @@
+'L1A.reg_core_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.reg_core_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.two_eps_le_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.mean_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.reg_core_all_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.pp_sq_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.shift_gain_ge_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L1A.below_a' depends on axioms: [propext, Classical.choice, Quot.sound]

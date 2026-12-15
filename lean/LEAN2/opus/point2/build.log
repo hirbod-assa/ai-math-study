@@ -1,0 +1,33 @@
+PointSol exit=0 errors=0
+CumMap exit=0 errors=0
+Rotation exit=0 errors=0
+Pairing exit=0 errors=0
+Main exit=0 errors=0
+Countable exit=0 errors=0
+Level exit=0 errors=0
+Piece exit=0 errors=0
+Sharp exit=0 errors=0
+Cdf exit=0 errors=0
+StdSpace exit=0 errors=0
+Remarks exit=0 errors=0
+DepPointThm exit=0 errors=0
+--- axioms
+'DepPoint.model_finite_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.model_finite_range_ess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.standard_finite_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.standard_finite_range_ess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.standard_finite_range'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.sol_two_valued' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.Sol.glue_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.eps_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.sol_no_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.sharp_of_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.sharp_of_eps_ess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.standard_sharp_of_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.exists_mod0_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.invMP_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.dep_point_thm_i_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.dep_point_thm_i_of_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.epsRange_of_epsFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepPoint.dep_point_thm_i_of_epsFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- banned tokens in sources (expect none)

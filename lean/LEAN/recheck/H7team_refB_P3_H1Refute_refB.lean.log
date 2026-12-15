@@ -1,0 +1,13 @@
+<PROOF>/H7team/refB/P3_H1Refute_refB.lean:125:23: warning: Variable name `hp0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/H7team/refB/P3_H1Refute_refB.lean:125:37: warning: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'H1Refute.strong_form_fails_full' depends on axioms: [propext, Classical.choice, Quot.sound]

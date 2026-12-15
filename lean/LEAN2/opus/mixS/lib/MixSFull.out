@@ -1,0 +1,10 @@
+<PROOF>/LEAN2/opus/mixS/MixSFull.lean:48:37: warning: Variable name `ε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'MixSO.quantS_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.dep_mix_S_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.dep_mix_S_full'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixSO.dep_mix_S_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]

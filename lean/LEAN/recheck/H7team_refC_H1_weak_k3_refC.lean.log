@@ -1,0 +1,3 @@
+'u_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'u_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'violation_from_masses' depends on axioms: [propext, Classical.choice, Quot.sound]

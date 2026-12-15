@@ -1,0 +1,18 @@
+/-
+rdu wave 2.  CLAIM rdu:wcompact (Theorem, convex utilities on a compact interval).
+(a) h in W_u iff for all 0<=s3<=s2<=1 and z in [0,1]: (1-nu z) h(s3) + nu z h(s2) <= nu(s3+(s2-s3)z);
+(b) for PL u with normalised interior knots G: iff (E) h <= nu and (K_g) for g in G and s3<g<s2;
+(c) phi_u(p) = min{ nu(p); nu(g)/nu(g/p), g<=p; (nu(g)-nu(z_g))/(1-nu(z_g)), z_g=(g-p)/(1-p), g>=p }.
+Main theorems: `LPB1.wcompact_a`, `LPB1.wcompact_b`, `LPB1.wcompact_c` (also `LPB1.wstepk`, the single
+steps k_{t,c} with c<=phi_u(t) are WRA, used for (c)).
+Definitions against the document: `nu u a b τ` = ū(τ) = (u(a+(b-a)τ)-u(a))/(u(b)-u(a)); `phi I u p` as in
+rduwcex.lean; the weighting must satisfy `IsWeighting`; u is `IsUtility a b u` and `ConvexOn`.  Part (b):
+"normalised interior knots" are modelled by a finite set `G ⊆ (0,1)` with `KnotsIn u a b G`: ū is affine
+near every point of (0,1) outside G (this holds for a PL u with knots G; G may even contain extra points, so
+the statement is slightly more general).  Part (c): `Mset u a b G p` is the finite set of the three kinds
+of candidates and `wcompact_c` states `IsLeast (Mset ..) (phi ..)`, i.e. phi is its minimum, which needs
+G to contain the knots only up to the affine condition above.
+Proof: (a) from the three-value reduction (`three_dom`) and `V_three`; (b) a concavity argument in z
+replaced by an extremal maximiser (`exists_extremal_max`); (c) via single steps (`wstepk`) and (b).
+Differences from the document: G more general than the knot set (see above); otherwise none.
+-/

@@ -1,0 +1,1 @@
+eq:rdu:beta | FULL | eq_rdu_beta.lean | EqRduBeta.iff_gamma, real_reading, integer_reading, integer_reading_false, env, beta_fifth, gamma_three_fifths, contact_n, beta_incompatible | Current text distinguishes the readings. General natural-ceiling iff proved for positive thresholds, and exact example confirms integer equality does not force equality of thresholds.

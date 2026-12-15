@@ -1,0 +1,34 @@
+<PROOF>/LEAN2/opus/jn/StackBlock.lean:189:48: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/jn/StackBlock.lean:209:58: warning: This simp argument is unused:
+  Measure.restrict_apply MeasurableSet.univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, ρ, Measure.real]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<PROOF>/LEAN2/opus/jn/StackBlock.lean:246:43: warning: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/jn/StackBlock.lean:251:0: warning: automatically included section variable(s) unused in theorem `StackBlock.rho_eq_lev`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/jn/StackBlock.lean:278:13: warning: This simp argument is unused:
+  mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_lt, nonpos_iff_eq_zero] at hu
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StackBlock.block_major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StackBlock.top_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

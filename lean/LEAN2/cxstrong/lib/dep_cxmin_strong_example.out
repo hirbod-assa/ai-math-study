@@ -1,0 +1,48 @@
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:114:36: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:143:9: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuous_finset_̵s̵S̲um
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:174:37: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:179:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:203:58: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:213:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:219:57: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<PROOF>/LEAN2/cxstrong/dep_cxmin_strong_example.lean:347:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'DepStrongExample.Fex_isProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.Fex_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.cdf_Fex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.cdf_Fex_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.Fex_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.dens_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.dens_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.W1_Fex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.example_no_cx_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.example_no_cx_minimum_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DepStrongExample.example_no_stoploss_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]

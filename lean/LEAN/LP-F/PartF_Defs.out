@@ -1,0 +1,20 @@
+<PROOF>/LEAN/LP-F/PartF_Defs.lean:37:0: warning: automatically included section variable(s) unused in theorem `LPF.upper_anti`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/PartF_Defs.lean:126:0: warning: automatically included section variable(s) unused in theorem `LPF.IsCapacity.nonneg`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN/LP-F/PartF_Defs.lean:129:0: warning: automatically included section variable(s) unused in theorem `LPF.IsCapacity.le_one`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'LPF.choquet_eq_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LPF.inv_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

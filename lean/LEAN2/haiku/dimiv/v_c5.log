@@ -1,0 +1,14 @@
+<PROOF>/LEAN2/haiku/dimiv/amb_thm_dim_v_tri.lean:343:38: error: Type mismatch
+  minV_of_q (LT.lt.le qv_lt_rv_ptQ) (LT.lt.le qv_lt_sv_ptQ)
+has type
+  minV ptQ = qv ⬝ᵥ ptQ
+but is expected to have type
+  minV ptQ = ptQ ⬝ᵥ qv
+'AmbIV.dim_v_triangle' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.dim_v_not_fin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.grad_of_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.grad_of_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.I_eq_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.q_mem_Gset' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AmbIV.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmbIV.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

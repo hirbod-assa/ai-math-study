@@ -1,0 +1,7 @@
+<PROOF>/LEAN2/opus/upsev/StackMajor.lean:262:0: warning: automatically included section variable(s) unused in theorem `StackMajor.pp_bound`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StackMajor.concave_major' depends on axioms: [propext, Classical.choice, Quot.sound]

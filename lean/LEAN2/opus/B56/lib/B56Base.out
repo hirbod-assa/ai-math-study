@@ -1,0 +1,43 @@
+<PROOF>/LEAN2/opus/B56/B56Base.lean:91:66: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<PROOF>/LEAN2/opus/B56/B56Base.lean:264:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<PROOF>/LEAN2/opus/B56/B56Base.lean:282:0: warning: automatically included section variable(s) unused in theorem `InsB56.Tc_congr`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/B56/B56Base.lean:423:0: warning: automatically included section variable(s) unused in theorem `InsB56.premX_nonneg`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/B56/B56Base.lean:465:0: warning: automatically included section variable(s) unused in theorem `InsB56.costMF_nrm`:
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<PROOF>/LEAN2/opus/B56/B56Base.lean:631:0: warning: automatically included section variable(s) unused in theorem `InsB56.ret_zero`:
+  [IsProbabilityMeasure μ]
+  hρ
+  ha
+  hI
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] hρ ha hI in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'InsB56.costMF_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InsB56.costMF_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

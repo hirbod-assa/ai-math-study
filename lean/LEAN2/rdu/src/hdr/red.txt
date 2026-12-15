@@ -1,0 +1,17 @@
+/-
+rdu wave 2.  CLAIM rdu:red (Lemma, finite reduction), PARTIAL: Step 2 only.
+The lemma: for u piecewise linear on [0,1] with knots c_0<...<c_N and h a step weighting with jumps
+t_1<...<t_J=1, the supremum of gap_h over lotteries with at most k values equals the maximum of gap_h over the
+finite set E_k of lotteries with levels S_2,... in {t_1,...,t_{J-1}} and values all knots, or all but one knots
+with E X a knot.  Its proof has two steps: (1) the levels can be lowered to jump points without changing V_h and
+without raising E X; (2) for fixed levels, the maximum of Gamma(x) = sum pi_i u(x_i) - u(sum p_i x_i) over the
+ordered vectors is attained at a vector whose distinct coordinates are all knots, or all but one are knots and
+sum p_i x_i is a knot.
+Main theorem: `LPB1.red_vertex` is exactly Step 2 (for any PL u, any positive masses p and weights omega >= 0, with
+Gamma = `Gam u p ω`).  It is proved without polytope vertices: a maximiser of largest sum of squares
+(`exists_extremal_max`) cannot allow a move of two non-knot blocks in opposite directions, nor of a single
+non-knot block whose mean is not a knot (`two_blocks`, `one_block`).
+Not formalised: Step 1 (snapping of the levels to the jump points), the assembly of the finite set E_k, and
+its finiteness.  Definitions: `PLdata u n c σ` (knots c 0<...<c n, slopes > 0) as in rduwPL.lean; `MonoBox N a b`
+the ordered vectors in [a,b]^N.
+-/

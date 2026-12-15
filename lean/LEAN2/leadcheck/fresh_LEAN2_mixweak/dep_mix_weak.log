@@ -1,0 +1,10 @@
+'dep_mix_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_tail_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+<PROOF>/LEAN2/wave5/B/dep_mix_weak.lean:149:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'mixSurvival_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dep_mix_stopLoss' depends on axioms: [propext, Classical.choice, Quot.sound]

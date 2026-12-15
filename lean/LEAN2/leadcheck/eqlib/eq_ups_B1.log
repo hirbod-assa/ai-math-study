@@ -1,0 +1,8 @@
+<PROOF>/LEAN2/eq/eq_ups_B1.lean:144:65: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<PROOF>/LEAN2/eq/eq_ups_B1.lean:144:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'EqUpsB1.B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EqUpsB1.midpoint_not_in_K' depends on axioms: [propext, Classical.choice, Quot.sound]
