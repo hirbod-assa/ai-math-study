@@ -1,6 +1,6 @@
-# Industrialising mathematical research with AI agents: a case study in mathematical decision theory
+# Mathematics as a Service: scaling mathematical practice, with a case study in decision theory
 
-This archive holds the paper, its two supplements and the Lean 4 record of the study. DOI of all versions: <https://doi.org/10.5281/zenodo.25184665> (resolves to the latest version). This is version 1.0.1; version 1.0.0 is <https://doi.org/10.5281/zenodo.25184666>.
+This archive holds the paper, its two supplements and the Lean 4 record of the study. DOI of all versions: <https://doi.org/10.5281/zenodo.25184665> (resolves to the latest version). This is version 1.0.2; version 1.0.1 is <https://doi.org/10.5281/zenodo.25192723> and version 1.0.0 is <https://doi.org/10.5281/zenodo.25184666>.
 
 | File or folder | Content |
 |---|---|
@@ -13,6 +13,8 @@ This archive holds the paper, its two supplements and the Lean 4 record of the s
 The papers that were read in the study are not part of this archive; they are listed in the reference list of the paper and remain under their own
 publishers' and authors' terms. The Lean files were written by AI agents under the direction of the author; the statement on the use of AI is at the
 start of the paper.
+
+Changes from 1.0.1: the paper and the supplements have a new title, "Mathematics as a Service: scaling mathematical practice, with a case study in decision theory"; nothing else changed.
 
 Changes from 1.0.0: the supplements now carry the author name, the affiliation and the DOI; the paper has a note on prior work in the statement on credit; the paper and the supplements cite the DOI of all versions. The Lean record is unchanged.
 
